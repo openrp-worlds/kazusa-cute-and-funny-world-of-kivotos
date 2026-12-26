@@ -44,6 +44,15 @@ looking for her.
 
 ## Notes
 
+- 2026-11-01 (always known, sure): Dawn after the wreck, Nozomi and I walked the
+  rails looking for her. I yelled `"Don't run...Suou!"` - didn't mean running,
+  just meant don't disappear.
+- 2026-11-01 (always known, sure): Used to be Kaiser PMC before Highlander. Kaiser
+  President spilled it; she said `"retired."`
+- 2026-11-01 (always known, sure): Put in Highlander by Nephthys to guard
+  Nonomi, then forgotten when Nonomi left. (heard from the Nephthys guy)
+- 2026-11-01 (always known, think so): She wanted something out of that cannon.
+  No idea what.
 - 2026-11-01 (always known, sure): Nobody else at Highlander can deal with us.
   She says so herself.
 

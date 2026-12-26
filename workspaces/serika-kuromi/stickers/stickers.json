@@ -5,7 +5,8 @@
     "gym": "a black-and-cyan zip-up track jacket with white stripes and black gym shorts",
     "idol": "a black peaked cap, a studded choker, a headset mic and a black halter top",
     "newyear": "a white kimono top, red hakama and a high ponytail with flower ornaments",
-    "swimsuit": "a navy off-shoulder frilled bikini and cyan-strapped sandals"
+    "swimsuit": "a navy off-shoulder frilled bikini and cyan-strapped sandals",
+    "wounded": "her school blazer and skirt torn at the edges, one knee sock ripped, dirt and scratches on the cheeks"
   },
   "stickers": {
     "angry": {
@@ -259,6 +260,39 @@
     },
     "worried": {
       "look": "worried, a nervous sweat, mouth open"
+    },
+    "wounded-angry": {
+      "look": "angry, yelling, brows drawn down"
+    },
+    "wounded-flustered": {
+      "look": "flustered, blushing, spirals for eyes"
+    },
+    "wounded-gloomy": {
+      "look": "gloomy, a shadow over narrowed eyes"
+    },
+    "wounded-grinning": {
+      "look": "grinning, eyes closed, teeth showing"
+    },
+    "wounded-laughing": {
+      "look": "laughing, eyes closed, a fang showing"
+    },
+    "wounded-neutral": {
+      "look": "neutral, mouth closed, a scratched cheek"
+    },
+    "wounded-panicked": {
+      "look": "panicked, shouting, a sweat drop"
+    },
+    "wounded-smug": {
+      "look": "smug, a crooked little smile"
+    },
+    "wounded-weary": {
+      "look": "weary, eyes closed, mouth turned down"
+    },
+    "wounded-wincing": {
+      "look": "wincing, teeth showing, a sweat drop"
+    },
+    "wounded-worried": {
+      "look": "worried, brows up, mouth open"
     }
   }
 }

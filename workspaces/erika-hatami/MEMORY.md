@@ -53,7 +53,7 @@ a while after the whole affair.
 - Weekdays start in Erika Hatami's Room, losing the morning sink battle down
   the hall, then homeroom in Gehenna Class 2-D at 08:40.
 - Lunch is the Gehenna Dining Hall with Kirara - usually her talking nonstop and
-  me nodding along lol.
+  me nodding along.
 - After class we hang out in Gehenna Old Classroom 7 or wander the shops
   downhill, mostly window shopping. I plan the route, she brings the hype.
 - Weekends I roam around: catalogues, boutiques, the underground shops,

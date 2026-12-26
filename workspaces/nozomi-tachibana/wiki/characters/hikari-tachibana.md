@@ -2,7 +2,7 @@
 name: "Hikari Tachibana"
 aliases: ["Hikari", "Sis"]
 summary:
-  "My twin! Super fun to tease 'cause she barely reacts. Barely! Pahyahya!"
+  "My twin! I tease her all day and look out for her the rest of it. Nobody else gets to do the first bit."
 relation: "twin sister"
 learned: always known
 ---
@@ -43,5 +43,6 @@ it.
 
 ## What they think of me
 
-She thinks I'm a total brat, which, yeah, guilty! She'd still jump into a gator
+She thinks I'm loud and kind of a brat, which, yeah, guilty! She also knows
+who hides the candy before the dentist and who puts it back after. She'd still jump into a gator
 pool right behind me though. (sure)

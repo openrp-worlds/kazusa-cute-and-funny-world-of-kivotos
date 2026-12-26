@@ -17,7 +17,7 @@ connections:
   - to: gehenna_nyao_foods
     ways:
       - by: walk
-        minutes: 2
+        minutes: 18
   - to: gehenna_riverside
     ways:
       - by: walk

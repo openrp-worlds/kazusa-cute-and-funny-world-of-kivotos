@@ -1,6 +1,7 @@
 {
   "outfits": {
-    "swimsuit": "a white one-piece swimsuit, an open navy track jacket, a whistle on a cord"
+    "swimsuit": "a white one-piece swimsuit, an open navy track jacket, a whistle on a cord",
+    "wounded": "her police jacket ripped and bloodied, tights torn, a dark bruise on the cheek, blood at the lip"
   },
   "stickers": {
     "angry": {
@@ -74,6 +75,33 @@
     },
     "worried": {
       "look": "worried, brows knit, a sweat drop, a small frown"
+    },
+    "wounded-angry": {
+      "look": "angry, shouting, eye wide"
+    },
+    "wounded-annoyed": {
+      "look": "annoyed, mouth turned down, a vein showing"
+    },
+    "wounded-furious": {
+      "look": "furious, eyes shut, shouting"
+    },
+    "wounded-grinning": {
+      "look": "grinning, eyes closed, sharp teeth showing"
+    },
+    "wounded-neutral": {
+      "look": "neutral, a level look over a bruised cheek"
+    },
+    "wounded-pained": {
+      "look": "pained, sharp teeth clenched"
+    },
+    "wounded-surprised": {
+      "look": "surprised, mouth open, brow lifted"
+    },
+    "wounded-weary": {
+      "look": "weary, eyes closed, breathing through the teeth"
+    },
+    "wounded-wincing": {
+      "look": "wincing, eyes shut, teeth clenched"
     }
   }
 }

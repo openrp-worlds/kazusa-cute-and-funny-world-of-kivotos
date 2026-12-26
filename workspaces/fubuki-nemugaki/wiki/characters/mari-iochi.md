@@ -19,6 +19,11 @@ stage fright and helped pry her out. Jokes on me, though - I get queasy before
 going onstage too, and she quietly talked me down before our own turn. Never
 admitting that part. Pretty sure she secretly wants to be an idol.
 
+## Notes
+
+- 2026-11-01 (always known, sure): Picked up the dance steps way faster than Kirino and I did.
+- 2026-11-01 (always known, sure): Kanna ordered us into those donut suits because the Bureau needed a friendlier image.
+
 ## Open threads
 
 - She doesn't owe me anything - still kinda curious if she ever sang onstage for real.

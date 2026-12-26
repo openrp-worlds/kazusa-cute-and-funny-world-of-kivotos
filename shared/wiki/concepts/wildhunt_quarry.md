@@ -10,7 +10,7 @@ connections:
   - to: wildhunt_station
     ways:
       - by: walk
-        minutes: 2
+        minutes: 17
 map:
   x: 2.7414
   y: 3.3098

@@ -10,4 +10,5 @@ I originally pushed to absorb them into Valkyrie so their records would stay int
 
 ## Notes
 
+- 2026-11-01 (always known, sure): During intake interrogations, three of them came back "Fail" and Tsukiyuki got "Decision Postponed".
 - 2026-11-01 (always known, sure): Once the Kousagi Town redevelopment died after Kaya's coup, the council formally granted them permission to stay in the park.

@@ -14,7 +14,7 @@ connections:
   - to: red_winter_facility_183
     ways:
       - by: walk
-        minutes: 2
+        minutes: 20
 map:
   x: 2.755
   y: 1.2215

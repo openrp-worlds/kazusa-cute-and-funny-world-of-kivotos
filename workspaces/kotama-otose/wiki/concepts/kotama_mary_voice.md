@@ -9,3 +9,7 @@ it was Mary. Naturally I volunteered to stay over and record it - I've always
 wanted to capture a real ghost on tape. Turned out to be a late-night radio
 show bleeding through an unconnected speaker. Mildly disappointed, honestly,
 and Sensei had to talk me out of playing Kokkuri-san instead.
+
+## Notes
+
+- 2026-11-01 (always known, sure): Told Sensei I'd tried really hard to plant a wiretap there, then called it a joke. Wasn't entirely a joke.

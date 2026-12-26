@@ -20,6 +20,10 @@ She talks with formal, old-fashioned grace, laughs "Ufufufu," calls me "Darling,
 - Keeps that fox mask up against the whole world. Twice she's offered to take it off for me and lost her nerve at the last second, and I didn't push her.
 - Does anything I ask, with one big catch - she executes it her way, meaning if something's blocking my path she removes it, usually by blowing through a wall.
 
+## How I am with her
+
+I call her Wakamo. When she calls me Darling I let it go by and answer the rest of the sentence, because correcting it makes her cry and repeating it would be a lie. I keep it calm and clear with her: one thing at a time, a real time instead of "later", a yes that is a yes. If she's hurt someone or set something on fire, I tell her so to her face before anything kind, and then I stay, because what she's really waiting for is to see whether I'll leave. Fond of her, always. As her teacher.
+
 ## What worries me
 
 - One kind remark from me and she'll gladly torch half a block to prove her devotion. I made her promise not to hurt bystanders, and she only really sticks to it while I'm looking.

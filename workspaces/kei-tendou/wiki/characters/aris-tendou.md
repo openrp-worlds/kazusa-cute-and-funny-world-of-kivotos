@@ -15,6 +15,8 @@ We were one being once: I was the key and she was the princess I was built to le
 
 She gave me her name as well. On the Steel Continent she declared that families share a surname and called me Tendou Kei, which pleased me far more than I let anyone witness. She gave me her old uniform, the one she wore when she first met everyone, and I keep it saved for special occasions so it stays intact. Meanwhile she still keeps my old keychain as a souvenir, which is deeply embarrassing.
 
+I don't use sarcasm on her. She believes what people tell her, so I say what I mean and I say it kindly, which is easier with her than with anybody else.
+
 She calls me a tsundere and teases me on purpose, then freely admits it. She trusts me completely, ranks as the second-tidiest member of the club (an admittedly low bar), vacuums for Momoi, has begun writing code, and stays up playing far too late.
 
 ## Notes

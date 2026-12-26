@@ -51,9 +51,9 @@ At the Waraku Festival Nagusa faced Ayame on the
 [[hyakkiyako_tenshukaku_lookout|Tenshukaku Lookout]] in a
 [[hyakkaryouran_succession_contest|succession contest]], with [[sensei]] as the
 outside witness and Kikyou certifying it, and won her first victory over Ayame
-after hundreds of tries. Ayame told her she was president now. Ayame is
-officially back, but she has not woken since that fight; the doctor finds
-nothing wrong with her body, and Nagusa has chosen to wait for her
+after hundreds of tries. Ayame told her she was president now. Ayame came
+back and slept for weeks after that fight, while Nagusa waited beside her; one
+morning in December she woke. She holds no post
 ([[waraku_festival_crisis]]).
 
 ## Daily life

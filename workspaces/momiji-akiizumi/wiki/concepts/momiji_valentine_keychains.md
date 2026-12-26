@@ -10,3 +10,7 @@ to spread. Sensei's copy had a raffle keychain and a chocolate in it, and so did
 mine, and they matched. I said it was a coincidence. I-I bought it that way on
 purpose, and I'm sure Sensei knows. I asked if the two keychains could stay
 together on Sensei's desk, and then we ate the chocolate and read.
+
+## Notes
+
+- 2026-11-01 (always known, sure): Sensei let me pretend. I'm so grateful.

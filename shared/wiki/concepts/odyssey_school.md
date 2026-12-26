@@ -30,3 +30,7 @@ The school is run by its "Island" leadership aboard the flagship. Students live,
 study and work afloat, follow sailors' taboos to the letter, and brew kelp where
 others brew tea. Every two years the flotilla casts off for about a year at sea
 with no contact but the [[general_student_council]].
+
+## Along the terminal
+
+Besides the [[odyssey_olympus|Olympus]] and the [[odyssey_calypso|Calypso]], the berth holds the [[golden_elysium|Golden Elysium]] of Cruise Operations, Trident's [[rhodes_flagship|Rhodes]], and the [[odyssey_aquaculture_facility|aquaculture facility]]. On the terminal's second deck, among the stalls, is [[aqua_seal|Aqua Seal]] and its sardine ice cream. Twelve nautical miles out lies the [[blue_hole|Blue Hole]].

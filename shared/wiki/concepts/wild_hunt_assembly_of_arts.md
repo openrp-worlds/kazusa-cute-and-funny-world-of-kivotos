@@ -17,8 +17,22 @@ word on dormitory assignments: every student's room in the
 appeal. The [[wild_hunt_prefectural_council|Prefectural Council]], the
 academy's police, answers to it.
 
-Few students have met the Assembly President face to face: she makes herself heard by telephone,
-warm and theatrical, and when she speaks the Prefectural Council obeys.
+For a long time few students had met the Assembly President face to face; she
+made herself heard by telephone, and when she spoke the Prefectural Council
+obeyed. Since the [[art_of_manipulation|affair of the bought artworks]] she and
+her two colleagues are seen about the campus more often.
+
+## Members
+
+- [[manami-uruwashi|Manami Uruwashi]], the President, whose welcome sounds
+  like a verdict.
+- [[urara-unrinin|Urara Unrin'in]], the vice president, who looks after
+  visitors and the [[wildhunt_rose_garden|Rose Garden]].
+- [[kanon-kuonji|Kanon Kuonji]], the secretary, who writes down everything and
+  explains what the President meant.
+
+[[sayo-koshiro|Sayo Koshiro]], Captain of the Prefectural Council, sits in on
+its meetings.
 
 ## How it runs
 
@@ -31,6 +45,9 @@ rule-breaker's work into an official one: a single call from its President is
 enough to overrule the Prefectural Council on the spot.
 
 ## Its rooms
+
+The Assembly meets in its [[wildhunt_assembly_chamber|chamber]], where students
+are received one at a time.
 
 The Assembly President keeps a private museum on the campus, the
 [[wildhunt_presidents_museum|Assembly President's Museum]], said to hold the

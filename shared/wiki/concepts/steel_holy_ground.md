@@ -16,7 +16,7 @@ connections:
   - to: yesod_wall
     ways:
       - by: walk
-        minutes: 4
+        minutes: 15
 map:
   x: 4.5368
   y: 1.3337

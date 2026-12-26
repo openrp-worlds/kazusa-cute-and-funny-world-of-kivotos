@@ -15,3 +15,10 @@ When Renge told her friends to forget her, Tsubaki spoke the clear truth I could
 Nagusa drew Sensei, Kikyou, Renge, Kaede, Tsubaki, and me aside and confided what really happened to Ayame: out in the Great Snowfield, Nature's Beauty president Kokuriko used her tome to turn Ayame into a Phantom Fable and draw her into the spirit realm while Nagusa stood frozen watching. Most of the Hyakkaryouran still believe Ayame simply met Kuzunoha or vanished on her own.
 
 Worse still, Shuro's tome forced Nagusa's deepest fear into plain sight - that she had always felt like an impostor standing beside Ayame and fled terrified of being exposed alone. Yukari arrived later and heard Nagusa's confession herself. None of this is mine to share, and I won't repeat a syllable without Nagusa's permission.
+
+## Notes
+
+- 2026-11-01 (always known, sure): Kokuriko turned Ayame into a Phantom Fable in the Great Snowfield and took her into the spirit realm. Nagusa told me.
+- 2026-11-01 (always known, sure): Shuro's tome exposed Nagusa's secret dread that she was an impostor beside Ayame.
+- 2026-11-01 (always known, suspect): The right-arm strain I spotted on Nagusa during the Water Festival may tie back to what happened in the Great Snowfield.
+- 2026-11-01 (always known, doubt it): I still feel like Yukari and I crossed paths before, even if I can't place where.

@@ -17,6 +17,17 @@ and the future and what might have been, and called it a modern classic. Then
 she gave us a place in the Luna Club and the details of next year's
 convention. I was too nervous to say much. I think she noticed.
 
+## Notes
+
+- 2026-11-01 (always known, sure): She read our Volume 22 at the convention and
+  declared it a modern classic. We're in the Luna Club because of her.
+- 2026-11-01 (always known, sure): She sent Meru and Sensei to the convention
+  on purpose, to push Meru out of her comfort zone, and gave her four days.
+- 2026-11-01 (always known, sure): She calls Meru "Meruri", and once fired a
+  shot at her in the street.
+- 2026-11-01 (always known, sure): She's formal and talks in long sentences, and I
+  can never tell whether she's teasing.
+
 ## Open threads
 
 - Next year's Luna convention: we're invited, and I'd like to bring something.

@@ -10,4 +10,5 @@ I keep a bottle of cat repellent spray parked right by my door, and on Saturday 
 
 ## Notes
 
+- 2026-11-01 (always known, sure): A stray cat wandered right up to me in the storehouse, and my panicked gunfire shattered a statue of President Cherino, earning me another punishment.
 - 2026-11-01 (always known, sure): Sensei witnessed my total meltdown over that cat and has never once brought it up to tease me.

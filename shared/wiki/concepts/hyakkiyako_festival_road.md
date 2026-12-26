@@ -16,11 +16,11 @@ connections:
   - to: hyakkiyako_torii_beach
     ways:
       - by: walk
-        minutes: 2
+        minutes: 10
   - to: kadenokouji_estate
     ways:
       - by: walk
-        minutes: 2
+        minutes: 10
   - to: mouryo_hangout
     ways:
       - by: walk

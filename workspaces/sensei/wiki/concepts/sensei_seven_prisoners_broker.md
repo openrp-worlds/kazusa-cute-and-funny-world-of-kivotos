@@ -12,6 +12,13 @@ Seven Prisoners was a broker they call [[professor-smug|"Professor Smug"]].
 They had no idea I was listening. I haven't told a soul yet, mostly because
 all I have to go on is a nickname.
 
+## Notes
+
+- 2026-11-01 (always known, think so): "Professor Smug" opened
+  the cells. That's all I caught, and all I've got. I overheard Akemi.
+- 2026-11-01 (always known, suspect): Whoever they are, they're still out there,
+  with no reason to stop at seven.
+
 ## Open threads
 
 - Track down who Professor Smug is before another cell pops open.

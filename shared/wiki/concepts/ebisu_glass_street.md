@@ -21,11 +21,11 @@ connections:
   - to: great_snowfield
     ways:
       - by: walk
-        minutes: 2
+        minutes: 30
   - to: natures_beauty_schoolhouse
     ways:
       - by: walk
-        minutes: 2
+        minutes: 25
 map:
   x: 3.6106
   y: 3.1935

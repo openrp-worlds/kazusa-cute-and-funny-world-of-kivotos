@@ -15,7 +15,7 @@ connections:
   - to: millennium_ruins
     ways:
       - by: walk
-        minutes: 4
+        minutes: 39
   - to: millennium_station
     ways:
       - by: walk

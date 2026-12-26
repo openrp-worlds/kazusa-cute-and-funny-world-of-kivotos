@@ -10,11 +10,11 @@ connections:
   - to: millennium_submerged_district
     ways:
       - by: walk
-        minutes: 2
+        minutes: 15
   - to: millennium_underground
     ways:
       - by: walk
-        minutes: 2
+        minutes: 12
 map:
   x: 3.4317
   y: 2.442

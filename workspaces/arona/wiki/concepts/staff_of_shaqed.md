@@ -17,6 +17,28 @@ What bugs me most is the name itself. When Sensei first asked about it after
 that four-in-the-morning dream, it rang like something I already used to
 know - and I still can't track down where!
 
+## Notes
+
+- 2026-11-01 (always known, sure): The core file showed up looking like a tiny
+  fruit, yet what I clutched after the shutdown was an ordinary almond with
+  zero data inside.
+- 2026-11-01 (always known, think so): Even with the Chest upgraded since
+  Perez Uzzah, we still can't keep normal operations running while unpacking
+  that core simultaneously. Plana told me.
+- 2026-11-01 (always known, sure): Kaya dug up records on it in the
+  President's effects and sent FOX to retrieve it from SCHALE's basement;
+  thinking it was just a watch, she sealed it inside a chest in Sanctum
+  Tower's Presidential storage room (which opens to the President's emblem,
+  spoken motto, and a President or acting President's voice) before tipping
+  off Rin and Sensei so Rin unlocked it and passed it into Sensei's - meaning
+  my! - keeping. Sensei told me.
+- 2026-11-01 (always known, sure): Orwell claims the Staff inside our Chest is a
+  replication he already knew of as "the branch," and I can't disprove him
+  since I only know the watch we paired.
+- 2026-11-01 (always known, sure): Pairing it required Sensei's authorization and
+  a fresh biometric check, and the S.Q.D. system inside held mostly dummy data
+  around that lone core file.
+
 ## Open threads
 
 - Try pairing it again - very, very carefully - once the Chest actually has spare

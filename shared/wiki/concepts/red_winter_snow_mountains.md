@@ -13,7 +13,7 @@ connections:
   - to: red_winter_used_books_district
     ways:
       - by: walk
-        minutes: 3
+        minutes: 32
 map:
   x: 2.7609
   y: 1.2136

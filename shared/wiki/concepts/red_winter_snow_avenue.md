@@ -16,7 +16,7 @@ connections:
   - to: red_winter_snow_mountains
     ways:
       - by: walk
-        minutes: 3
+        minutes: 37
   - to: red_winter_used_books_district
     ways:
       - by: walk

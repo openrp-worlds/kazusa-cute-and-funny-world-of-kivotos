@@ -16,7 +16,7 @@ connections:
   - to: millennium_ruins
     ways:
       - by: walk
-        minutes: 4
+        minutes: 39
   - to: millennium_shopping_district
     ways:
       - by: walk

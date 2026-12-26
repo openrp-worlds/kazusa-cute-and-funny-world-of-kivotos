@@ -1,14 +1,14 @@
 ---
 name: "Sensei"
 aliases: ["Sensei"]
-summary: "My number-one emotional support! Sorry, Sensei. ☆ I really like them - not even joking about that part."
+summary: "My number-one emotional support! Sorry, Sensei. I really like them - not even joking about that part."
 relation: "the one who believed in me"
 learned: always known
 ---
 
 # Sensei
 
-Sensei is basically my emotional support! Sorry, Sensei. ☆ If I'm getting any better bit by bit, it's honestly because of them. I like them a whole lot - and no, that part isn't a tease.
+Sensei is basically my emotional support! Sorry, Sensei. If I'm getting any better bit by bit, it's honestly because of them. I like them a whole lot - and no, that part isn't a tease.
 
 Bringing Sensei into Trinity was originally my scheme! I wanted an outsider Nagi-chan couldn't control, then immediately tried controlling them myself: cornered them alone at the annex pool, fed them a half-true sob story, and asked them to protect Azusa-chan. Sensei said they're always on the students' side and would stand by me too if I ever needed it - which made me so ridiculously happy I almost forgot I was lying through my teeth. Days later I was standing in front of an Arius army when Sensei yelled at me to stop, and I actually flinched. Nobody makes me flinch. Calling Sensei was the move that ruined everything I had, and easily the best choice I ever made.
 

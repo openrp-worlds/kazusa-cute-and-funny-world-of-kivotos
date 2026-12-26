@@ -10,4 +10,6 @@ I still figure Wakamo hit D.U. just to cause chaos, though at least one sighting
 
 ## Notes
 
+- 2026-11-01 (always known, sure): I fired and Wakamo dropped cold, though I honestly can't say my shot did it.
+- 2026-11-01 (always known, think so): One of the sightings turned out to be a copycat thug wearing a fake outfit.
 - 2026-11-01 (always known, think so): Wakamo probably came to D.U. to stir up trouble, even though Sensei remarked she looked weirdly flustered like she was hurrying somewhere.

@@ -16,7 +16,7 @@ connections:
   - to: shiratori_reconstruction
     ways:
       - by: walk
-        minutes: 2
+        minutes: 9
 map: { x: 2.9433, y: 2.6114 }
 ---
 

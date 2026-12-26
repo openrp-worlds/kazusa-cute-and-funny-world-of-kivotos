@@ -19,6 +19,12 @@ of the office for a week - exact move I'd have pulled. When we got back, she had
 a cold and handed us free wristbands to a water park I never want to see
 again.
 
+## Notes
+
+- 2026-11-01 (always known, think so): Put Kanna's name on the water park list while Kanna was out; Kirino and I only heard she "pushed" her into it.
+- 2026-11-01 (always known, sure): Had a cold when she passed out the free wristbands and said she saw it coming.
+- 2026-11-01 (always known, suspect): Rumor says her own agents tossed her into the training pool for ducking a drill. Best thing I've heard about her.
+
 ## Open threads
 
 - Wonder if she noticed we run the exact same philosophy at our desks.

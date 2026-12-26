@@ -1,0 +1,151 @@
+{
+  "size": [
+    478,
+    1535
+  ],
+  "eyeline": 0.192,
+  "placement": {
+    "": {
+      "centre": 0.539,
+      "eyes": 0.192
+    }
+  },
+  "patches": {
+    "content": {
+      "on": "content"
+    },
+    "happy": {
+      "on": "content",
+      "at": [
+        168,
+        208
+      ]
+    },
+    "angry": {
+      "on": "content",
+      "at": [
+        160,
+        208
+      ]
+    },
+    "dazed": {
+      "on": "content",
+      "at": [
+        168,
+        208
+      ]
+    },
+    "determined": {
+      "on": "content",
+      "at": [
+        168,
+        208
+      ]
+    },
+    "excited": {
+      "on": "content",
+      "at": [
+        168,
+        208
+      ]
+    },
+    "flustered": {
+      "on": "content",
+      "at": [
+        160,
+        208
+      ]
+    },
+    "gloomy": {
+      "on": "content",
+      "at": [
+        160,
+        200
+      ]
+    },
+    "laughing": {
+      "on": "content",
+      "at": [
+        168,
+        200
+      ]
+    },
+    "nervous": {
+      "on": "content",
+      "at": [
+        168,
+        208
+      ]
+    },
+    "pouting": {
+      "on": "content",
+      "at": [
+        168,
+        200
+      ]
+    },
+    "sad": {
+      "on": "content",
+      "at": [
+        160,
+        200
+      ]
+    },
+    "scared": {
+      "on": "content",
+      "at": [
+        168,
+        208
+      ]
+    },
+    "serene": {
+      "on": "content",
+      "at": [
+        168,
+        208
+      ]
+    },
+    "sheepish": {
+      "on": "content",
+      "at": [
+        160,
+        200
+      ]
+    },
+    "shy": {
+      "on": "content",
+      "at": [
+        168,
+        208
+      ]
+    },
+    "surprised": {
+      "on": "content",
+      "at": [
+        168,
+        208
+      ]
+    },
+    "teary": {
+      "on": "content",
+      "at": [
+        160,
+        200
+      ]
+    },
+    "thinking": {
+      "on": "content",
+      "at": [
+        168,
+        200
+      ]
+    },
+    "worried": {
+      "on": "content",
+      "at": [
+        168,
+        208
+      ]
+    }
+  }
+}

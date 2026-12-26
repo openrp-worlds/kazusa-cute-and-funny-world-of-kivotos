@@ -90,3 +90,6 @@ rulebook, are collected on [[wild_hunt_mysteries]].
   [[akira-kiyosumi|Benevolent Thief]] had announced a raid on the Art Storage,
   and an artist was arrested as a forger
   ([[veronica_exhibition_forgery]]).
+- In November a stranger paid high prices for students' drawings, even
+  doodles; the Assembly of Arts and Sensei traced it to the
+  [[asuka-hatta|Broker of Avarice]] ([[art_of_manipulation]]).

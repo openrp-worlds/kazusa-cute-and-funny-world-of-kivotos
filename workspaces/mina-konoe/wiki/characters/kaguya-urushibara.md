@@ -19,6 +19,17 @@ hardliners unlocked her cell and tried handing her Madam's seat, she turned it
 down flat and asked to be punished as a rebel instead. Same stubborn woman
 through and through, and I still don't know quite what to make of her.
 
+## Notes
+
+- 2026-11-01 (always known, sure): When I questioned her in the
+  prison cell, she insisted her opera was loyalty, not rebellion - claiming
+  loyalists must oppose a president's errors, especially Kai's rushed
+  expulsion, and demanding Kai be reinstated just to be expelled properly on
+  the public record. I told her that was ridiculous, and she insisted she was
+  only advising Madam. Kaguya told me.
+- 2026-11-01 (always known, sure): Her club only got sentenced to a few weeks of
+  scrubbing bathrooms, which felt pretty light to me.
+
 ## Open threads
 
 - Part of me wonders if I should've heard her whole case before locking the

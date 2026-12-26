@@ -20,3 +20,9 @@ Finds my love for mint chocolate completely baffling and puts up with it for the
 
 - Help her clean up the club kitchen after her next baking experiment like I promised.
 - Tell her the whole reason I ran off, not just the half she guessed.
+
+## Notes
+
+- 2026-10-17 (always known, sure): Sampled Yoshimi's prototype lemon meringue pie and gave her notes on the sweetness.
+- 2026-11-01 (always known, sure): She and the others assumed I was stressing over the semla, and at first I let them think that.
+- 2026-11-01 (always known, sure): She yelled at Sensei for eating an unlabeled tasting sample and shoved Sensei right out of practice. Classic Yoshimi!

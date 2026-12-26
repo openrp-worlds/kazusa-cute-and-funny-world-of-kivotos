@@ -19,11 +19,11 @@ connections:
   - to: tundra_seed_vault
     ways:
       - by: walk
-        minutes: 2
+        minutes: 30
   - to: tundra_volcanic_field
     ways:
       - by: walk
-        minutes: 2
+        minutes: 25
 map:
   x: 2.7544
   y: 0.9117

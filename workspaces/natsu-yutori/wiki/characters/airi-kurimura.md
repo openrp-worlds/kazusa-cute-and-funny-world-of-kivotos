@@ -15,6 +15,7 @@ I notice when she's unsettled, too. I caught her unease days before the band aud
 
 ## Notes
 
+- 2026-10-15 (always known, sure): Shared half a carton of strawberry milk with Airi during our afternoon study break.
 - 2026-11-01 (always known, sure): Airi's mint-chocolate experiments shouldn't be sampled without a clear escape route planned first.
 - 2026-11-01 (always known, sure): Sugar Rush was Airi's idea from the start - she wanted something that truly belonged to her.
 - 2026-11-01 (always known, sure): When we tried naming her club president she turned it down flat, since our club has never believed in presidents.

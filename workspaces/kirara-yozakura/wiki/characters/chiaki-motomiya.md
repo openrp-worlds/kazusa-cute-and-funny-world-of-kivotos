@@ -3,7 +3,7 @@ name: "Chiaki Motomiya"
 aliases: ["Chiakicchi"]
 summary:
   "Chiakicchi! The newsletter girl in my class. Like, my rival for most friends
-  in Gehenna lol"
+  in Gehenna"
 relation: "friend"
 learned: always known
 ---
@@ -14,7 +14,6 @@ Chiakicchi sits in 2-D with me and she's always got her camera out, so we take,
 like, a hundred selfies a day! She keeps bugging me to write for her Pandemonium
 newsletter. I totally would, except I'd probably just write three pages on how
 cute Hinacchi is, and I don't think [[makoto-hanuma|Makoto]] would be thrilled
-lol
 
 Since she's in the Pandemonium Society, she hears everything before anyone else.
 During that whole broadcast mess she was the one who tipped us off that war was

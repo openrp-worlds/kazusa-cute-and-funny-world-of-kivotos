@@ -16,5 +16,7 @@ tomorrow now - and haven't told another soul.
 
 ## Notes
 
+- 2026-11-01 (always known, sure): Sensei said we made a great team, even though
+  it was literally Sensei's first day turning wrenches.
 - 2026-11-01 (always known, sure): Since our shop's the only maintenance bay
   in the yard, there's no such thing as an easy week.

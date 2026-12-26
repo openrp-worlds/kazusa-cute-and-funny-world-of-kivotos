@@ -24,3 +24,7 @@ I'm hoping to meet Otogi in the city on a free weekend, since she keeps promisin
 - Evenings belong to the Calypso Radio Room: static, call signs, and familiar voices from ashore, right up until lights out at 22:30.
 - Weekends are for reading, longer dives, or catching the Metro into the city to meet radio friends I've only ever heard.
 - More nights than I should admit, I'm still whispering into the radio long after lights out so the watch won't catch me.
+
+## Since the fleet came home
+
+We came home early, the jobs dried up, and Sensei became our sponsor. At the Blue Hole the Tidal Wyrm took Sensei; I called the Island and found a way out with the whales. Makina and Sayuri were with us the whole way.

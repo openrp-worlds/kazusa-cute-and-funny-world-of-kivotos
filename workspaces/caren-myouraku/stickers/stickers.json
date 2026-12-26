@@ -1,0 +1,73 @@
+{
+  "stickers": {
+    "angry": {
+      "look": "angry, shouting, brows drawn down"
+    },
+    "content": {
+      "look": "content, a small closed smile"
+    },
+    "crying": {
+      "look": "crying, eyes shut, sobbing"
+    },
+    "dazed": {
+      "look": "dazed, eyes dark and empty"
+    },
+    "excited": {
+      "look": "excited, a bright, toothy smile"
+    },
+    "flustered": {
+      "look": "flustered, blushing, a stiff toothy smile"
+    },
+    "furious": {
+      "look": "furious, a shadow over the eyes, shouting"
+    },
+    "gloomy": {
+      "look": "gloomy, a shadow over the eyes"
+    },
+    "happy": {
+      "look": "happy, eyes closed, smiling"
+    },
+    "laughing": {
+      "look": "laughing, eyes closed, mouth open"
+    },
+    "menacing": {
+      "look": "menacing, a shadow over the eyes, a thin smile"
+    },
+    "mocking": {
+      "look": "mocking, tongue stuck out, brows down"
+    },
+    "nervous": {
+      "look": "nervous, a wavy mouth, a drop of sweat"
+    },
+    "playful": {
+      "look": "playful, the tip of her tongue out"
+    },
+    "pouting": {
+      "look": "pouting, blushing, looking up, a small frown"
+    },
+    "sad": {
+      "look": "sad, brows sloped, mouth turned down"
+    },
+    "serene": {
+      "look": "serene, eyes closed, mouth small"
+    },
+    "shy": {
+      "look": "shy, blushing, a small smile"
+    },
+    "smug": {
+      "look": "smug, looking sideways, half smiling"
+    },
+    "teary": {
+      "look": "teary, tears standing in the eyes, a wavy mouth"
+    },
+    "thinking": {
+      "look": "thinking, a tiny open mouth"
+    },
+    "winking": {
+      "look": "winking, one eye shut, mouth open"
+    },
+    "worried": {
+      "look": "worried, a wavy mouth, brows up"
+    }
+  }
+}

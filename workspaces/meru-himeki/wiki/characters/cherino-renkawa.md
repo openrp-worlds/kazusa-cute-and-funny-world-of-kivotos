@@ -14,6 +14,14 @@ library when she thinks nobody's looking. We've never had a real conversation.
 Still, she's the most talked-about face in Red Winter, and an author can't
 ignore a reference like that.
 
+## Notes
+
+- 2026-11-01 (always known, sure): The Secretariat wanted her as a
+  guest character in our Luna volume. Tomoe and Marina told me.
+- 2026-11-01 (always known, think so): She sleeps in the library. I haven't woken her.
+- 2026-11-01 (always known, sure): The Labor Party made a flyer mocking her
+  moustache. Minori told me.
+
 ## What they think of me
 
 Some student back in the stacks. I'd be flattered to be anything more. (think so)

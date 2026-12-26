@@ -23,6 +23,11 @@ times I was furious; both times I understood why. Once I complimented her
 slow-brewed coffee simply because I was in a good mood, and she immediately
 assumed I was at death's door. That's Ako in a nutshell.
 
+I try to be easy with her. She hears enough shouting from everyone else, and a
+flat answer from me keeps her awake all night, so I tell her when something is
+good and I say thank you for the coffee. When I'm too tired to talk, I tell her
+that too, so that she doesn't think it's her.
+
 She's grown, though. At the Halo Festival she swallowed her pride and asked the
 Gourmet Research Society for help without prompting - and I made sure to tell her
 she did well.

@@ -15,6 +15,8 @@ Later, when we clashed in HQ's hallways on the night of Operation Clover, I open
 ## Notes
 
 - 2026-11-01 (always known, sure): She claimed during questioning that she'd jump ship from RABBIT for a better deal, though she ended up sticking right beside them.
+- 2026-11-01 (always known, sure): She was the one running HQ's security cameras on the night of Operation Clover.
+
 ## Open threads
 
 - Somebody really ought to keep her stocked with proper candy if she's staying camped out with RABBIT.

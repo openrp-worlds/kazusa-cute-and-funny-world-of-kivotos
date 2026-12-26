@@ -15,7 +15,7 @@ connections:
   - to: triad_drink_bar
     ways:
       - by: walk
-        minutes: 2
+        minutes: 19
 map: { x: 2.746, y: 2.4135 }
 ---
 

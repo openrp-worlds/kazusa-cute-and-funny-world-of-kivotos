@@ -11,11 +11,11 @@ connections:
   - to: shanhaijing_inner_street
     ways:
       - by: walk
-        minutes: 2
+        minutes: 12
   - to: shanhaijing_valley_resort
     ways:
       - by: walk
-        minutes: 2
+        minutes: 17
 map:
   x: 3.324
   y: 1.8541

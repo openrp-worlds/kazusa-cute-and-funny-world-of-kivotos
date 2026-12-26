@@ -10,7 +10,7 @@ connections:
   - to: red_winter_mountain_exhibition_hall
     ways:
       - by: walk
-        minutes: 2
+        minutes: 30
 map:
   x: 2.7707
   y: 1.2163

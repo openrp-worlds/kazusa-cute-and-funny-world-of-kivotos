@@ -14,6 +14,9 @@ Mine-san says the Knights never walk alone at night, so she walks me home hersel
 ## Notes
 
 - 2026-11-01 (always known, sure): She insists on escorting me whenever it's dark, even when I tell her I'm probably the strongest person here!
+- 2026-11-01 (always known, sure): She led the Knights at the catacombs entrance when the towers fell.
+- 2026-11-01 (always known, think so): She gets into these tangled arguments with Sakurako-sama because each of them thinks the other said something completely different.
+
 ## Open threads
 
 - If she ever asks me straight out what the Sisterhood's hiding, I really don't know what I'll say.

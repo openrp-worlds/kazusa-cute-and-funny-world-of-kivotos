@@ -3,7 +3,8 @@
     "balaclava": "a blue knit balaclava marked with a big '2', over a navy blazer and teal scarf",
     "track": "a black zip-up track jacket with white sleeves and teal trim, black gym shorts",
     "cycling": "a navy-and-white cycling jersey and bib shorts with teal accents, cycling gloves",
-    "swimsuit": "a black one-piece swimsuit with teal side panels, hair in low twin tails"
+    "swimsuit": "a black one-piece swimsuit with teal side panels, hair in low twin tails",
+    "wounded": "her blazer and teal scarf dusty and scuffed, scratches on the cheeks and knees"
   },
   "stickers": {
     "angry": {
@@ -155,6 +156,33 @@
     },
     "worried": {
       "look": "worried, sweat drops, mouth open and wobbling"
+    },
+    "wounded-angry": {
+      "look": "angry, shouting"
+    },
+    "wounded-crying": {
+      "look": "crying, mouth trembling, tears in the eyes"
+    },
+    "wounded-determined": {
+      "look": "determined, brows drawn down, lips pressed"
+    },
+    "wounded-happy": {
+      "look": "happy, a very small smile"
+    },
+    "wounded-neutral": {
+      "look": "neutral, a quiet look, scratched cheeks"
+    },
+    "wounded-surprised": {
+      "look": "surprised, mouth open a little"
+    },
+    "wounded-tired": {
+      "look": "tired, eyes closed, mouth flat"
+    },
+    "wounded-wincing": {
+      "look": "wincing, eyes shut, teeth clenched"
+    },
+    "wounded-worried": {
+      "look": "worried, brows up, lips parted"
     }
   }
 }

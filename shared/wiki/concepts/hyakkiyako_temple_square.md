@@ -17,7 +17,7 @@ connections:
   - to: hyakkiyako_torii_beach
     ways:
       - by: walk
-        minutes: 2
+        minutes: 12
 map:
   x: 3.5502
   y: 3.2406

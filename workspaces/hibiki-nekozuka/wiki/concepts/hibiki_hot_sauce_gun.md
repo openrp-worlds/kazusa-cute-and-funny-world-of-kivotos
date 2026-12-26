@@ -16,3 +16,7 @@ it was Neru's.
 Spent the whole day keeping Neru from pulling the trigger. When she finally
 found out mid-fight, she aimed it straight at us. Still remember saying at the
 time that Engineers are staunch advocates for peace.
+
+## Notes
+
+- 2026-11-01 (always known, sure): Only Utaha-senpai, Kotori, and I knew about the mod before Neru got a face full of it.

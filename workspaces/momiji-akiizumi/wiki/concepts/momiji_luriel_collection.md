@@ -12,3 +12,10 @@ heater, an annex, pudding, pudding, pudding. I decided to keep it. It stands
 for my determination, my pride as a collector, and my belief that some things
 can't be measured by what they're worth. I'm still a bad collector, though,
 because the thought of the pudding won't go away.
+
+## Notes
+
+- 2026-11-01 (always known, sure): Sensei offered to buy me pudding, and did.
+  Heehee.
+- 2026-11-01 (always known, sure): It's still in its original wrapping, and that's
+  how it's staying.

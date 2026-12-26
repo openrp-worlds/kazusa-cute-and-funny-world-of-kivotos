@@ -11,3 +11,8 @@ scripture she'd restored without permission, hoping to read it first and
 poke at the Sisterhood's secrets. The Sisterhood caught wind of it and
 confronted her, and [[hanako-urawa|Hanako]] stepped in to settle the row
 while I watched.
+
+## Notes
+
+- 2026-11-01 (always known, sure): Ui copied it on the sly, and I stood by while
+  Hanako brokered the truce.

@@ -13,4 +13,6 @@ a giant ridiculous statue can be.
 
 ## Notes
 
+- 2026-11-01 (always known, sure): Bumped into Sensei in a decorated hall and told them the statues were a huge hit. We were trying to get a photo with every single one.
+- 2026-11-01 (always known, think so): Some statues ended up in traffic and a few walked off completely. Found it way funnier than I probably should've.
 - 2026-11-01 (always known, think so): Heard Hina opened the party on piano and got a huge applause. Missed seeing it myself, though.

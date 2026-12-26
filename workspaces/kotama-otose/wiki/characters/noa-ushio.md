@@ -16,6 +16,8 @@ Seminar's orders - to ask for our help, and I haven't forgotten that.
 
 ## Notes
 
+- 2026-11-01 (always known, sure): On Halo Festival eve she walked into the Hackers' Lounge herself to ask Veritas for backup, and caught wind of part of what we'd pulled on Seminar's monitoring that night.
+- 2026-11-01 (always known, sure): Confiscated Pirate Roulette from the lounge on New Year's Eve - didn't realize our recorder was inside until later.
 - 2026-11-01 (always known, sure): Both she and Yuuka-san were stunned when they learned Rio-san had built Eridu in secret.
 
 ## Open threads

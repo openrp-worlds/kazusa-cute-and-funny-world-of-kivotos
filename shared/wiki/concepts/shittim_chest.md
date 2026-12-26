@@ -43,8 +43,11 @@ been paired with the President's [[staff_of_shaqed|Staff of Shaqed]], though the
 data from it was lost. It has since gained a social-media feature. When Kaiser
 held it during the Chroma crisis, it could neither open nor hack it, and lost
 eight data centres trying. Black Suit knows Sensei owns it and calls it an
-artifact; the Underground Dweller called it the Ark of the Covenant that brought
-down Jericho.
+artifact. The Underground Dweller called it the ark that brought down Jericho,
+but the Chest is not the Ark of the Covenant: shittim is the acacia the biblical
+Ark was built from, and "Kivotos" itself is the Greek word for that ark. The
+sealed case that held the President's staff is a different thing, a holy ark of
+its own.
 
 ## Where it is kept
 

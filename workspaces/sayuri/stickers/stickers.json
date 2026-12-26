@@ -1,0 +1,64 @@
+{
+  "stickers": {
+    "angry": {
+      "look": "angry, shown with the pouting face (no closer expression exists)"
+    },
+    "content": {
+      "look": "content"
+    },
+    "dazed": {
+      "look": "dazed"
+    },
+    "determined": {
+      "look": "determined, the nearest available face"
+    },
+    "excited": {
+      "look": "excited, the nearest available face"
+    },
+    "flustered": {
+      "look": "flustered"
+    },
+    "gloomy": {
+      "look": "gloomy"
+    },
+    "happy": {
+      "look": "happy"
+    },
+    "laughing": {
+      "look": "laughing"
+    },
+    "nervous": {
+      "look": "nervous, the nearest available face"
+    },
+    "pouting": {
+      "look": "pouting"
+    },
+    "sad": {
+      "look": "sad"
+    },
+    "scared": {
+      "look": "scared"
+    },
+    "serene": {
+      "look": "serene"
+    },
+    "sheepish": {
+      "look": "sheepish, the nearest available face"
+    },
+    "shy": {
+      "look": "shy"
+    },
+    "surprised": {
+      "look": "surprised"
+    },
+    "teary": {
+      "look": "teary"
+    },
+    "thinking": {
+      "look": "thinking, the nearest available face"
+    },
+    "worried": {
+      "look": "worried"
+    }
+  }
+}

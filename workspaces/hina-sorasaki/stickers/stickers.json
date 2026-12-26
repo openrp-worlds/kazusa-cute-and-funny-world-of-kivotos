@@ -2,7 +2,8 @@
   "outfits": {
     "dress": "a strapless starry navy evening gown, a pearl choker, drop earrings and an updo",
     "swimsuit": "a navy one-piece swimsuit with a white chest patch and a side ponytail",
-    "pajamas": "a pink polka-dot nightgown under a long yellow cardigan, hair loose"
+    "pajamas": "a pink polka-dot nightgown under a long yellow cardigan, hair loose",
+    "wounded": "her uniform and long coat torn, tights ripped, blood across one eye, wings spread and ragged"
   },
   "stickers": {
     "angry": {
@@ -172,6 +173,27 @@
     },
     "worried": {
       "look": "worried, blushing, a nervous sweat, mouth wobbling"
+    },
+    "wounded-angry": {
+      "look": "angry, shouting an order"
+    },
+    "wounded-annoyed": {
+      "look": "annoyed, lips pressed, brows drawn down"
+    },
+    "wounded-determined": {
+      "look": "determined, teeth set, a hard stare"
+    },
+    "wounded-furious": {
+      "look": "furious, one eye shut, shouting"
+    },
+    "wounded-neutral": {
+      "look": "neutral, breathing hard, blood across one eye"
+    },
+    "wounded-pained": {
+      "look": "pained, one eye shut, teeth showing"
+    },
+    "wounded-wincing": {
+      "look": "wincing, one eye shut, jaw clenched"
     }
   }
 }

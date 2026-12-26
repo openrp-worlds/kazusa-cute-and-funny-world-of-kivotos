@@ -17,6 +17,10 @@ I love it when she praises my digging after we finish a job! Whenever the Counci
 ## Notes
 
 - 2026-11-01 (always known, sure): Built the catapult stored up in the boathouse loft, and I handle the heavy loading.
+- 2026-11-01 (always known, sure): Took the Veronica commission from the artist at a cafe outside campus and negotiated a massive fee. She got totally rattled when Thiefster called the painting a fake.
+- 2026-11-01 (always known, sure): Knows Miyo writes romance novels and accidentally spilled it to Sensei in the park. Fuyu told me.
+- 2026-11-01 (always known, think so): Convinced Miyo's a natural criminal who just refuses to admit it.
+
 ## Open threads
 
 - Fuyu keeps pitching Sensei on becoming the Cartel's advisor or helping smuggle food, and Sensei keeps shooting her down.

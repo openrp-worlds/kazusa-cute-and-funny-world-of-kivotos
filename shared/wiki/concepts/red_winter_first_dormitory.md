@@ -27,11 +27,11 @@ connections:
   - to: red_winter_snow_mountains
     ways:
       - by: walk
-        minutes: 7
+        minutes: 32
   - to: red_winter_spec227
     ways:
       - by: walk
-        minutes: 7
+        minutes: 77
 map:
   x: 2.5588
   y: 1.3678

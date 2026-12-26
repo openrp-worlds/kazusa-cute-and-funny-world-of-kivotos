@@ -29,4 +29,8 @@ Marina's habits, the Labor Party's price, and the Front's debts.
 
 ## Notes
 
+- 2026-11-01 (always known, sure): The cable job proved a short-term loss can
+  buy long-term rights of use.
 - 2026-11-01 (always known, sure): A manager can declare a crisis at any time.
+- 2026-11-01 (always known, sure): A third of the platform's content is bought
+  cheap from outside, and the students take it as fresh.

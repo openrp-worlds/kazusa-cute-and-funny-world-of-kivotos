@@ -19,11 +19,11 @@ connections:
   - to: abydos_closed_middle_school
     ways:
       - by: walk
-        minutes: 2
+        minutes: 30
   - to: abydos_desert
     ways:
       - by: walk
-        minutes: 3
+        minutes: 25
 map:
   x: 1.6128
   y: 3.9072

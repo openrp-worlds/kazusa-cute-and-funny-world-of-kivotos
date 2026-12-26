@@ -10,3 +10,7 @@ the GSC or SCHALE, and dragged Sensei in so we'd get first dibs. Turns out it
 was a donut stuffed with an entire whole cucumber and mint-wasabi sauce on the
 side. Shop owner gave us an extra-big one. I choked the whole thing down,
 nearly cried, and swore off experimental flavors for life.
+
+## Notes
+
+- 2026-11-01 (always known, sure): Apparently "endorsed by a member of the Gourmet Research Society," which explains everything.

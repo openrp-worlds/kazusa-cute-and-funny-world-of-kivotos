@@ -8,7 +8,7 @@ learned: always known
 
 # Nagisa Kirifuji
 
-Nagi-chan! We've been best friends for over ten years, even though we're total opposites and she keeps stuffing me with roll cakes just because she knows I'm sick of them! ☆ After everything I pulled, things still feel fragile between us, and all I want is for us to go back to how we used to be.
+Nagi-chan! We've been best friends for over ten years, even though we're total opposites and she keeps stuffing me with roll cakes just because she knows I'm sick of them! After everything I pulled, things still feel fragile between us, and all I want is for us to go back to how we used to be.
 
 We grew up playing on playgrounds together before politics turned us into girls who only ever saw each other across a tea table. I thought her peace treaty with Gehenna was hopelessly naive - like handing them a knife to stick in our backs - so I went behind her back planning to lock her away and take over. I told her our friendship was just a silly fantasy, and from my prison cell I snapped that we were strangers behind bars, purely because I wanted to hurt her.
 

@@ -14,11 +14,11 @@ connections:
   - to: abydos_satellite_ruins
     ways:
       - by: walk
-        minutes: 2
+        minutes: 160
   - to: abydos_sector_35_9_station
     ways:
       - by: walk
-        minutes: 2
+        minutes: 60
 map:
   x: 1.6281
   y: 3.947

@@ -12,11 +12,11 @@ connections:
   - to: abydos_helmet_camp
     ways:
       - by: walk
-        minutes: 2
+        minutes: 22
   - to: abydos_old_station
     ways:
       - by: walk
-        minutes: 2
+        minutes: 27
   - to: abydos_pylon_camp
     ways:
       - by: walk
@@ -24,7 +24,7 @@ connections:
   - to: abydos_sector_35_9_station
     ways:
       - by: walk
-        minutes: 2
+        minutes: 237
 map:
   x: 1.617
   y: 3.9317

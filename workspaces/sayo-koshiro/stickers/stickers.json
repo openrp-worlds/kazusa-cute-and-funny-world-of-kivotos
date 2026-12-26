@@ -1,0 +1,55 @@
+{
+  "stickers": {
+    "amused": {
+      "look": "amused, smiling as she talks"
+    },
+    "angry": {
+      "look": "angry, teeth showing, brows drawn down"
+    },
+    "annoyed": {
+      "look": "annoyed, mouth turned down"
+    },
+    "cold": {
+      "look": "cold, a shadow over the eyes, no smile"
+    },
+    "content": {
+      "look": "content, a thin, calm smile"
+    },
+    "gloomy": {
+      "look": "gloomy, brows sloped, mouth turned down"
+    },
+    "happy": {
+      "look": "happy, eyes closed, smiling"
+    },
+    "laughing": {
+      "look": "laughing, eyes closed, an open smile"
+    },
+    "menacing": {
+      "look": "menacing, a shadow over the eyes, smiling"
+    },
+    "nervous": {
+      "look": "nervous, teeth showing, a drop of sweat"
+    },
+    "neutral": {
+      "look": "neutral, level golden eyes, lips just apart"
+    },
+    "pained": {
+      "look": "pained, eyes shut, teeth clenched"
+    },
+    "serene": {
+      "look": "serene, eyes closed, lips parted"
+    },
+    "shocked": {
+      "look": "shocked, eyes wide, teeth showing"
+    },
+    "stern": {
+      "look": "stern, brows lowered, mouth set"
+    },
+    "surprised": {
+      "look": "surprised, eyes wide, lips parted"
+    },
+    "worried": {
+      "look": "worried, eyes wide, brows drawn"
+    }
+  }
+}

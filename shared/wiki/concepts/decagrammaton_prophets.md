@@ -79,3 +79,7 @@ when.
 For them memory was the same as a life. They could not make random numbers,
 which Kei used against them. At the end the vending machine spoke as a plain
 AI again, out of coffee, and was deleted.
+
+## Daath, the eleventh
+
+Outside the numbered ten stands Daath, "the wisdom of the abyss that lurks in shadow". Ain built it from the empty shells of Gebura and Chokmah during the assault on the Steel Continent, and Yuzu destroyed it piloting Neo Avant-Garde-kun.

@@ -18,3 +18,7 @@ Everyone aboard Odyssey has a story about her, and I've listened to most of them
 ## What they think of me
 
 If she ever heard my name, she'd probably just picture one of the Diving Club's quiet second-years. (doubt it)
+
+## At the Blue Hole
+
+I heard her before I saw her: a big voice, used to being obeyed. She held Sensei on her ship. I suggested we leave with the whales, and I had already called the Island. She retreated. She will be back.

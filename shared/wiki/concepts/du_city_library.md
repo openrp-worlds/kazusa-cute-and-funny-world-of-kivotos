@@ -16,11 +16,11 @@ connections:
   - to: triad_drink_bar
     ways:
       - by: walk
-        minutes: 2
+        minutes: 12
   - to: valkyrie_third_satellite_school
     ways:
       - by: walk
-        minutes: 2
+        minutes: 12
 map: { x: 2.7584, y: 2.4455 }
 ---
 

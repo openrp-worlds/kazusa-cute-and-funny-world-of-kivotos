@@ -8,11 +8,11 @@ connections:
   - to: red_winter_bear_ridge
     ways:
       - by: walk
-        minutes: 2
+        minutes: 25
   - to: red_winter_forestry_storage
     ways:
       - by: walk
-        minutes: 2
+        minutes: 35
 map:
   x: 2.7643
   y: 1.2232

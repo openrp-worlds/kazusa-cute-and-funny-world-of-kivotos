@@ -16,6 +16,7 @@ anyone see.
 
 ## Notes
 
+- 2026-11-01 (always known, sure): During the Resistance she and Iori held the main building, fighting her own leader without a single complaint.
 - 2026-11-01 (always known, think so): She used to be in Sena's club. Sena keeps asking her to come back, and she keeps turning her down politely.
 
 ## What they think of me

@@ -20,4 +20,6 @@ server origin, forcing Utaha-senpai to walk back her first excuse.
 
 ## Notes
 
+- 2026-11-01 (always known, sure): Utaha-senpai downloaded an unsigned behavior file - turned out to be building-demolition logic. Engineering and Chihiro both know.
+- 2026-11-01 (always known, sure): Froze dead the second it spotted Kanna because its prey-instinct subroutine flagged her as a bigger apex predator. Chihiro told me.
 - 2026-11-01 (always known, sure): Engineering owned the screw-up and is paying off the damage.

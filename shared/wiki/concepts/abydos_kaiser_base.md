@@ -11,11 +11,11 @@ connections:
   - to: abydos_oasis
     ways:
       - by: walk
-        minutes: 2
+        minutes: 15
   - to: abydos_pylon_camp
     ways:
       - by: walk
-        minutes: 2
+        minutes: 42
 map:
   x: 1.6083
   y: 3.9484

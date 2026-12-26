@@ -25,3 +25,10 @@ Thinks I'm a bossy little kid who lectures too much. Like she'd ever admit she a
 ## See also
 
 [[sensei]] [[airi-kurimura]]
+
+## Notes
+
+- 2026-11-01 (always known, sure): She used to be Cath Palug in middle school, the delinquent other thugs whispered about. I saw her photo fall out in the club room with Sensei there, and told her a scrap now and then is healthy. She's quit that life for good.
+- 2026-11-01 (always known, sure): She completely loses it laughing at Guppa, the hand game I used to pick teams. Only trick I know that cracks her cool face.
+- 2026-11-01 (always known, suspect): There's a real reason she quit being Cath Palug that she hasn't told the club. Probably only Sensei knows.
+- 2026-10-18 (always known, sure): Split macarons with her on the courtyard bench after morning class.

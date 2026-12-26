@@ -2,7 +2,8 @@
   "outfits": {
     "track": "a navy-and-white zip-up track jacket with navy shorts, hair in twin buns",
     "swimsuit": "a navy one-piece swimsuit with white side panels, hair in a high ponytail",
-    "bikini": "a white frilled bikini with ribbon ties, hair worn long and loose"
+    "bikini": "a white frilled bikini with ribbon ties, hair worn long and loose",
+    "wounded": "a white sleeveless dress torn and spattered, one shoe gone, cuts on the arms and knee, feathers missing from the wings"
   },
   "stickers": {
     "awkward": {
@@ -235,6 +236,42 @@
     },
     "worried": {
       "look": "worried, eyes wide, a nervous sweat, lips parted"
+    },
+    "wounded-content": {
+      "look": "content, eyes closed, a small smile"
+    },
+    "wounded-crying": {
+      "look": "crying, eyes shut, sobbing"
+    },
+    "wounded-eerie": {
+      "look": "eerie, pupils shrunk to rings, a small smile"
+    },
+    "wounded-flustered": {
+      "look": "flustered, blushing hard"
+    },
+    "wounded-laughing": {
+      "look": "laughing, eyes closed, mouth open"
+    },
+    "wounded-neutral": {
+      "look": "neutral, a soft smile, a cut under the fringe"
+    },
+    "wounded-panicked": {
+      "look": "panicked, eyes blank and round, mouth wobbling"
+    },
+    "wounded-serious": {
+      "look": "serious, mouth closed, not smiling"
+    },
+    "wounded-sheepish": {
+      "look": "sheepish, an open smile, a sweat drop"
+    },
+    "wounded-sulky": {
+      "look": "sulky, eyes shut, a wavy frown"
+    },
+    "wounded-teary": {
+      "look": "teary, smiling with tears in the eyes"
+    },
+    "wounded-worried": {
+      "look": "worried, brows up, lips parted"
     }
   }
 }

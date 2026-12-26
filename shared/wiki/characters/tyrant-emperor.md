@@ -2,6 +2,8 @@
 name: The Tyrant Emperor
 aliases:
   - Gehenna Tyrant Emperor
+  - Thunder Emperor
+  - "雷帝"
 summary: Gehenna Academy's former ruler, never named, a genius strategist and inventor who ruled with an iron fist until her own lieutenants overthrew her; she has graduated and left Kivotos.
 in:
   gehenna_school: heard of

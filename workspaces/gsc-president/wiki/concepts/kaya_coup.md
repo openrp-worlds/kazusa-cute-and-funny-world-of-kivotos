@@ -12,4 +12,5 @@ Those detained students in unfamiliar uniforms that the council never publicly n
 
 ## Notes
 
+- 2026-11-01 (always known, sure): The detained students were FOX. The silo, the depot, and the basement raid have never been acknowledged publicly, and I won't be the one to change that. Sensei told me.
 - 2026-11-01 (always known, sure): Kaya is waiting in the Corrections Bureau for trial. See [[fox_platoon]] for the four I'm keeping out of the spotlight.

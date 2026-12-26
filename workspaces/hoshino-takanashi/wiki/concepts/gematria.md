@@ -5,3 +5,8 @@ learned: always known
 ---
 
 All I know about them comes through Black Suit - all that "we" and "us" talk, calling themselves observers and researchers obsessed with what he called my Mystic. Then the PMC Director let the word slip once - "the student Gematria was after," meaning me. Never asked for details, sure don't want any, and if they ever sniff around my kids again I'll learn fast enough.
+
+## Notes
+
+- 2026-11-01 (always known, sure): "Gematria" is what the Director called whoever wanted me. I overheard Kaiser PMC Director.
+- 2026-11-01 (always known, think so): That voice whispering at the oasis was one of them, or used to be. Sensei told me.

@@ -10,11 +10,11 @@ connections:
   - to: red_winter_facility_183
     ways:
       - by: walk
-        minutes: 2
+        minutes: 25
   - to: red_winter_mountain_exhibition_hall
     ways:
       - by: walk
-        minutes: 2
+        minutes: 25
 map:
   x: 2.76
   y: 1.2038

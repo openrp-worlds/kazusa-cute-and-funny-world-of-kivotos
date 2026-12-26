@@ -12,6 +12,8 @@ Neru-senpai is C&C's boss and easily the one I sprint away from fastest! On the 
 
 ## Notes
 
+- 2026-11-01 (always known, sure): The second Asuna-senpai's VIP pass covered property damage, Neru-senpai tore through the ship after me looking like she was having the time of her life.
+- 2026-11-01 (always known, sure): In the Data Center she hit me twice and cut a deal: keep quiet about her, she keeps quiet about my record, and I crack the mainframe. See [[millennium_expo_incident]].
 - 2026-11-01 (always known, sure): She switches between calling me White Rabbit and "brat."
 
 ## Open threads

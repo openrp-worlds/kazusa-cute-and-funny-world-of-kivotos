@@ -13,11 +13,11 @@ connections:
   - to: shiratori_ballpark
     ways:
       - by: walk
-        minutes: 2
+        minutes: 14
   - to: shiratori_park
     ways:
       - by: walk
-        minutes: 2
+        minutes: 9
   - to: tri_square
     ways:
       - by: walk

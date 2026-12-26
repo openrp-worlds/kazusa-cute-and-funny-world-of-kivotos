@@ -12,6 +12,7 @@ Shouko was the Heritage League's negotiator - I caught her for an interview duri
 
 ## Notes
 
+- 2026-11-01 (always known, think so): While interviewing her, something felt super off - no hard proof, just reporter's instinct.
 - 2026-11-01 (always known, sure): Heard she's locked up now over the broadcast, no idea where or how long.
 
 ## Open threads

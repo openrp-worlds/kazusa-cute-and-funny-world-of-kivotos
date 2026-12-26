@@ -13,15 +13,15 @@ connections:
   - to: higashi_alps
     ways:
       - by: walk
-        minutes: 2
+        minutes: 200
   - to: millennium_dormitory
     ways:
       - by: walk
-        minutes: 6
+        minutes: 32
   - to: millennium_station
     ways:
       - by: walk
-        minutes: 2
+        minutes: 36
 map:
   x: 3.3239
   y: 2.4485

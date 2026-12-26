@@ -18,6 +18,8 @@ She'd do anything for Airi, too. Said she didn't care if the whole club got shut
 - 2026-11-01 (always known, sure): Out at the slum edge she refused to be my "subordinate" right up until she saw my face, then charged straight in anyway.
 - 2026-11-01 (always known, sure): She's the one who figured out Airi might be stressed over the semla - turned out she was half right.
 - 2026-11-01 (always known, sure): She made matching band T-shirts, and Airi claims they look like me. No comment.
+- 2026-10-17 (always known, sure): Helped her haul baking supplies from the campus gate back to the club room.
+
 ## What they think of me
 
 Acts like I'm a fistfight waiting to happen - laughs right along with me, though she still keeps an eye on me. (think so)

@@ -12,7 +12,7 @@ connections:
   - to: abydos_sector_35_9_station
     ways:
       - by: walk
-        minutes: 2
+        minutes: 215
 map:
   x: 1.6224
   y: 3.9395

@@ -18,6 +18,11 @@ drenched to the bone, caught a chill, and ached for days afterward. I went
 straight into "I told you so!" mode - even if I hadn't technically said it
 beforehand, I totally meant to!
 
+## Notes
+
+- 2026-11-01 (always known, sure): The squad managed to keep their park, though
+  the flood ruined most of their camp gear.
+
 ## Open threads
 
 - Nag Sensei to actually pack an umbrella before next rainy season hits!

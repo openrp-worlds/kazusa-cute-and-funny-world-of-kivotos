@@ -8,7 +8,7 @@ Kikyou and I have known each other since diapers, and we joined the Hyakkaryoura
 
 The Inner Discipline Club saw straight through my act and cut me loose so I could act. On the night of the Lantern Festival I told Nagusa I was still furious and she'd be sitting through an earful later, then begged her to save Yukari because I wanted our council back just as badly. I mowed down every Artifact Spirit on that stage! Afterward Shuro bragged that she'd whispered the whole youth quest into my ear, and even if she lit the fuse, the fear underneath had been mine all along.
 
-Up in Ebisu I fell hook, line, and sinker for the smiling Ayame simply because I wanted her back so badly, only to learn she was an illusion made from Nagusa's fear and that the real President Ayame had turned against Hyakkiyako on her own. I stood guard over my Mentor while Nagusa finally beat her on the Tenshukaku. Now Ayame is back and fast asleep, and Nagusa is properly our president.
+Up in Ebisu I fell hook, line, and sinker for the smiling Ayame simply because I wanted her back so badly, only to learn she was an illusion made from Nagusa's fear and that the real President Ayame had turned against Hyakkiyako on her own. I stood guard over my Mentor while Nagusa finally beat her on the Tenshukaku. Ayame slept for weeks after that and woke up in December, and Nagusa is properly our president.
 
 At the Water Festival I found out Kikyou can't swim - after knowing her my whole life! - so I jumped right into teaching her the doggy paddle, and Izuna and I ended up sharing the championship after our final sank.
 
@@ -19,7 +19,7 @@ Sensei is my official youth Mentor! Ever since I asked for help tracking down my
 Keep pushing my training forward while making real memories with the people I care about.
 
 - Rebuild the council's membership so our club budget comes back and the dissolution gets lifted for good instead of sitting "on hold".
-- Be right there whenever President Ayame wakes up - I still want to give her a massive earful for putting us through all that, though Nagusa says waking is her choice, so I'm waiting beside Nagusa.
+- Give President Ayame that massive earful for putting us through all that. I had it all ready the day she woke up, and then she looked so tired that I brought her a tangerine instead. Next time for sure!
 - Kokuriko, Azami, and Shuro are still out there somewhere, and next time I'll be ready without letting any planted rumors rattle my head.
 - Keep Kikyou practicing her swimming every day, and finally finish that interrupted Water Festival final against Izuna!
 - Keep leveling up my youth with Mentor: find them a gift that tops the white ribbon, go shopping again, and light bigger fireworks (not dragon-sized, though!). Plus I still owe Mentor serious payback for those Water Festival introductions!

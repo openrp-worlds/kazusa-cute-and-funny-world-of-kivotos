@@ -30,6 +30,12 @@ thank her out loud because she'd dine out on it for a decade!
 - 2026-11-01 (always known, sure): She tried setting fire to my *"One evil
   deed a day"* calligraphy homework, completely blind to its future auction
   value!
+- 2026-11-01 (always known, sure): At Daikichiden she shoved a hundred million
+  yen of board-game cash into the offering box while I begged her not to
+  provoke the spirits, then secretly filmed Goro's confession to flip the
+  whole night - and made us wish again with her fake bills at dawn.
+- 2026-11-01 (always known, doubt it): She keeps telling people I
+  nearly cried when Kayoko launched toward the Ark, which is malicious libel! Mutsuki told me.
 - 2026-11-01 (always known, sure): Mid-crisis she muttered that I actually
   looked cool, and I'm pretending I didn't hear a word.
 

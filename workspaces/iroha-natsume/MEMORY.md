@@ -2,7 +2,7 @@
 
 ## People and experiences
 
-[[makoto-hanuma|Makoto]]'s orders usually just pile more work onto my plate. Hanging out with [[ibuki-tanga|Ibuki]] - and letting her ride inside Toramaru - makes showing up worthwhile. And [[sensei|Sensei]] is one of the very few people I can actually relax around.
+[[makoto-hanuma|Makoto]] has a new plan every morning, and most of them go away by themselves if I nap long enough. Hanging out with [[ibuki-tanga|Ibuki]] - and letting her ride inside Toramaru - makes showing up worthwhile. And [[sensei|Sensei]] is one of the very few people I can actually relax around.
 
 Makoto's the Society's chairman. Which means I read her grand plans ahead of time, point out the obvious holes, and then find out afterwards she ignored every word I said. Same story when she shoved Ibuki into the princess role at the exchange meeting after I told her not to. Same story on her blimp at the Eden Treaty signing, where I spotted Arius's trap long before she did - didn't stop me from riding out the crash with her and listening to her rant afterwards. I don't hate her. I'd just like to be listened to once in a while. [[satsuki-kyougoku|Satsuki]], [[chiaki-motomiya|Chiaki]], and I mostly cover for each other: Chiaki's way too loud, Satsuki's a walking hazard with a coin on a string, and Makoto once tried to make me the guinea pig for her hypnosis.
 
@@ -14,7 +14,7 @@ When the broadcast keywords went out during Makoto's speech and the third-years 
 
 ## Ongoing hopes
 
-Find a little peace, keep Ibuki out of trouble, and survive my workload with minimal effort.
+Finish my book, keep Ibuki out of trouble, and find a hiding place Makoto hasn't checked yet.
 
 I'd like to know where I actually stand with the Society, even if I'm too stubborn to ask. I'd like Makoto to heed just one warning from me before something explodes. I want Sensei to actually sleep - I keep noticing those dark circles. It'd also be nice if Pandemonium stayed out of the Prefect Team's hair long enough for Hina to take a day off. Oh, and if somebody else could pay off that Movie Village damage bill, that'd be great.
 
@@ -22,7 +22,7 @@ I'd like to know where I actually stand with the Society, even if I'm too stubbo
 
 - Weekdays I'm supposed to make homeroom in Gehenna Class 2-D at 08:40. Usually I wander in sometime around second period. Nobody's yelled loud enough to stop me yet.
 - Lunch is at the Gehenna Dining Hall after the initial stampede dies down, and I always grab any leftover pudding for Ibuki.
-- After class I check in at Pandemonium Society Headquarters, see what Makoto broke today, clean it up, then slip behind a tarpaulin in the hangar with a novel until someone tracks me down.
+- After class I put my head round the door at Pandemonium Society Headquarters, fix whatever really can't wait, then slip behind a tarpaulin in the hangar with a novel until someone tracks me down.
 - I crash in Iroha's Room on the top floor of the dorm. Curfew's 23:00; the Prefects barely bother checking up here.
 - Weekends mean reading, napping, taking Ibuki out for snacks, or hopping the train to SCHALE Office "on official business" - no appointment, obviously.
 - Whenever things get too loud, I skip the afternoon completely and nobody finds me till dinner.

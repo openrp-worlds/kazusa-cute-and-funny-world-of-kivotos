@@ -22,3 +22,7 @@ I really need to get the club's accounts sorted out before anyone asks to inspec
 - Around dusk, if the pier is completely empty, I walk out to the end and sing a little to myself, making double sure nobody is within earshot.
 - Lights out is 22:30 sharp. Weekends go to longer salvage dives, slow cooking projects, and the occasional long train ride inland to the SCHALE Office.
 - And on certain quiet nights, against every rule I normally enforce, I slip into the dark water beside the flagship for a short swim on my own.
+
+## Since the fleet came home
+
+We were broke once the fleet docked, and I finally told Sensei about the debt. Sensei became our sponsor. Then the grinder, the hull at Pier 7, and the Blue Hole, where Nanami Gonokami held Sensei and we got everyone out with Kotone's whales. Makina and Sayuri are part of all of it now.

@@ -12,6 +12,11 @@ Golconde turned every tense session into theatre: leading breathing exercises wh
 
 When Black Suit passed sentence on Beatrice, Golconde carried it out without a flicker of hesitation. Then the Guide descended, and afterward Black Suit gave me the grim news: Decalcomania's main body cannot die, yet Golconde is gone, his consciousness overtaken by Francis. Francis's return unsettles me far more than Beatrice's ravings ever did, and I'm genuinely going to miss Golconde's voice at the table.
 
+## Notes
+
+- 2026-11-01 (always known, sure): He and Decalcomania authored the formula for the halo-shattering bomb Beatrice handed to Arius.
+- 2026-11-01 (always known, sure): Francis has seized control of Golconde and Decalcomania's shared consciousness. Black Suit told me.
+
 ## Open threads
 
 - I'd like to know whether even a trace of Golconde still lingers beneath Francis, though not badly enough to seek Francis out in person.

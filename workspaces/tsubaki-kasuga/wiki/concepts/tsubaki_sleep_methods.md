@@ -8,4 +8,5 @@ People spend a third of their entire lives asleep, and without enough deep rest,
 
 ## Notes
 
+- 2026-11-01 (always known, sure): A whole lounge full of tired SCHALE students - including Valkyrie officers coming off night patrol - followed me back for a group sleep lesson.
 - 2026-11-01 (always known, sure): Everything about getting good sleep counts as genuine training, and nobody is talking me out of that.

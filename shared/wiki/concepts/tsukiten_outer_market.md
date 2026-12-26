@@ -11,7 +11,7 @@ connections:
   - to: valkyrie_third_satellite_school
     ways:
       - by: walk
-        minutes: 2
+        minutes: 8
 map: { x: 2.7595, y: 2.4361 }
 ---
 

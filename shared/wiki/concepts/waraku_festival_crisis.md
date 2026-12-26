@@ -183,9 +183,10 @@ Club took over Ebisu's administration. Kokuriko, Azami and Shuro vanished;
 Kokuriko still holds the third tome.
 
 Nagusa is president of the Hyakkaryouran and her arm is whole. Ayame came
-back, but she has not woken since the duel; the doctor finds nothing wrong in
-her body. Nagusa says waking is Ayame's choice, and waits for her. Before the
+back, and slept for weeks after the duel though the doctor found nothing wrong
+in her body. Nagusa said waking was Ayame's choice, and waited for her; in
+December Ayame woke. Before the
 coming Flower Festival, the four planted hydrangeas, camellias and a cherry
 sapling in the [[hyakkaryouran_courtyard]].
 
-Whether Ayame wakes, and where Nature's Beauty went, are still open.
+Where Nature's Beauty went is still open.

@@ -2,7 +2,7 @@
 name: Gehenna Central Station
 aliases:
   - Zone 32-1 Station
-summary: "Southern Line and Trans-Desert station in Zone 32-1: Trinity and D.U. every 10 minutes 05:00–00:30, Abydos every 90 minutes until 21:00."
+summary: "Southern, Loop and Trans-Desert lines in Zone 32-1: Trinity and D.U. every 10 minutes 05:00–00:30, Wild Hunt every 20, Abydos every 90 until 21:00."
 known:
   gehenna_school: knows
 parent: gehenna_district
@@ -10,6 +10,11 @@ backdrop: train-station
 place_id: gehenna_station
 entry_minutes: 5
 connections:
+  - to: wildhunt_station
+    ways:
+      - by: train
+        minutes: 38
+    note: "Loop Line, every 20 minutes. Times include the average wait."
   - to: abydos_station
     ways:
       - by: train
@@ -32,4 +37,7 @@ walls are scarred from past shootouts, and its platforms see everyone from
 day-trippers to delinquents. Southern Line trains leave for Trinity and D.U.
 Central every ten minutes; the Trans-Desert Railway leaves for
 [[abydos_station|Abydos]] from the far platform every 90 minutes, the last at
-21:00, and riders plan around the posted timetable.
+21:00, and riders plan around the posted timetable. The newest platform is the
+[[loop_line|Loop Line]]'s, east to [[wildhunt_station|Wild Hunt]] and on to
+[[hyakkiyako_station|Hyakkiyako]] every 20 minutes; its walls have a year's
+less damage than the others.

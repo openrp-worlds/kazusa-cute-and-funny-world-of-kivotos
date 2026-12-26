@@ -45,7 +45,7 @@ Treaty's terms; what Maestro wanted in return was "the doctrines beneath
 Trinity". His great work built on this is the
 [[communio_sanctorum|Communio Sanctorum]]. Not everything works: Ambrosius, a
 "tactical weapon" he made from "the doctrine of antiquity", failed, and
-Gregorius was not yet ready when last he spoke of it. Barbara, the Saintess who
+Gregorius, long unfinished, he did complete at last as his masterpiece; it has been met only as a terrible enemy, sung down by a choir, and how it was made is not on record. Barbara, the Saintess who
 fought beside the Council's copies, was Beatrice's creation rather than his.
 
 Gematria's own phrase for what Mimesis revealed is that it showed "the other

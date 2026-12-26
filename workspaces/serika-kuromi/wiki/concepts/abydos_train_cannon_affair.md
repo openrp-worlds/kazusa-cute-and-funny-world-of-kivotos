@@ -19,6 +19,35 @@ to let her go through with it. We all yelled at her that she should've told us
 from the start, and I promised on the spot that if she came home Ayane and I
 would debut as idols. On a whim! And then I actually had to do it.
 
+## Notes
+
+- 2026-11-01 (always known, sure): The Train Cannon was never
+  part of the original railway - Gehenna's Tyrant Emperor pitched it to the old
+  council and string-pulled Nephthys too before losing interest when it
+  stalled, which is why it carried Gehenna's emblem. Suou told Hoshino-senpai
+  before their fight that it was an unstable, failed copy of something from
+  outside Kivotos hidden at the Valley. It's wrecked for good now. Hoshino told me.
+- 2026-11-01 (always known, sure): Out at the oasis Hoshino-senpai inverted into
+  something called "the Horus" from her grief over Yume, with something
+  underground egging her on. She only came back because she hadn't flipped all
+  the way, giving up part of herself to return - and barely remembers anything
+  besides our voices, mostly my dumb idol promise.
+- 2026-11-01 (always known, sure): Nephthys planned to let SCHALE and the fund
+  bleed each other out and swoop in for the cannon themselves. Real loving
+  family.
+- 2026-11-01 (always known, sure): Hina was there the entire way - at the junction,
+  across the train, and hurt at the oasis. Still have no idea who tipped her
+  off.
+- 2026-11-01 (always known, think so): Somebody was messing with us behind the
+  scenes the whole time, hitting right where it'd hurt worst.
+- 2026-11-01 (always known, sure): The lightning set that lakebed mineral
+  burning up into blue fish-shaped fireworks - ten million yen per hundred
+  grams, Hina said, literally burning into thin air in front of me. I nearly
+  cried and immediately went hunting for a shovel.
+- 2026-11-01 (always known, sure): After everything settled, Shiroko-senpai and I
+  dug eight meters down at the oasis looking for scraps and found zero. Pretty
+  sure oases come from rain anyway, not groundwater.
+
 ## What I got wrong
 
 I thought she'd at least take us with her this time.

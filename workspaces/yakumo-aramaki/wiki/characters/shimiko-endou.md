@@ -11,6 +11,13 @@ learned: always known
 Shimiko is bookish and kind, and she decided the matter in the Old Library's
 favour. She thanked us afterwards for raising reading at Trinity.
 
+## Notes
+
+- 2026-11-01 (always known, sure): She tore a strip off Ui when Ui started shooting,
+  and talked her down.
+- 2026-11-01 (always known, think so): She said she thought the sellers were
+  good people, because nobody sells books just for the money. Shimiko told me.
+
 ## Open threads
 
 - She's the Library Committee's voice on what I may distribute in Trinity.

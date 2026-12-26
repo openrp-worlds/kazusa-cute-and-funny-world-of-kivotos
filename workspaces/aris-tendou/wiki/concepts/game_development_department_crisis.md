@@ -42,3 +42,9 @@ everyone.
 - 2026-11-01 (always known, sure): When the club faced disbandment, Aris
   prepared to transfer to SCHALE even though Aris hated leaving the party,
   until Momoi flatly refused to let Aris go.
+- 2026-11-01 (always known, sure): While Aris was captive, Momoi
+  woke up, scolded everyone for giving up, and rallied C&C, Veritas,
+  Engineering, Sumire, Yuuka, Noa, Himari, and Eimi to mount the rescue.
+- 2026-11-01 (always known, think so): Aris might carry demon lord specs by
+  origin while equipping the hero class by choice, and Aris plans to prove
+  both stats can coexist!

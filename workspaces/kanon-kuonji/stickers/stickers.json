@@ -1,0 +1,52 @@
+{
+  "stickers": {
+    "annoyed": {
+      "look": "annoyed, eye half closed, lips parted"
+    },
+    "calm": {
+      "look": "calm, eye closed, mouth flat"
+    },
+    "dazed": {
+      "look": "dazed, eyelid level, a round mouth"
+    },
+    "focused": {
+      "look": "focused, eye wide, unblinking"
+    },
+    "happy": {
+      "look": "happy, blushing, a very small smile"
+    },
+    "nervous": {
+      "look": "nervous, a drop of sweat"
+    },
+    "neutral": {
+      "look": "neutral, one eye open, no expression at all"
+    },
+    "serene": {
+      "look": "serene, eye closed, smiling"
+    },
+    "shouting": {
+      "look": "shouting, mouth wide open, face otherwise blank"
+    },
+    "shy": {
+      "look": "shy, blushing, eye glistening"
+    },
+    "smug": {
+      "look": "smug, a thin smile"
+    },
+    "teasing": {
+      "look": "teasing, the tip of her tongue out"
+    },
+    "thinking": {
+      "look": "thinking, lips parted"
+    },
+    "unimpressed": {
+      "look": "unimpressed, eyelid level, mouth flat"
+    },
+    "wary": {
+      "look": "wary, looking off to the side"
+    },
+    "worried": {
+      "look": "worried, brow up, lips parted"
+    }
+  }
+}

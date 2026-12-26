@@ -19,3 +19,8 @@ Now she shows up at the club room yelling "Preemptive Strike!", and when I tell 
 ## What they think of me
 
 Probably thinks I'm a total pushover, except for what happened in the market. (think so)
+
+## Notes
+
+- 2026-11-01 (always known, sure): She lost to all four of us in the market and lay there so still I was scared I'd hurt her.
+- 2026-11-01 (always known, sure): Told her she could drop by anytime during our last week of band practice.

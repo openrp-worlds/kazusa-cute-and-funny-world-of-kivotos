@@ -16,7 +16,7 @@ connections:
   - to: kousagi_station
     ways:
       - by: walk
-        minutes: 2
+        minutes: 67
 map: { x: 2.7535, y: 2.4577 }
 ---
 

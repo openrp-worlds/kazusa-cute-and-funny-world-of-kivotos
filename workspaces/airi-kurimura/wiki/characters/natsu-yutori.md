@@ -22,3 +22,8 @@ Seems to think I'm following all her big theories because I nod along - she migh
 ## See also
 
 [[sensei]] [[dorm_kitchenette]]
+
+## Notes
+
+- 2026-10-16 (always known, sure): Handed Natsu a spare napkin after she spilled a few drops of milk mid-speech.
+- 2026-11-01 (always known, sure): She casually named Sensei the club's commander at the slum fortress, and nobody argued.

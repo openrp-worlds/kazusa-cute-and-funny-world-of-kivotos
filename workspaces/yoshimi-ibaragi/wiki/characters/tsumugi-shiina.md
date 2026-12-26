@@ -13,6 +13,11 @@ found her asleep in a park at dawn. Her own concert is wild: she screams
 at the crowd and Natsu was shaken. I learned my first chords because of her
 songs, and I'm a little jealous of how easy it looks.
 
+## Notes
+
+- 2026-11-01 (always known, sure): At her concert she screamed at the crowd, and
+  Natsu said she looked like her.
+
 ## What they think of me
 
 I think she's forgotten my name. (doubt it)

@@ -12,6 +12,7 @@ in.
 
 ## Notes
 
+- 2026-11-01 (always known, sure): Yuuka-san never changed the records server's password; Chihiro-san plans to talk to Koyuki-san about server security.
 - 2026-11-01 (always known, sure): Seminar's own president, Rio-san, built Eridu in secret and vanished afterward.
 
 ## Open threads

@@ -14,6 +14,13 @@ that room's wallpaper by heart! I've fought her twice and beat her both times.
 Nothing personal against her, except trying to buy an author off with medals is
 an insult to my soul!
 
+## Notes
+
+- 2026-11-01 (always known, sure): She and Tomoe lost to the Front both times we
+  clashed in the snowfields.
+- 2026-11-01 (always known, think so): She definitely knows the Self-Reflection Room
+  from the inside.
+
 ## What they think of me
 
 A repeat troublemaker who refuses to stay purged, which is honestly pretty much

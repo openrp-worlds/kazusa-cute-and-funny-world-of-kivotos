@@ -18,3 +18,8 @@ jealous - both of my iron tongue and of me clocking out early - and said `"I'm
 jealous,"` so I told 'em to clock out too! Couldn't, though. Poor Sensei.
 
 Pretty sure that's the day Sensei became mine a little bit. Not for work stuff.
+
+## Notes
+
+- 2026-11-01 (always known, sure): Clocked out purely to hang out with Sensei.
+  Told Sensei right out; definitely didn't tell the Overseer!

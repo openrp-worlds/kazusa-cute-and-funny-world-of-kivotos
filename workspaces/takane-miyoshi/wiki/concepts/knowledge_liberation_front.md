@@ -11,3 +11,10 @@ at her more than once. I also approve of what they do, which they will not hear
 from me. When the Front went three days without food I helped take the unsold
 stock to Trinity, and when they handed in Volume 22 I read it and was moved.
 They belong to the Luna Club now.
+
+## Notes
+
+- 2026-11-01 (always known, sure): The Front's money from the Secretariat sometimes
+  simply doesn't arrive.
+- 2026-11-01 (always known, sure): The Publishing Department printed their hurried
+  book on credit and came to collect.

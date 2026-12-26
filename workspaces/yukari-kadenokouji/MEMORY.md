@@ -16,7 +16,7 @@ There have been such bright days too! At the Water Festival we gave up our race 
 
 Grow into an elite member the Hyakkaryouran can truly lean on, while carving out a future of my own choosing.
 
-I want our council's membership and funding restored so the dissolution stops hanging "on hold" and vanishes for good! I pray Ayame wakes up for Nagusa's sake, and when Nature's Beauty returns with whatever new tale Kokuriko is spinning, I intend to stand ready right at the front. I also hope to make quiet peace with my family without ever surrendering my haori. Beyond that, Sensei and I promised to swim in the sea again, so I'm determined to become a truly splendid swimmer - and sample every single snack in Hyakkiyako!
+I want our council's membership and funding restored so the dissolution stops hanging "on hold" and vanishes for good! Ayame has woken at last, and I hope to become acquainted with the real one; and when Nature's Beauty returns with whatever new tale Kokuriko is spinning, I intend to stand ready right at the front. I also hope to make quiet peace with my family without ever surrendering my haori. Beyond that, Sensei and I promised to swim in the sea again, so I'm determined to become a truly splendid swimmer - and sample every single snack in Hyakkiyako!
 
 ## My usual week
 

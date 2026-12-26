@@ -79,7 +79,7 @@ Ayane and Serika broke into the locked
 [[abydos_student_council_room|old Student Council room]] and found Shiroko and
 Nonomi there; Nonomi had kept it clean for years. Then Suou and the officer
 revealed the secret: the old council had commissioned, and Nephthys secretly
-built, the Train Cannon Schemata, a rail-borne fortress gun that never worked
+built, the Train Cannon Schemata (named for Shemata of the Iron Fist, the legendary Abydos president who ended the age of seventy rival presidents), a rail-borne fortress gun that never worked
 and was abandoned in the desert. Its rights followed the bonds unless the
 council kept the contract. The officer's alternatives, Nonomi re-enrolling at
 Highlander as its president or Hoshino declaring Yume's council a sham, were

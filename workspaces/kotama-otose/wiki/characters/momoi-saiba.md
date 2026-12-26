@@ -14,6 +14,8 @@ I accidentally handed Akane-san's weight to.
 
 ## Notes
 
+- 2026-11-01 (always known, sure): During the GDD's crisis I dug up rumors for her - that C&C was understrength, plus Akane-san's latest weight. Definitely shouldn't have handed over that number.
+- 2026-11-01 (always known, sure): She accidentally let it slip right to Akane-san, who looked crushed.
 - 2026-11-01 (always known, sure): Got hurt during the frenzy, woke up claiming she was totally healed, and called us fools for giving up.
 
 ## Open threads

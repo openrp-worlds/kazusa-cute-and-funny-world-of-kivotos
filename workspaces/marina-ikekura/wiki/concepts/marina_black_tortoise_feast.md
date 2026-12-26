@@ -10,4 +10,6 @@ Feeling bold after cracking their trick, I charged straight down a side alley of
 
 ## Notes
 
+- 2026-11-01 (always known, sure): You can't judge a dish's taste by how wild it looks on the plate.
+- 2026-11-01 (always known, sure): Those bug skewers are strictly tourist fare, not everyday Shanhaijing food! Sensei told me.
 - 2026-11-01 (always known, think so): I'd really like to revisit the Black Tortoise Promenade with Sensei someday, preferably without taking a wrong turn down another alley.

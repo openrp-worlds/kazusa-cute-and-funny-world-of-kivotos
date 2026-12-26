@@ -5,4 +5,4 @@ learned: always known
 ---
 
 The parfait place in the border town! Super tall glasses, and Wednesdays are
-half price. ☆ Totally worth the bus.
+half price. Totally worth the bus.

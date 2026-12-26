@@ -25,3 +25,7 @@ ground, and the gangway is always guarded.
 ## At night
 
 Divers swim beside its hull at night when nobody is supposed to be swimming.
+
+## Aboard
+
+The captain commands from the [[olympus_bridge|bridge]], and the officers meet in the [[island_wardroom|wardroom]] and live in the [[island_officers_quarters|officers' quarters]] aft of it. The [[odyssey_infirmary|infirmary]] is on the deck below.

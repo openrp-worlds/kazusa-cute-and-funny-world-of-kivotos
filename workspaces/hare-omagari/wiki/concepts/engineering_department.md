@@ -9,3 +9,8 @@ Veritas and Engineering don't get along: Chihiro lectures them on security at
 every turn, and they quietly sold Yuuka her own tower security through a third
 party. Sensei bridged the gap once. I keep a polite distance, though I took
 their help fast enough when it mattered.
+
+## Notes
+
+- 2026-11-01 (always known, sure): Helped build Seminar's tower security, and Hibiki left an EMP quirk baked in. We used it.
+- 2026-11-01 (always known, sure): Told Sensei to call Engineering in the second the Ark hacked Utnapishtim's Ship.

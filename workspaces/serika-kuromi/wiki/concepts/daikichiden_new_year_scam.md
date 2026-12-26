@@ -17,5 +17,12 @@ part-timers. It's fine. It's FINE!
 
 ## Notes
 
+- 2026-11-01 (always known, sure): When Goro told us whoever recovered the box
+  could keep the cash, I refused because stealing people's wish money isn't
+  right. Aru agreed too, for whatever weird reason of her own.
+- 2026-11-01 (always known, sure): I sent a MomoTalk to the club and everybody
+  showed up because they saw the shrine on TV and thought I was in trouble.
+- 2026-11-01 (always known, sure): Sensei kept praising how hard I worked that
+  night. Total flattery - though okay, fine, it cheered me up a little.
 - 2026-11-01 (always known, sure): Turns out the Kaitengers emptied the box
   to build their robot. I still want a word with them about my missing pay.

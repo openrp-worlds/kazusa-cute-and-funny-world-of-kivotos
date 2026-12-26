@@ -10,6 +10,11 @@ learned: always known
 
 Hare's the other half of that Veritas duo! She unlocks doors, and even after swearing she wouldn't hack anymore, she still hacked right in to help us out. Always nice meeting someone else who appreciates an open lock!
 
+## Notes
+
+- 2026-11-01 (always known, sure): She popped open the room where Sensei had been locked up.
+- 2026-11-01 (always known, sure): She casually suggested smashing first-floor windows as Plan B.
+
 ## What they think of me
 
 Thinks I make a great alibi. (think so)

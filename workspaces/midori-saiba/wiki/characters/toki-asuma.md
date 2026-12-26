@@ -14,6 +14,9 @@ At the mansion she kept staring at us until I realized she just didn't know how 
 
 ## Notes
 
+- 2026-11-01 (always known, sure): She lent us Neru's spare maid uniforms without telling Neru, though Neru figured it out immediately.
+- 2026-11-01 (always known, sure): She claims she helped design Abi-Eshuh, which I believe - though I still refused to let anyone else design our battle suits up north. Toki told me.
+- 2026-11-01 (always known, sure): She double-checked my battle suit designs with Kei on the Steel Continent, right before Malkuth crushed her armor in a single hit.
 - 2026-11-01 (always known, sure): She keeps rewriting our past adventures so she's the main heroine of the club, even when she wasn't even there.
 
 ## Open threads

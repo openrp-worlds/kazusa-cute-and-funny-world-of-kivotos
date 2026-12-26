@@ -1,4 +1,7 @@
 {
+  "outfits": {
+    "wounded": "her white kimono coat torn and stained, one stocking ripped, a smudge on the cheek"
+  },
   "stickers": {
     "annoyed": {
       "look": "annoyed, half-lidded eyes, mouth flat, closed fan at chin"
@@ -35,6 +38,36 @@
     },
     "thinking": {
       "look": "thinking, eyes closed, lips pressed, closed fan at chin"
+    },
+    "wounded-annoyed": {
+      "look": "annoyed, eyes open, mouth turned down"
+    },
+    "wounded-eerie": {
+      "look": "eerie, a shadow over open golden eyes"
+    },
+    "wounded-laughing": {
+      "look": "laughing, eyes closed, mouth open"
+    },
+    "wounded-neutral": {
+      "look": "neutral, eyes closed, the usual smile, a smudged cheek"
+    },
+    "wounded-pained": {
+      "look": "pained, one eye open, sweating, teeth showing"
+    },
+    "wounded-serious": {
+      "look": "serious, eyes barely open, no smile"
+    },
+    "wounded-sheepish": {
+      "look": "sheepish, laughing with a sweat drop"
+    },
+    "wounded-shy": {
+      "look": "shy, eyes lowered, blushing"
+    },
+    "wounded-smug": {
+      "look": "smug, golden eyes open, smiling"
+    },
+    "wounded-surprised": {
+      "look": "surprised, eyes open, mouth open"
     }
   }
 }

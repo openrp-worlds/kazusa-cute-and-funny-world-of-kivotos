@@ -21,6 +21,10 @@ five inks. When she's unreachable, my thoughts spin in circles; the second
 she's back in the room, I feel like I can handle any mess Gehenna throws at
 us.
 
+I have never once been angry with her. Frightened for her, constantly. People who
+hear me raise my voice in that corridor ought to look at who I'm raising it to:
+it's never her.
+
 She's caught me lying to her twice. The first time, I took our squads into
 Abydos and claimed I was patrolling downtown - only for her to call while she
 was already standing on the field. The second time, I fabricated a whole

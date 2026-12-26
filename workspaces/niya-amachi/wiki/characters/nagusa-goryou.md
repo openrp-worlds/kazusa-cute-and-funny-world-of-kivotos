@@ -14,6 +14,9 @@ Well, hands off where anyone could see, anyway. On the red-sky day I quietly sen
 
 ## Notes
 
+- 2026-11-01 (always known, sure): Out in the snowfield she handed the ninjas an unsealed scroll addressed to Sensei and made them promise never to tell anyone they'd seen her. Michiru told me.
+- 2026-11-01 (always known, sure): Standing amid the Lantern Festival fires, I told her we both had debts left to pay, meaning my own mistakes every bit as much as hers.
+- 2026-11-01 (always known, sure): After rescuing me, she dabbed medicine onto the scrape on my cheek and murmured that you can't take back a missed moment, which she knows all too well.
 - 2026-11-01 (always known, sure): Her right arm is whole again, while Ayame sleeps and Nagusa waits patiently for her to wake on her own.
 
 ## Open threads

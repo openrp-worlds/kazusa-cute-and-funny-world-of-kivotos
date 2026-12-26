@@ -16,6 +16,12 @@ Airi's the calm one, which is good because, uh, someone has to keep me from blow
 
 She thinks I'm loud and bossy, then turns around and calls me sweet underneath. I'm NOT sweet! (think so)
 
+## Notes
+
+- 2026-11-01 (always known, sure): She's the one who dragged us into Sugar Rush, and she kept practicing even when she was two sheets behind everyone else. The club wouldn't even exist without her.
+- 2026-11-01 (always known, think so): At the cells she broke down crying and said she felt like the weak link, like our "just okay is fine" meant she didn't bring anything special. Turns out it wasn't just stress over the semla after all. Airi told me.
+- 2026-11-01 (always known, suspect): There's still something she hasn't told us. She hides her worries from me because she figures I'll get loud about it - and yeah, okay, she's probably right.
+
 ## Open threads
 
 - Keep an eye on her. If she goes quiet like that again, I'm dragging the truth out of her myself.

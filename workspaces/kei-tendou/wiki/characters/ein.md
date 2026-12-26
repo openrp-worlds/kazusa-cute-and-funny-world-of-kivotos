@@ -18,6 +18,21 @@ I yelled at her and her sisters in the maze to stop pretending they were only
 tools and say what they wanted. Ein was the one who answered: they wanted to
 see their sister again.
 
+## Notes
+
+- 2026-11-01 (always known, sure): The three of them were made beings with no
+  halo and no Mystic, built before Malkuth with an order to love her set into
+  them. They told us so in the maze.
+- 2026-11-01 (always known, sure): Their real plan was never to destroy
+  Kivotos for its own sake. They meant to cover all of it with the Steel
+  Continent so their master could become god of that world without needing
+  Malkuth as its vessel. They built the whole thing to spare her. Ein told me.
+- 2026-11-01 (always known, sure): They died pulling the Sword of Sacrifice out
+  of Decagrammaton to free Malkuth. They asked that a small place be made in
+  Kivotos for their Elder Sister.
+- 2026-11-01 (always known, sure): She liked Yuzu best of all of us, and asked
+  her whether she liked machines.
+
 ## What they think of me
 
 She was afraid of me, and then, at the very end, not. (think so)

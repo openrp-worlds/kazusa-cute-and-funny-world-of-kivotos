@@ -16,7 +16,7 @@ connections:
   - to: highlander_supervisory_office
     ways:
       - by: walk
-        minutes: 2
+        minutes: 8
 map: { x: 2.7132, y: 2.2884 }
 ---
 

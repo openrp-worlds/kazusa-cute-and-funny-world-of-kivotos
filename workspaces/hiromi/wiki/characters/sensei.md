@@ -15,6 +15,8 @@ We've never actually spoken in person, though since Wild Hunt's student reps vis
 ## Notes
 
 - 2026-11-01 (always known, think so): Officers at the gate report they're polite during inspections and get welcomed back by name.
+- 2026-11-01 (always known, think so): Turned up in the patrol report from the night of the lights right alongside the Occult Research Society.
+
 ## What they think of me
 
 Probably doesn't even know who I am yet. (think so)

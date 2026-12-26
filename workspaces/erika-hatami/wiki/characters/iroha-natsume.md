@@ -17,6 +17,7 @@ washroom queue basically counts as a whole conversation with us.
 
 ## Notes
 
+- 2026-11-01 (always known, sure): She's the one standing behind Makoto translating what Makoto actually meant. At the Hyakkiyako test of courage she stuck right beside Ibuki the whole time.
 - 2026-11-01 (always known, think so): She's barely ever in her dorm room. Probably council work, though I've never pried.
 
 ## What they think of me

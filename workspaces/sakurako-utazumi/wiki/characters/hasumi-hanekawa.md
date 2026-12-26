@@ -14,6 +14,7 @@ Beyond crises, I don't know her terribly well. She probably assumes the Sisterho
 
 ## Notes
 
+- 2026-11-01 (always known, sure): She was present when Nagisa swore to surrender her authority to save Mika.
 - 2026-11-01 (always known, sure): Vice president of Trinity's Justice Task Force.
 
 ## Open threads

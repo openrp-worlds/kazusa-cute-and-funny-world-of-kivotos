@@ -21,5 +21,7 @@ fee because I was a new customer Sensei brought.
 
 ## Notes
 
+- 2026-11-01 (always known, doubt it): The base fee can't have covered all that
+  work. The owner just liked me. ...Right?
 - 2026-11-01 (always known, sure): I promised the owner I'd take really good
   care of it.

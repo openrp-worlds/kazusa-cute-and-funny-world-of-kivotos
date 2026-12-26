@@ -16,8 +16,8 @@ know it as the Dorm Supervisory Unit. Its officers wear uniforms, speak in a
 formal register about "peaceful cooperation", and are everywhere: at the
 [[wildhunt_gate|main gate]], on patrol across the campus, at the
 [[wildhunt_supervisory_post|post]] in the arch of the Dormitory Quarter, and
-on guard wherever art of value is kept. It is led by a Captain whom students
-rarely see.
+on guard wherever art of value is kept. It is led by its Captain,
+[[sayo-koshiro|Sayo Koshiro]], whom students rarely see.
 
 The Council is proud that it is not the Valkyrie, and makes a point of telling
 the people it stops that they do not have the right to remain silent. Its gate
@@ -30,8 +30,10 @@ shattered windows.
 
 ## Officers
 
-- The Captain gives the standing orders, among them the strict gate
-  inspections. Students rarely see her, and her name is seldom heard.
+- [[sayo-koshiro|Sayo Koshiro]], the Captain, gives the standing orders, among
+  them the strict gate inspections. Students rarely see her; those who do are
+  frightened for about a minute and then find that they are having a chat.
+- [[hiromi|Hiromi]], the Vice Captain, runs the squads and the paperwork.
 - Officers and squads. Among the officers, Miria is known as the most lenient,
   the one who lets people off with a warning.
 

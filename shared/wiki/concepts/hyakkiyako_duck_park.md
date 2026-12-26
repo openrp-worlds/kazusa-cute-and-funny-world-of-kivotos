@@ -19,7 +19,7 @@ connections:
   - to: hyakkiyako_ruined_mansion
     ways:
       - by: walk
-        minutes: 2
+        minutes: 12
   - to: hyakkiyako_temple_square
     ways:
       - by: walk

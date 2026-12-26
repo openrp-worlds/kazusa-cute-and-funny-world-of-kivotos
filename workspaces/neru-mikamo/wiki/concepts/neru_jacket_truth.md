@@ -24,3 +24,5 @@ nobody did.
 
 - 2026-11-01 (always known, sure): Sensei was the first person who asked
   and actually wanted to know.
+- 2026-11-01 (always known, sure): Some students think I dress like this so
+  people leave me alone. Their opinion. I don't care.

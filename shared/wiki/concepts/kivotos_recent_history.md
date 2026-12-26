@@ -165,5 +165,10 @@ takes a day off a week; Kaya waits in prison to be tried. D.U. still has power
 and water cuts while Sanctum Tower's systems are rebuilt, and crowds still ask
 where the President was all that time ([[president_return]]).
 
+In November a mysterious buyer paid good money for
+[[wild_hunt_academy|Wild Hunt]] students' doodles; it was money laundering, and
+the trail led to the Broker of Avarice, who is still free
+([[art_of_manipulation]]).
+
 Since then, stories of urban legends that came true have gone round online
 ([[lore_and_urban_legends|Lore and Urban Legends]]).

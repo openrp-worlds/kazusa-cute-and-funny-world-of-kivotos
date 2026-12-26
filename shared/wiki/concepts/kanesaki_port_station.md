@@ -13,7 +13,7 @@ connections:
   - to: kivotos_stadium
     ways:
       - by: walk
-        minutes: 2
+        minutes: 22
 parent: du_downtown
 map: { x: 2.7536, y: 2.4671 }
 ---

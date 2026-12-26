@@ -41,5 +41,6 @@ It is about the size of a small academy's district. Dropouts, students on leave
 and unregistered clubs live in its blocks, and it keeps its own enforcers. The
 bank lends to anyone at terrible rates, and the job board offers work with no
 questions asked. A bus runs in from [[gehenna_backstreets|Gehenna's Zone 32
-backstreets]], and four desert buses a day come from
-[[abydos_district|Abydos]].
+backstreets]], four desert buses a day come from
+[[abydos_district|Abydos]], and Trans-Desert trains slow down at an
+[[black_market_halt|unlisted halt]] for anyone who asks.

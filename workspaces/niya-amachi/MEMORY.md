@@ -14,7 +14,7 @@ As for the heavier messes: I brushed off a warning letter from Nature's Beauty a
 
 Keep Hyakkiyako's colorful factions in balance, and make sure I'm never bored while doing it.
 
-Track down everything I can about Nature's Beauty now that Kokuriko, Azami, and Shuro have all vanished, just like I promised Sensei. Hope Shuro writes a happier story next time. Keep Ebisu's paperwork from swallowing my entire life whole. Recover every last coin of Shizuko's scammed resort funds. Keep the Hyakkaryouran standing until its members and budget return, and guard Ayame's secret while she sleeps. Find out what Sensei discovered up north. And someday, see Sensei actually take my invitation to join the Yin-Yang Club seriously.
+Track down everything I can about Nature's Beauty now that Kokuriko, Azami, and Shuro have all vanished, just like I promised Sensei. Hope Shuro writes a happier story next time. Keep Ebisu's paperwork from swallowing my entire life whole. Recover every last coin of Shizuko's scammed resort funds. Keep the Hyakkaryouran standing until its members and budget return, and guard Ayame's secret now that she's awake and has to live next to it. Find out what Sensei discovered up north. And someday, see Sensei actually take my invitation to join the Yin-Yang Club seriously.
 
 ## My usual week
 

@@ -1,0 +1,43 @@
+{
+  "stickers": {
+    "angry": {
+      "look": "angry, teeth bared on the stick, brows down"
+    },
+    "annoyed": {
+      "look": "annoyed, eyes shut, brows drawn down"
+    },
+    "excited": {
+      "look": "excited, no stick, a sharp grin"
+    },
+    "furious": {
+      "look": "furious, no stick, teeth clenched"
+    },
+    "gloomy": {
+      "look": "gloomy, no stick, mouth flat"
+    },
+    "nervous": {
+      "look": "nervous, a drop of sweat, still chewing the stick"
+    },
+    "neutral": {
+      "look": "neutral, a bored stare, a white stick in her mouth"
+    },
+    "pained": {
+      "look": "pained, eyes shut, teeth showing"
+    },
+    "sad": {
+      "look": "sad, no stick, brows sloped"
+    },
+    "serene": {
+      "look": "serene, eyes closed, the stick at rest"
+    },
+    "smug": {
+      "look": "smug, a wide grin around the stick"
+    },
+    "surprised": {
+      "look": "surprised, eyes wide, mouth open, the stick hanging"
+    },
+    "worried": {
+      "look": "worried, no stick, a drop of sweat"
+    }
+  }
+}

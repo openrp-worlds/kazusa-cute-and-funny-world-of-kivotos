@@ -11,3 +11,4 @@ I pay close attention to expressions, ruffled sleeves, and what people leave uns
 ## Notes
 
 - 2026-11-01 (always known, sure): Iroha caught on afterward that I was simply reading emotions rather than thoughts.
+- 2026-11-01 (always known, think so): Truthfully, I enjoy being seen as a tiny bit mysterious more than a proper lady should admit.

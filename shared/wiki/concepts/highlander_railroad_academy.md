@@ -59,7 +59,9 @@ Highlander's crews began clearing the abandoned Trans-Desert line in the
 Abydos desert, which drew the academy into the
 [[abydos_train_cannon_affair|Train Cannon Affair]]. Since then Highlander and
 Nephthys have been restoring the Abydos railway: three sections are opening,
-and the Abydos Central line is meant to run by winter. Around the same time,
+and the Abydos Central line is meant to run by winter. The academy's other
+great project is the [[loop_line|Loop Line]] round the outer districts, open
+from Gehenna to Red Winter and still one gap short of a ring. Around the same time,
 rumours went round the academy that [[sensei]] of [[schale]] had once blown
 up a Highlander train.
 

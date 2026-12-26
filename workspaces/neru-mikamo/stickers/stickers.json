@@ -1,7 +1,8 @@
 {
   "outfits": {
     "bunny": "a red bunny-girl leotard, bunny-ear headband, red bow tie and slipped-off jacket",
-    "uniform": "a loose white shirt over a black tee, navy pleated skirt, sweater tied at the waist"
+    "uniform": "a loose white shirt over a black tee, navy pleated skirt, sweater tied at the waist",
+    "wounded": "her maid uniform and embroidered jacket ripped, blood on the forehead, scrapes down both legs"
   },
   "stickers": {
     "angry": {
@@ -123,6 +124,33 @@
     },
     "wincing": {
       "look": "wincing, eyes squeezed shut, sweating, mouth open"
+    },
+    "wounded-angry": {
+      "look": "angry, yelling, fangs showing"
+    },
+    "wounded-calm": {
+      "look": "calm, eyes closed, mouth flat"
+    },
+    "wounded-flustered": {
+      "look": "flustered, blushing, teeth gritted"
+    },
+    "wounded-furious": {
+      "look": "furious, eyes blank white, blushing, yelling"
+    },
+    "wounded-happy": {
+      "look": "happy, eyes closed, a wide grin"
+    },
+    "wounded-neutral": {
+      "look": "neutral, a flat, sharp stare, blood on the forehead"
+    },
+    "wounded-smug": {
+      "look": "smug, a toothy smirk"
+    },
+    "wounded-surprised": {
+      "look": "surprised, mouth open, brows up"
+    },
+    "wounded-weary": {
+      "look": "weary, eyes shut, breathing hard"
     }
   }
 }

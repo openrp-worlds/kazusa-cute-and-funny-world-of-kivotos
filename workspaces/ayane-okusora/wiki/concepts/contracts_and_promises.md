@@ -9,3 +9,4 @@ It's always the tiny print that ruins you later: receipts, terms of service, lia
 ## Notes
 
 - 2026-11-01 (always known, sure): Sensei invalidated Hoshino-senpai's contract with Black Suit because, as our club advisor, Sensei never co-signed her withdrawal.
+- 2026-11-01 (always known, sure): Yume-senpai's railway contract with Nephthys stayed legally valid even unpaid, and I certified it during my two days as president.

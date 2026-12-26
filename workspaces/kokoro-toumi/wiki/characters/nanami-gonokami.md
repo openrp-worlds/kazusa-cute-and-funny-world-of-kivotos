@@ -13,3 +13,7 @@ Everyone aboard the fleet has some story about her: that she could read wind and
 ## What they think of me
 
 She's almost certainly never heard my name. (doubt it)
+
+## At the Blue Hole
+
+Now I have met her. She planted a bomb on the hull we were cleaning, held Sensei hostage at the Blue Hole and told us to dive for her or become figureheads. I refused. The whales did the rest. She retreated, and she was not caught. I would like very much never to see that hat again.

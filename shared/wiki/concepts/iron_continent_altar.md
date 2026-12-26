@@ -16,11 +16,11 @@ connections:
   - to: netzach_citadel
     ways:
       - by: walk
-        minutes: 4
+        minutes: 10
   - to: yesod_wall
     ways:
       - by: walk
-        minutes: 4
+        minutes: 10
 map:
   x: 4.4456
   y: 1.2825

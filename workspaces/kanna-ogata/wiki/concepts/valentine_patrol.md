@@ -10,4 +10,6 @@ As for why Wakamo showed up in D.U. at all, she came to cause chaos like she alw
 
 ## Notes
 
+- 2026-11-01 (always known, sure): The Remedial Knights' captain marched her complaint about our red tape straight up to the Security Director General, and honestly I can't fault her for it. Kirino told me.
+- 2026-11-01 (always known, think so): Wakamo hit D.U. purely to start a riot; there's no other sensible explanation.
 - 2026-11-01 (always known, sure): The Fox of Calamity is still on the loose.

@@ -3,7 +3,8 @@
     "gym": "a white-and-navy zip-up track jacket over a white shirt, with dark shorts",
     "swimsuit": "a navy one-piece swimsuit with white trim and white side panels",
     "bikini": "a pink frilled bikini with a bow, a sheer striped wrap and a bead necklace",
-    "racing": "a red cropped racing jacket, a pleated mini skirt and aviator sunglasses on the head"
+    "racing": "a red cropped racing jacket, a pleated mini skirt and aviator sunglasses on the head",
+    "wounded": "her black-and-white uniform dress scorched and frayed, scratches on both cheeks and hands"
   },
   "stickers": {
     "angry": {
@@ -164,6 +165,30 @@
     },
     "worried": {
       "look": "worried, a nervous sweat, mouth a small o"
+    },
+    "wounded-angry": {
+      "look": "angry, eyes narrowed, teeth just showing"
+    },
+    "wounded-calm": {
+      "look": "calm, eyes closed"
+    },
+    "wounded-happy": {
+      "look": "happy, a very small smile"
+    },
+    "wounded-laughing": {
+      "look": "laughing, eyes closed, mouth open"
+    },
+    "wounded-masked": {
+      "look": "masked, a black gas mask over the whole face"
+    },
+    "wounded-neutral": {
+      "look": "neutral, a blank, level look, scratched cheeks"
+    },
+    "wounded-unimpressed": {
+      "look": "unimpressed, eyes half closed"
+    },
+    "wounded-worried": {
+      "look": "worried, eyes lowered, brows drawn up"
     }
   }
 }

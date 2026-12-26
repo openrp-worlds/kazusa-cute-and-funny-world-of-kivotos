@@ -27,7 +27,9 @@ A modest station on [[du_downtown|D.U.]]'s southern edge that punches above its
 size: two high-speed platforms where southbound trains leave the capital, and a
 Metro level beneath. A [[kousagi_police_box|police box]] stands out front on
 [[kousagi_station_street|the station street]], and from the exit the
-[[schale]] building is visible up the hill.
+[[schale]] building is visible up the hill. The highway bus from Abydos ends
+its run out front, ten minutes from the
+[[du_expressway_gate|South Toll Gate]].
 
 ## Older than it looks
 

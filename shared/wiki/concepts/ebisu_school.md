@@ -19,7 +19,7 @@ connections:
   - to: natures_beauty_schoolhouse
     ways:
       - by: walk
-        minutes: 2
+        minutes: 22
 map:
   x: 3.6014
   y: 3.1918

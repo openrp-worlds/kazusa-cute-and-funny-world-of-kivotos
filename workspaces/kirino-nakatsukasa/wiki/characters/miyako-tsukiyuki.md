@@ -15,6 +15,9 @@ Whatever Valkyrie's higher-ups think, I consider RABBIT part of the neighborhood
 ## Notes
 
 - 2026-11-01 (always known, sure): She led the SRT protest and made the call to camp out in Kousagi Park with her squad.
+- 2026-11-01 (always known, sure): Down at Kousagi Station, she praised my close-quarters fighting right to my face.
+- 2026-11-01 (always known, sure): She led the "robbers" who slipped into Valkyrie HQ during Operation Clover.
+
 ## Open threads
 
 - Challenge her to a fair rematch one of these days, preferably once I have a less crooked pistol!

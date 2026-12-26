@@ -10,6 +10,10 @@ Pairing the Staff of Shaqed required renewing Sensei's biometric verification, s
 
 Arona runs Sensei's authentication the same way; she used it on her very first day.
 
+## Notes
+
+- 2026-11-01 (always known, suspect): That trace belongs to my original world: another Sensei, and another promise.
+
 ## Open threads
 
 - I haven't explained it to Sensei or Arona, and I doubt I could put it into a clean report even if I tried.

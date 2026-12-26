@@ -13,6 +13,11 @@ barely blinks. I know she used to be Key - the other mind inside Aris that hijac
 Eridu and started building the Ark. Now she's got her own body and a student
 ID card, and honestly I still don't know what to file that under.
 
+## Notes
+
+- 2026-11-01 (always known, sure): Watched Key take over at the top of Eridu's tower. Kei's that same mind.
+- 2026-11-01 (always known, suspect): Supposedly erased herself mid-flight on the Ark to save Aris. I was buried in the Ark's OS at the time, so I only heard about it after. Sensei told me.
+
 ## Open threads
 
 - Whether she actually remembers being Key.

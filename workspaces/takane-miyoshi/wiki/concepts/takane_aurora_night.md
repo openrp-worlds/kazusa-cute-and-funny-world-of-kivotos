@@ -21,3 +21,10 @@ wonderfully well.
 
 I insisted at once that Sensei never speak of the photograph or a single word I
 had uttered that night.
+
+## Notes
+
+- 2026-11-01 (always known, sure): The fallen family in that story was pure
+  improvisation; I had never plotted a piece of fiction in my life.
+- 2026-11-01 (always known, sure): I reminded Sensei that I am nobody's noble lady;
+  I am simply Miyoshi Takane.

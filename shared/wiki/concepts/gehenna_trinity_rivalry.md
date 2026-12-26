@@ -25,6 +25,11 @@ attacked the treaty signing, the two schools fought it off together
 
 ## Along the border
 
+The two districts touch along one river. The great bridge crosses it, with a
+checkpoint at the [[border_bridge_trinity|Trinity end]] and another at the
+[[border_bridge_gehenna|Gehenna end]], and [[borderland_amusement_park]] stands
+right on the line, half in each.
+
 Neither school's forces may use force across the line between them, so
 Trinity's [[justice_task_force|Justice Task Force]] cannot act in Gehenna, nor
 Gehenna's [[prefect_team|Prefect Team]] in Trinity; Gehenna students arrested

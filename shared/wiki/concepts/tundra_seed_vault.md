@@ -15,7 +15,7 @@ connections:
   - to: tundra_winter_road
     ways:
       - by: walk
-        minutes: 2
+        minutes: 20
 map:
   x: 2.7646
   y: 0.9125

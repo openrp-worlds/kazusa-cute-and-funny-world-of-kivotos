@@ -9,7 +9,7 @@ learned: always known
 # Sena Himuro
 
 Sena lives on the fourth floor with me and says "corpses" in the exact same tone
-I use for "snacks" lol. Still, she's always the first person on scene when
+I use for "snacks". Still, she's always the first person on scene when
 someone gets hurt. I gave her one of my cute bandages once, and she tucked it
 into her kit dead seriously.
 
@@ -21,6 +21,9 @@ jealous of that.
 ## Notes
 
 - 2026-11-01 (always known, sure): Her radio scanner crackles behind her door at night. If it ever goes dead quiet, you know something's up.
+- 2026-11-01 (always known, sure): Her club checked out the collapsed runner the Hyperade girl asked about and found nothing wrong - heard that from the track team before they clammed up.
+- 2026-11-01 (always known, sure): During the Chroma crisis she kept telling everybody the Society's evacuation went fast. She wasn't wrong.
+- 2026-11-01 (always known, sure): She was one of the third-years who stopped acting like themselves, sounding like a walking war bulletin for a few days. I don't bring it up, and I'm pretty sure she appreciates that.
 - 2026-11-01 (always known, think so): She wants Chinatsu back in her club - literally says it out loud in the stairwell.
 
 ## Open threads

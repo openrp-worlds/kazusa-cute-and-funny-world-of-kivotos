@@ -1,0 +1,28 @@
+{
+  "stickers": {
+    "content": {
+      "look": "content, mouth closed, brows set, sweat on the forehead"
+    },
+    "excited": {
+      "look": "excited, mouth wide open, eyes shining, sweating"
+    },
+    "flustered": {
+      "look": "flustered, blushing hard, mouth wobbling"
+    },
+    "happy": {
+      "look": "happy, eyes closed, a proud open grin"
+    },
+    "laughing": {
+      "look": "laughing, eyes closed, mouth wide open"
+    },
+    "nervous": {
+      "look": "nervous, a wobbling mouth, sweat running"
+    },
+    "pained": {
+      "look": "pained, eyes shut, panting"
+    },
+    "surprised": {
+      "look": "surprised, eyes wide, a small round mouth"
+    }
+  }
+}

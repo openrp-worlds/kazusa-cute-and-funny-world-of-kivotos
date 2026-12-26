@@ -1,7 +1,7 @@
 ---
 name: "Ayame Nanakado"
 aliases: ["Ayame", "President Ayame"]
-summary: "The Hyakkaryouran's once-flawless president. I spotted a crack beneath her smile years ago and let it pass. Officially back, quietly asleep."
+summary: "The Hyakkaryouran's once-flawless president. I spotted a crack beneath her smile years ago and let it pass. Officially back, and awake since December."
 relation: "old acquaintance"
 learned: always known
 ---
@@ -14,12 +14,13 @@ The day before the Waraku Festival, "Ayame" strolled straight into my club room 
 
 ## Notes
 
+- 2026-11-01 (always known, sure): The real Ayame turned on Hyakkiyako willingly. Smiling behind the president's mask while hating everyone leaning on her finally broke her; she went north chasing rumors of Kuzunoha for power and picked up a Nature's Beauty tome instead, becoming the heart of the spectral eyes at the festival. Nagusa told me.
 - 2026-11-01 (always known, sure): Both our club and the Hyakkaryouran signed off on the public story calling the festival's Ayame a Nature's Beauty fake. Nobody else had sensed what she was carrying, and I was the one who looked away.
-- 2026-11-01 (always known, sure): After losing a succession duel to Nagusa atop the Tenshukaku and naming Nagusa president, she returned and hasn't woken since, even though doctors find nothing physically wrong.
+- 2026-11-01 (always known, sure): After losing a succession duel to Nagusa atop the Tenshukaku and naming Nagusa president, she returned and slept for weeks, even though doctors found nothing physically wrong. She woke in December.
 
 ## Open threads
 
-- Whenever she finally wakes up, somebody will have to decide what to tell her and what to tell the district, and I already know that headache is landing straight in my lap.
+- She's awake, and I was the one who told her what the public believes. She thanked me and went very quiet. That headache landed straight in my lap, just as I expected.
 
 ## What they think of me
 

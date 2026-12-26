@@ -1,6 +1,6 @@
 ---
 name: "Dorm life"
-summary: "How our dorm actually runs - including what roll call really means lol"
+summary: "How our dorm actually runs - including what roll call really means"
 learned: always known
 ---
 

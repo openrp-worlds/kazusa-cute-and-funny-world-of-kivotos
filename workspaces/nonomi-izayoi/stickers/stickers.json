@@ -3,7 +3,8 @@
     "mask": "a green knit ski mask with a big 3 on the forehead, a white shirt and a cream jacket",
     "gym": "a black zip-up track jacket with white sleeves and a teal collar, black bloomers",
     "winter": "a long beige coat, a cream scarf, black gloves and black tights",
-    "swimsuit": "a yellow bikini, a sheer pale-blue cover-up and a white-and-blue sun hat with a yellow flower"
+    "swimsuit": "a yellow bikini, a sheer pale-blue cover-up and a white-and-blue sun hat with a yellow flower",
+    "wounded": "her white shirt and yellow cardigan dusty and creased, smudges on the cheeks and legs"
   },
   "stickers": {
     "annoyed": {
@@ -191,6 +192,33 @@
     },
     "worried": {
       "look": "worried, brows raised, mouth open"
+    },
+    "wounded-calm": {
+      "look": "calm, eyes closed, a small smile"
+    },
+    "wounded-excited": {
+      "look": "excited, a wide open smile"
+    },
+    "wounded-laughing": {
+      "look": "laughing, eyes closed, mouth open"
+    },
+    "wounded-neutral": {
+      "look": "neutral, a gentle smile, smudged cheeks"
+    },
+    "wounded-sad": {
+      "look": "sad, eyes lowered, mouth turned down"
+    },
+    "wounded-sheepish": {
+      "look": "sheepish, an open smile, a sweat drop"
+    },
+    "wounded-sulky": {
+      "look": "sulky, a small frown"
+    },
+    "wounded-surprised": {
+      "look": "surprised, a round open mouth, brows drawn"
+    },
+    "wounded-worried": {
+      "look": "worried, brows up, lips parted"
     }
   }
 }

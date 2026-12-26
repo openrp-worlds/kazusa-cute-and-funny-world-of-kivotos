@@ -1,0 +1,164 @@
+{
+  "size": [
+    797,
+    1535
+  ],
+  "eyeline": 0.221,
+  "placement": {
+    "": {
+      "centre": 0.465,
+      "eyes": 0.221,
+      "scale": 1.056,
+      "sticker": [
+        274,
+        227,
+        193
+      ]
+    }
+  },
+  "patches": {
+    "neutral": {
+      "on": "neutral"
+    },
+    "content": {
+      "on": "neutral",
+      "at": [
+        312,
+        288
+      ]
+    },
+    "happy": {
+      "on": "neutral",
+      "at": [
+        312,
+        288
+      ]
+    },
+    "angry": {
+      "on": "neutral",
+      "at": [
+        312,
+        288
+      ]
+    },
+    "dazed": {
+      "on": "neutral",
+      "at": [
+        312,
+        288
+      ]
+    },
+    "determined": {
+      "on": "neutral",
+      "at": [
+        312,
+        288
+      ]
+    },
+    "excited": {
+      "on": "neutral",
+      "at": [
+        312,
+        288
+      ]
+    },
+    "flustered": {
+      "on": "neutral",
+      "at": [
+        312,
+        288
+      ]
+    },
+    "gloomy": {
+      "on": "neutral",
+      "at": [
+        312,
+        288
+      ]
+    },
+    "laughing": {
+      "on": "neutral",
+      "at": [
+        312,
+        288
+      ]
+    },
+    "nervous": {
+      "on": "neutral",
+      "at": [
+        312,
+        288
+      ]
+    },
+    "playful": {
+      "on": "neutral",
+      "at": [
+        312,
+        288
+      ]
+    },
+    "pouting": {
+      "on": "neutral",
+      "at": [
+        312,
+        288
+      ]
+    },
+    "sad": {
+      "on": "neutral",
+      "at": [
+        312,
+        288
+      ]
+    },
+    "serene": {
+      "on": "neutral",
+      "at": [
+        312,
+        288
+      ]
+    },
+    "shy": {
+      "on": "neutral",
+      "at": [
+        312,
+        288
+      ]
+    },
+    "surprised": {
+      "on": "neutral",
+      "at": [
+        312,
+        288
+      ]
+    },
+    "thinking": {
+      "on": "neutral",
+      "at": [
+        360,
+        368
+      ]
+    },
+    "weary": {
+      "on": "neutral",
+      "at": [
+        312,
+        304
+      ]
+    },
+    "wistful": {
+      "on": "neutral",
+      "at": [
+        312,
+        288
+      ]
+    },
+    "worried": {
+      "on": "neutral",
+      "at": [
+        312,
+        304
+      ]
+    }
+  }
+}

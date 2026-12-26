@@ -10,4 +10,6 @@ When I eagerly toured Sensei around town before the festival, I proudly recited 
 
 ## Notes
 
+- 2026-11-01 (always known, sure): The festival stopped twenty years ago when our Kadenokouji miko vanished on festival day, disgracing the household; ever since, our retainers have only whispered about "the miko's improper conduct". Kadenokouji Retainer told me.
+- 2026-11-01 (always known, sure): That vanished miko was Kokuriko, whose journal recounts abandoning her ceremonial dance to extinguish a spreading blaze before her family cast her out.
 - 2026-11-01 (always known, sure): I trained in that ritual song and dance since I could read, and I've vowed never to perform it at my family's command again.

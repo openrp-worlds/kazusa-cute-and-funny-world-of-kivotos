@@ -19,27 +19,28 @@ connections:
   - to: trinity_riverside
     ways:
       - by: walk
-        minutes: 2
+        minutes: 13
   - to: trinity_sisterhood
     ways:
       - by: walk
-        minutes: 3
+        minutes: 12
   - to: trinity_station
     ways:
       - by: walk
-        minutes: 2
+        minutes: 13
 map:
-  x: 1.6927
-  y: 2.4773
+  x: 1.752
+  y: 2.75
 ---
 
 # Borderland Amusement Park
 
 An amusement park built right across the border between [[trinity_district]]
 and [[gehenna_district]]. The main entrance and the Ferris wheel are on the
-Trinity side; the rear gate and half the rides are in Gehenna, and a line
-painted through the middle of the park marks where one ends and the other
-begins. Students from both schools come on weekends, and so do their quarrels.
+Trinity side; the [[borderland_rear_gate|rear gate]] and half the rides are in
+Gehenna, and a line painted through the middle of the park marks where one ends
+and the other begins. Students from both schools come on weekends, and so do
+their quarrels.
 
 Jurisdiction stops at that painted line, which makes chasing anyone a headache
 for the [[justice_task_force]] and the [[prefect_team]] alike. After closing

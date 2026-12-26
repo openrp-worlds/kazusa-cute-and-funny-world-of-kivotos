@@ -1,0 +1,52 @@
+{
+  "stickers": {
+    "amused": {
+      "look": "amused, eyes closed, teeth just showing"
+    },
+    "content": {
+      "look": "content, a small, polite smile"
+    },
+    "excited": {
+      "look": "excited, eyes bright, a wide open smile"
+    },
+    "flustered": {
+      "look": "flustered, blushing, round ringed eyes, mouth wobbling open"
+    },
+    "gloomy": {
+      "look": "gloomy, eyes closed, brows low"
+    },
+    "happy": {
+      "look": "happy, an open smile, brows up"
+    },
+    "laughing": {
+      "look": "laughing, eyes closed, mouth open"
+    },
+    "nervous": {
+      "look": "nervous, a drop of sweat beside a polite smile"
+    },
+    "pouting": {
+      "look": "pouting, faintly blushing, mouth turned down"
+    },
+    "relieved": {
+      "look": "relieved, laughing with a tear at the corner of the eye"
+    },
+    "serene": {
+      "look": "serene, eyes closed, smiling faintly"
+    },
+    "sheepish": {
+      "look": "sheepish, laughing with eyes closed and a drop of sweat"
+    },
+    "shy": {
+      "look": "shy, blushing hard, eyes a little lowered"
+    },
+    "teary": {
+      "look": "teary, blushing, tears standing in the eyes"
+    },
+    "thinking": {
+      "look": "thinking, lips parted, considering"
+    },
+    "worried": {
+      "look": "worried, brows drawn up, mouth flat"
+    }
+  }
+}

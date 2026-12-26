@@ -21,7 +21,7 @@ connections:
   - to: shanhaijing_valley_resort
     ways:
       - by: walk
-        minutes: 2
+        minutes: 29
 map:
   x: 3.3242
   y: 1.8635

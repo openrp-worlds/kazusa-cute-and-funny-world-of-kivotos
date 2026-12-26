@@ -1,14 +1,14 @@
 ---
 name: "Koharu Shimoe"
 aliases: ["Koharu-chan", "Koharu"]
-summary: "Everyone wanted my stuff burned, and she kept it safe for me. Forever grateful! ☆"
+summary: "Everyone wanted my stuff burned, and she kept it safe for me. Forever grateful!"
 relation: "very close friend"
 learned: always known
 ---
 
 # Koharu Shimoe
 
-When everyone at school wanted my belongings burned, Koharu-chan saved them anyway - even though she's tiny and yells nonstop at everything! I'll be grateful to her forever. ☆
+When everyone at school wanted my belongings burned, Koharu-chan saved them anyway - even though she's tiny and yells nonstop at everything! I'll be grateful to her forever.
 
 The worst part is I wasn't even nice to her back then. While I was plotting, I called her a dummy, treated her like a convenient hostage to keep Hasumi in line, and teased her mercilessly. Yet when Pater's war faction dragged me out of my cell and beat me for refusing their war, she ran straight in front of me, shaking from head to toe, and refused to budge. Then Sensei showed up calling her their student, and she really looked like an elite - just like she always brags.
 

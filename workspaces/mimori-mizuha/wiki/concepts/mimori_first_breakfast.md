@@ -11,3 +11,4 @@ Hearing that Sensei had been working late and oversleeping, I hurried over early
 ## Notes
 
 - 2026-11-01 (always known, sure): I never explained why I came all that way that morning, and Sensei kindly didn't pry.
+- 2026-11-01 (always known, think so): Even without the excuse of checking on their sleep, I would've found a reason to go anyway.

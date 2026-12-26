@@ -26,6 +26,14 @@ Genryumon, Sensei quoted my own speech about "growing through new experiences"
 right back at me while calling me a famous strategist! Boo! You really can't
 trust a single soul around here!
 
+## Notes
+
+- 2026-11-01 (always known, sure): Sensei caught onto Rumi's scheme instantly and
+  steered the entire meeting without needing a single hint.
+- 2026-11-01 (always known, sure): Sensei was right there on campus when I waved
+  goodbye after the brawl broke out; I really hope they believed I gave it my
+  all.
+
 ## Open threads
 
 - I invited Sensei to go travelling with me whenever they've got a Monday or

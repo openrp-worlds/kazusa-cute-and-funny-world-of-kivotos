@@ -13,3 +13,7 @@ Our days follow a steady rhythm: morning briefing at seven, marksmanship in the 
 ## Notes
 
 - 2026-11-01 (always known, sure): The dissolution Kikyou declared remains suspended without club funding until our numbers recover, leaving Renge perpetually anxious about expenses.
+- 2026-11-01 (always known, sure): We cut funding for troublemaking clubs in the past, and the Mouryo still hold that grudge against our haori.
+- 2026-11-01 (always known, sure): On scorching days courtyard practice turns into a water-gun drill - strictly for training, and strictly for hot weather.
+- 2026-11-01 (always known, sure): The Hundred Ghost Stories began as our own old council tradition of telling ghost tales at midnight and snuffing a candle after each one.
+- 2026-11-01 (always known, think so): Most presidents simply name their successor, whereas I inherited the post by defeating mine; I hope the next handover goes much more gently.

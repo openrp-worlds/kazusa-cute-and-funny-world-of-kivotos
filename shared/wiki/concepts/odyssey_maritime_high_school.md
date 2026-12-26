@@ -47,3 +47,11 @@ The Golden Fleece crew once found intruders from Millennium's
 [[cleaning_and_clearing|C&C]] aboard, chasing a runaway Millennium student;
 the visit ended in a fight, a guard tied up in a cabin and an explosion on
 board that the crew took for an attack.
+
+## How the fleet is run
+
+The school's student council is the [[island_council|Island]], whose president is also the captain, [[minato-umiji|Minato Umiji]], with [[ami-tomoshita|Ami Tomoshita]] as first mate. [[trident|Trident]] keeps order from its flagship, the [[rhodes_flagship|Rhodes]]. [[cruise_operations|Cruise Operations]] runs the guest ships and dormitories from the [[golden_elysium|Golden Elysium]]. The [[odyssey_sick_bay|Sick Bay]] runs the [[odyssey_infirmary|infirmary]], and the [[aquaculture_research_club|Aquaculture Research Club]] feeds everyone from its [[odyssey_aquaculture_facility|fish farm]].
+
+## Home early
+
+On its last voyage the fleet was ordered home after only four months, on the strength of an "S.O.S." that turned out to be the ship's cat's toy. It is docked in D.U. for now ([[odyssey_homecoming]]).

@@ -11,3 +11,10 @@ Reviewers are supposed to be impartial, and she says it'd ruin her name if it
 got out that she loves the series. I know because I was standing right there
 when a member called her that, and she had to explain. I won't tell. I'm a
 member now, with an invitation to next year's convention. Heeheehee.
+
+## Notes
+
+- 2026-11-01 (always known, sure): Takane's the president and organises the
+  conventions. Known to me, Sensei and the club's own members.
+- 2026-11-01 (always known, sure): The convention runs on fans' own endings for
+  Volume 22. Every one is valued alike, and now mine's one of them.

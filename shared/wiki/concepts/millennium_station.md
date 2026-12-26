@@ -1,6 +1,6 @@
 ---
 name: Millennium Station
-summary: Eastern Line terminus and Millennium's own railway, with the campus monorail upstairs; trains to Haruhabara and D.U. every 10 minutes, 05:00–00:30.
+summary: "Eastern Line terminus with the campus monorail upstairs: Haruhabara and D.U. every 10 minutes, 05:00–00:30; Loop Line to Hyakkiyako and Shanhaijing every 20."
 known:
   millennium_school: knows
 parent: millennium_district
@@ -21,6 +21,8 @@ map:
 # Millennium Station
 
 A clean, white station with automated gates and screens showing campus news,
-at the end of the Eastern Line. The campus monorail leaves from the upper level,
+at the end of the Eastern Line, where the [[loop_line|Loop Line]] now crosses
+it on the way from [[hyakkiyako_station|Hyakkiyako]] to
+[[shanhaijing_station|Shanhaijing]]. The campus monorail leaves from the upper level,
 and the exit opens onto the streets of the
 [[millennium_district|Millennium District]].

@@ -1,7 +1,7 @@
 ---
 name: The Nameless Gods and Their Priests
 aliases: [Nameless Gods, Nameless Priests]
-summary: The forgotten gods who were masters of Kivotos before its students, whose buried technology still turns up in ruins, and the priests who serve them.
+summary: The nameless gods who once ruled Kivotos and the priests who serve them, whose buried technology still turns up in ruins, and the Forgotten Gods who drove them out.
 known:
   paranormal_affairs_department: knows
   game_development_department: knows
@@ -12,7 +12,7 @@ known:
 # The Nameless Gods and Their Priests
 
 Before the academies, Kivotos had other masters. They are called the Nameless
-Gods, or the Forgotten Gods, because nobody remembers their names: gods that
+Gods, because they have no names: gods that
 showed themselves as typhoons, cliffs, trees and lightning, and an ancient
 civilisation that served them, now buried in the strata under the city. The
 nameless priests who worshipped them are hostile to Kivotos as it is.
@@ -57,3 +57,7 @@ is valuable to anyone who can use it, which is why
 [[gematria|Gematria]] dealt in it. [[black-suit|Black Suit]] counted the
 Nameless Gods among Gematria's secrets, and the Guide of the Chroma took that
 secret from Gematria along with the rest.
+
+## The Forgotten Gods
+
+The Nameless Gods were not the only gods. The Forgotten Gods, whose names have been forgotten rather than never given, were their enemies: they fought the Nameless Priests and drove them out of Kivotos. The Shittim Chest, the Sanctum Tower and the President's staff are said to be their work. The priests' own words suggest that the Forgotten Gods are the students of Kivotos themselves, whose divine names have simply been forgotten; Shiroko's other self awakening as Anubis is the strongest hint. Nobody has said so outright.

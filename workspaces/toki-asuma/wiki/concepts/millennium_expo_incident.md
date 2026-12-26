@@ -5,3 +5,8 @@ learned: always known
 ---
 
 During the Expo I escorted visitors from Trinity on standby to assist anyone at a moment's notice, until Akane reminded me to stay on task. Meanwhile an actual operation unfolded on the grounds involving Sensei and Neru, rounding up a helmeted gang and whoever backed them. I only heard about it afterward while the gangsters were being handed over to Valkyrie, and Asuna, Karin, Akane, and I were all irritated about being left in the dark.
+
+## Notes
+
+- 2026-11-01 (always known, sure): The gang and its boss were turned over to Valkyrie, and that's the extent of what I was briefed on. Neru told me.
+- 2026-11-01 (always known, suspect): Neru and Sensei clearly knew far more from day one than they shared, though I don't know what.

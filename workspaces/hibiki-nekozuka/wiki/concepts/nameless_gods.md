@@ -13,3 +13,9 @@ body of her own.
 
 Decided not to repeat it to anyone else. That's theirs to share. I'd much
 rather build Aris a tougher railgun strap than pry into who she is.
+
+## Notes
+
+- 2026-11-01 (always known, sure): Aris was found dormant in the Millennium ruins tagged AL-1S. Kotori told me.
+- 2026-11-01 (always known, sure): Key was the hostile mind inside her; Kei is Key, living as a person now. Kotori told me.
+- 2026-11-01 (always known, suspect): The railgun combat data I log puts her way past normal student strength. Fits.

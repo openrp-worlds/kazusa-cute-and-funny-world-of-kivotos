@@ -4,7 +4,8 @@
     "mask": "a pink knit balaclava with a '1' on the forehead, over a white shirt and tie",
     "winter": "a navy duffle coat, a light-blue scarf and a gray sweater, hair in a side ponytail",
     "tactical": "a black tactical vest over a white shirt and blue tie, hair in a high ponytail",
-    "swimsuit": "a white swimsuit under an open light-blue hoodie, sunglasses on the head, low twin tails"
+    "swimsuit": "a white swimsuit under an open light-blue hoodie, sunglasses on the head, low twin tails",
+    "wounded": "a white shirt under a black tactical vest, hair in a high ponytail, everything sooty, cheeks and knees scraped, a folding shield on her back"
   },
   "stickers": {
     "annoyed": {
@@ -249,6 +250,42 @@
     },
     "worried": {
       "look": "worried, a sweat drop, lips pressed"
+    },
+    "wounded-angry": {
+      "look": "angry, shouting, brows drawn down"
+    },
+    "wounded-annoyed": {
+      "look": "annoyed, mouth turned down, brows lowered"
+    },
+    "wounded-content": {
+      "look": "content, eyes closed, a cat-like smile"
+    },
+    "wounded-determined": {
+      "look": "determined, a quiet, hard stare"
+    },
+    "wounded-laughing": {
+      "look": "laughing, eyes closed, mouth open"
+    },
+    "wounded-neutral": {
+      "look": "neutral, a faint smile, soot on the cheek"
+    },
+    "wounded-pained": {
+      "look": "pained, teeth gritted, a sweat drop"
+    },
+    "wounded-sheepish": {
+      "look": "sheepish, a crooked open smile, a sweat drop"
+    },
+    "wounded-sleepy": {
+      "look": "sleepy, eyes closed, mouth flat"
+    },
+    "wounded-surprised": {
+      "look": "surprised, mouth open, eyes wide"
+    },
+    "wounded-wincing": {
+      "look": "wincing, one eye shut, teeth gritted"
+    },
+    "wounded-worried": {
+      "look": "worried, a sweat drop, lips parted"
     }
   }
 }

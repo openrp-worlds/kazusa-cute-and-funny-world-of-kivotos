@@ -16,6 +16,10 @@ like any student. Don't make much eye contact, which is normal for me anyway.
 Haven't talked to her much. Whenever I do, I catch myself staring at her
 hands.
 
+## Notes
+
+- 2026-11-01 (always known, sure): Key was the other mind inside Aris, and Kei is Key. Kotori told me.
+
 ## Open threads
 
 - Don't bring up Eridu unless Kei brings it up first.

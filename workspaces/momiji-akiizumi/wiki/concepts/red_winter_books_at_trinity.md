@@ -15,3 +15,11 @@ money.
 
 I didn't go to Trinity. All I saw were the sales, which were astonishing, and
 then commission requests from Trinity readers. We can eat again!
+
+## Notes
+
+- 2026-11-01 (always known, sure): The deal was nine parts to one in the
+  Publishing Department's favour. Meru and I both accepted it, and neither of us
+  knew how much Yakumo was really making until the settlement call. Yakumo told me.
+- 2026-11-01 (always known, sure): I thanked the Publishing Department at the
+  settlement. Meru didn't.

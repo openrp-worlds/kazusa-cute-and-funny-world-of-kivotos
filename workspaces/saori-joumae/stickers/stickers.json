@@ -2,7 +2,8 @@
   "outfits": {
     "unmasked": "a black cap, a cropped black top, dark pants and a long white coat, face uncovered",
     "swimsuit": "a white cap, a black strapless top, a loose mint jacket, denim shorts and headphones",
-    "dress": "a long white strapless gown, long white gloves, a large navy bow, hair flowers"
+    "dress": "a long white strapless gown, long white gloves, a large navy bow, hair flowers",
+    "wounded": "a black cap, mask and cropped top under a white coat with a ragged hem, blood running over one eye, bruised arms"
   },
   "stickers": {
     "angry": {
@@ -178,6 +179,36 @@
     },
     "worried": {
       "look": "worried, eyes wide, pupils small"
+    },
+    "wounded-angry": {
+      "look": "angry, a glare, brows drawn down"
+    },
+    "wounded-annoyed": {
+      "look": "annoyed, eyes narrowed"
+    },
+    "wounded-calm": {
+      "look": "calm, eyes closed"
+    },
+    "wounded-furious": {
+      "look": "furious, pupils shrunk, face in shadow"
+    },
+    "wounded-neutral": {
+      "look": "neutral, a cold, level stare over the mask, blood by one eye"
+    },
+    "wounded-pained": {
+      "look": "pained, eyes squeezed shut"
+    },
+    "wounded-relieved": {
+      "look": "relieved, eyes closed, brows eased"
+    },
+    "wounded-surprised": {
+      "look": "surprised, eyes wide"
+    },
+    "wounded-teary": {
+      "look": "teary, tears standing in the eyes"
+    },
+    "wounded-wary": {
+      "look": "wary, looking off to the side"
     }
   }
 }

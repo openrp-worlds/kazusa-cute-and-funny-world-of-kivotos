@@ -12,3 +12,8 @@ my fingerprint. She shields me with barriers at the cost of her own strength,
 and on my first day she restored Sanctum Tower. A second operating system of
 the same kind, [[plana|Plana]], now lives in it too. The longer account is in
 [[sensei_shittim_chest]].
+
+## Notes
+
+- 2026-11-01 (always known, sure): I use it every day, and the two of them live
+  in it.

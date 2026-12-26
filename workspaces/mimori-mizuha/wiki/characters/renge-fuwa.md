@@ -14,6 +14,7 @@ Kaede insists our club promo video recruited her, though it was easy to read tha
 
 ## Notes
 
+- 2026-11-01 (always known, sure): At the Water Festival she teamed up with Kikyou in the other revival match, while Nagusa and Yukari defeated me.
 - 2026-11-01 (always known, sure): She and Kikyou have been childhood friends since they were little.
 
 ## Open threads

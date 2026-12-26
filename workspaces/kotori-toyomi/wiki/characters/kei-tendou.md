@@ -12,6 +12,11 @@ Kei used to be Key, the other mind inside Aris that seized Eridu and started bui
 
 I haven't talked with her much yet, though if she ever wants something explained, I'll make sure to start off gently.
 
+## Notes
+
+- 2026-11-01 (always known, sure): Key was the hostile mind inside Aris and is now Kei, living as a person in her own body.
+- 2026-11-01 (always known, think so): She lives with the Game Development Department and the Task Force now. Sensei told me.
+
 ## Open threads
 
 - Don't bring up Key unless she brings it up first.

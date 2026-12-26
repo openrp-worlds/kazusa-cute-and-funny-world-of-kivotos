@@ -32,8 +32,9 @@ it, each a city of its own, joined by
 - **South**: [[gehenna_district|Gehenna]]'s sprawling numbered zones, hot
   springs and [[araba_beach|Araba Beach]]. Gehenna and Trinity share a border
   river, the most argued-over line in Kivotos:
-  [[borderland_amusement_park]] sits right on it, and a great bridge crosses
-  it with checkpoints at both ends.
+  [[borderland_amusement_park]] sits right on it, half in each, and a great
+  bridge crosses it with checkpoints at the [[border_bridge_trinity|Trinity]]
+  and [[border_bridge_gehenna|Gehenna]] ends.
 - **Far south**: [[wildhunt_district|Wild Hunt]]'s star-fortress art academy
   and its canal town, the southernmost district.
 - **West**: [[trinity_district|Trinity]], white stone and spires running down

@@ -10,6 +10,11 @@ Same summer, same archipelago, different island. Some deep-pocketed suits with K
 
 Then Wakamo popped up chasing Sensei again, so I called a tactical retreat. Not a loss - a retreat!
 
+## Notes
+
+- 2026-11-01 (always known, sure): The Hyakkiyako crew was boxed into that empty street while the salesman bragged about ruining their festival's name.
+- 2026-11-01 (always known, sure): I picked those Abydos "recruits" with my own two eyes - honestly, I should've spotted the sleepy one right away!
+
 ## What they think of me
 
 Probably think I'm a total sucker who got played effortlessly. (sure)

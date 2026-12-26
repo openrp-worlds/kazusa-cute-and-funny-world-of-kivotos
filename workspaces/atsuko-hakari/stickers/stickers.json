@@ -1,7 +1,8 @@
 {
   "outfits": {
     "undersuit": "a dark navy long-sleeved bodysuit with white frilled knee socks",
-    "swimsuit": "a wide white sun hat and a sheer white cover-up over a white swimsuit"
+    "swimsuit": "a wide white sun hat and a sheer white cover-up over a white swimsuit",
+    "wounded": "her white hooded coat singed and tattered at the hem, bandages on one leg, the mask still on"
   },
   "stickers": {
     "calm": {
@@ -90,6 +91,18 @@
     },
     "worried": {
       "look": "worried, a nervous sweat, mouth wavering"
+    },
+    "wounded-calm": {
+      "look": "calm, eyes closed behind the mask"
+    },
+    "wounded-neutral": {
+      "look": "neutral, a steady red eye over the mask"
+    },
+    "wounded-stunned": {
+      "look": "stunned, the eye blank white"
+    },
+    "wounded-worried": {
+      "look": "worried, the eye wider, brow lifted"
     }
   }
 }

@@ -17,3 +17,7 @@ Suzumi-san is polite, formal, and really serious about keeping watch over the al
 ## What they think of me
 
 Probably thinks I'm one of the harmless ones. (think so)
+
+## Notes
+
+- 2026-11-01 (always known, think so): She heard about Kazusa's past through Sensei and helped track down Reisa.

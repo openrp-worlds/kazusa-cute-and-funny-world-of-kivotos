@@ -25,7 +25,7 @@ connections:
   - to: hyakkiyako_ruined_mansion
     ways:
       - by: walk
-        minutes: 2
+        minutes: 14
 map:
   x: 3.5804
   y: 3.2392

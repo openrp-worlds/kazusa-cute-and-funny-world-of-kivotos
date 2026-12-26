@@ -24,6 +24,11 @@ ask - with full freedom to refuse. That's why Sakurako-sama's Sisterhood
 answered the night Arius attacked. Sensei knows too, and makes sure her right
 to say no stays protected.
 
+## Notes
+
+- 2026-11-01 (always known, sure): Hanako-san once teased that the pact included
+  an all-nude classes rule. Goodness, it definitely didn't!
+
 ## Open threads
 
 - Remember to *ask* Hanako-san - never order her - every single time.

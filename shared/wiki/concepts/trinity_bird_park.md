@@ -19,7 +19,7 @@ connections:
   - to: trinity_maple_cave
     ways:
       - by: walk
-        minutes: 2
+        minutes: 55
   - to: trinity_old_school_building
     ways:
       - by: walk

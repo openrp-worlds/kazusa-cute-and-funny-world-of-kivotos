@@ -13,7 +13,7 @@ connections:
   - to: abydos_satellite_ruins
     ways:
       - by: walk
-        minutes: 2
+        minutes: 280
 map:
   x: 1.6193
   y: 3.9636

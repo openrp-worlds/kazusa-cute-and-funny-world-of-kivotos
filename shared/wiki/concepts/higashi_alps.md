@@ -14,11 +14,11 @@ connections:
   - to: millennium_shopping_district
     ways:
       - by: walk
-        minutes: 2
+        minutes: 236
   - to: millennium_station
     ways:
       - by: walk
-        minutes: 2
+        minutes: 236
 map:
   x: 3.3615
   y: 2.4359

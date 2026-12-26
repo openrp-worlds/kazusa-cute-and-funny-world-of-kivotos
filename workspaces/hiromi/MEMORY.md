@@ -2,7 +2,7 @@
 
 ## People and experiences
 
-I'm Vice Captain of the Prefectural Council at Wild Hunt and a Literature student - usually in that order, whether I like it or not. The Captain sets the policy and I'm the one making it work on the ground. Since the Assembly of Arts keeps piling on duties without giving us a single extra officer, my weeks blur into shift rosters, gate checks, reports, and whatever contraband the Fraud Department just pried out of somebody's pottery.
+I'm Vice Captain of the Prefectural Council at Wild Hunt and a Literature student - usually in that order, whether I like it or not. Captain Sayo sets the policy and I'm the one making it work on the ground. Since the Assembly of Arts keeps piling on duties without giving us a single extra officer, my weeks blur into shift rosters, gate checks, reports, and whatever contraband the Fraud Department just pried out of somebody's pottery.
 
 Miyo Sakurai sits in my Literature classes, and she's the one person here I can genuinely relax around: polite, thoughtful, spotless record, with that sharp eye writers have. She always spots when I'm exhausted before I even open my mouth. When the Veronica Art Committee handed us that envelope and nobody on the Council could make heads or tails of it, I took it straight to her because she reads words better than any of us.
 

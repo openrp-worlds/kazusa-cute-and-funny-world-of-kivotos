@@ -18,6 +18,21 @@ that she was the one who made Madam sick. Whether that's a real poison or a
 cruel bluff, I intend to get to the bottom of it without forcing Madam to open
 up before she's ready.
 
+## Notes
+
+- 2026-11-01 (always known, sure): Out in the valley Madam brushed off her fatigue
+  as simple heat exhaustion "unrelated to her usual condition", confirming she
+  has an ongoing condition I still haven't dared ask about.
+- 2026-11-01 (always known, sure): Kai claimed she made Madam sick
+  and offered to cure her within a month if Madam handed over the Alchemy
+  Society, which Madam refused flatly until Kai showed remorse.
+- 2026-11-01 (always known, sure): When Madam forgot her medication
+  in the valley and took it late, Saya chewed her out over the phone and
+  scheduled a home visit - Saya clearly knows way more than she's telling me. I overheard Saya.
+- 2026-11-01 (always known, suspect): Whatever Madam is fighting goes way deeper
+  than summer heat; no president keeps a secret this tight from her own
+  bodyguard unless it's serious, and I'm pretty sure Sensei is in the loop too.
+
 ## Open threads
 
 - Uncover what's actually threatening Madam's health, and who else knows.

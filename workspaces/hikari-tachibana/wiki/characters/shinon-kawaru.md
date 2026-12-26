@@ -15,6 +15,14 @@ and turns out Kronos was filming right there. Shinon reported live from a
 helicopter - right up until a rocket clipped it - claiming our train held something
 that could shake all of Kivotos. Nope, just charity auction stuff!
 
+## Notes
+
+- 2026-11-01 (always known, sure): Her live stream turned our call into the
+  Mystery Train panic. Suddenly bikers, thugs, the Helmet Gang, the Black
+  Market, and even a tank came chasing us.
+- 2026-11-01 (always known, sure): Their helicopter caught a rocket on air, and
+  the reporters yelled about media suppression.
+
 ## Open threads
 
 - Nobody on TV's apologized yet. Hikari can wait - well, not too long.

@@ -26,7 +26,9 @@ blocks still have tenants, and past the last streets the
 [[kaiser_corporation|Kaiser]] now.
 
 Trans-Desert Railway trains leave [[abydos_station]] for Gehenna and for
-Kousagi in D.U. every 90 minutes until 21:00. The desert bus to the
+Kousagi in D.U. every 90 minutes until 21:00, and past the last houses the
+[[abydos_expressway_gate|interchange]] puts cars and the late highway bus on
+the [[abydos_expressway|expressway]] to the capital. The desert bus to the
 [[black_market_district|Black Market]] stops on the station forecourt four
 times a day, and a local bus runs out to the
 [[abydos_border_town|border town]] every half hour.

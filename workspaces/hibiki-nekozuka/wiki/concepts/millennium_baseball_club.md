@@ -11,3 +11,8 @@ They run on data though, which I *do* understand - so I built a pitching machine
 with changeups, a hologram "magic ball," and a trash-talk speaker, minus
 annihilation mode. Pretty sure they made Interhigh because of it; they credit
 the batters, and I let them.
+
+## Notes
+
+- 2026-11-01 (always known, sure): Qualified for the Interhigh Championship right after getting the machine.
+- 2026-11-01 (always known, think so): Still don't think they realize I have no clue how baseball works.

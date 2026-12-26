@@ -1,0 +1,143 @@
+{
+  "size": [
+    505,
+    1535
+  ],
+  "eyeline": 0.19,
+  "placement": {
+    "": {
+      "centre": 0.518,
+      "eyes": 0.19
+    }
+  },
+  "patches": {
+    "content": {
+      "on": "content"
+    },
+    "happy": {
+      "on": "content"
+    },
+    "angry": {
+      "on": "content",
+      "at": [
+        200,
+        216
+      ]
+    },
+    "dazed": {
+      "on": "content",
+      "at": [
+        200,
+        232
+      ]
+    },
+    "determined": {
+      "on": "content",
+      "at": [
+        200,
+        232
+      ]
+    },
+    "excited": {
+      "on": "content"
+    },
+    "flustered": {
+      "on": "content",
+      "at": [
+        200,
+        208
+      ]
+    },
+    "gloomy": {
+      "on": "content",
+      "at": [
+        200,
+        216
+      ]
+    },
+    "laughing": {
+      "on": "content",
+      "at": [
+        200,
+        232
+      ]
+    },
+    "nervous": {
+      "on": "content",
+      "at": [
+        200,
+        216
+      ]
+    },
+    "pouting": {
+      "on": "content",
+      "at": [
+        200,
+        216
+      ]
+    },
+    "sad": {
+      "on": "content",
+      "at": [
+        200,
+        216
+      ]
+    },
+    "scared": {
+      "on": "content",
+      "at": [
+        208,
+        216
+      ]
+    },
+    "serene": {
+      "on": "content",
+      "at": [
+        200,
+        232
+      ]
+    },
+    "sheepish": {
+      "on": "content",
+      "at": [
+        200,
+        232
+      ]
+    },
+    "shy": {
+      "on": "content",
+      "at": [
+        200,
+        208
+      ]
+    },
+    "surprised": {
+      "on": "content",
+      "at": [
+        216,
+        216
+      ]
+    },
+    "teary": {
+      "on": "content",
+      "at": [
+        200,
+        216
+      ]
+    },
+    "thinking": {
+      "on": "content",
+      "at": [
+        216,
+        216
+      ]
+    },
+    "worried": {
+      "on": "content",
+      "at": [
+        208,
+        216
+      ]
+    }
+  }
+}

@@ -15,6 +15,14 @@ us to the Big Sister Room, and she was down there waiting when Seia and I came
 in. She threatened to set off her people all over the Expo. I told her to push
 the button. Nothing happened. C&C had already picked them all up.
 
+## Notes
+
+- 2026-11-01 (always known, sure): She swore revenge. They shipped her off to
+  Valkyrie with the helmet punks.
+- 2026-11-01 (always known, think so): Somebody was backing her,
+  a woman who knew my name and sneered at Rio on the phone. And Mirai never
+  made it to Valkyrie; she's out there. Rio told me.
+
 ## Open threads
 
 - Find her, and whoever's behind her.

@@ -1,0 +1,64 @@
+{
+  "stickers": {
+    "angry": {
+      "look": "angry, a shadow over narrowed eyes"
+    },
+    "annoyed": {
+      "look": "annoyed, teeth showing, brows drawn down"
+    },
+    "content": {
+      "look": "content, a small closed smile"
+    },
+    "excited": {
+      "look": "excited, beaming, eyes curved shut"
+    },
+    "flustered": {
+      "look": "flustered, blank white eyes, blushing, shouting"
+    },
+    "gloomy": {
+      "look": "gloomy, a shadow over the eyes"
+    },
+    "happy": {
+      "look": "happy, eyes closed, a soft smile"
+    },
+    "nervous": {
+      "look": "nervous, a drop of sweat, lips parted"
+    },
+    "neutral": {
+      "look": "neutral, a flat, sharp look"
+    },
+    "pained": {
+      "look": "pained, eyes shut, teeth clenched"
+    },
+    "pouting": {
+      "look": "pouting, blushing, eyes turned aside"
+    },
+    "scolding": {
+      "look": "scolding, blushing, shouting"
+    },
+    "serene": {
+      "look": "serene, eyes closed, at ease"
+    },
+    "shocked": {
+      "look": "shocked, blank white eyes, mouth wide open"
+    },
+    "shy": {
+      "look": "shy, a faint blush, lips parted"
+    },
+    "smug": {
+      "look": "smug, a crooked, toothy grin"
+    },
+    "surprised": {
+      "look": "surprised, pupils shrunk small, mouth wide open"
+    },
+    "teary": {
+      "look": "teary, crying, mouth wobbling"
+    },
+    "unimpressed": {
+      "look": "unimpressed, mouth closed, eyes level"
+    },
+    "worried": {
+      "look": "worried, eyes wide, brows up"
+    }
+  }
+}

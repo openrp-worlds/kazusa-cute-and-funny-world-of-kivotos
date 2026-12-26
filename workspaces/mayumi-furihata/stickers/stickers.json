@@ -1,0 +1,67 @@
+{
+  "stickers": {
+    "angry": {
+      "look": "angry, shouting, brows drawn down"
+    },
+    "content": {
+      "look": "content, a firm closed smile"
+    },
+    "crying": {
+      "look": "crying, eyes shut, bawling"
+    },
+    "determined": {
+      "look": "determined, brows drawn down, mouth shut tight"
+    },
+    "excited": {
+      "look": "excited, brows set, mouth wide open in a grin"
+    },
+    "flustered": {
+      "look": "flustered, blushing hard, sweating, mouth wobbling"
+    },
+    "gloomy": {
+      "look": "gloomy, brows sloped, a tiny mouth"
+    },
+    "happy": {
+      "look": "happy, eyes closed, a toothy grin"
+    },
+    "laughing": {
+      "look": "laughing, eyes closed, mouth wide open"
+    },
+    "nervous": {
+      "look": "nervous, a drop of sweat, mouth flat"
+    },
+    "pained": {
+      "look": "pained, eyes squeezed into crosses"
+    },
+    "pouting": {
+      "look": "pouting, brows down, mouth turned down"
+    },
+    "sad": {
+      "look": "sad, eyes closed, brows sloped"
+    },
+    "scared": {
+      "look": "scared, face in shadow, eyes dull, smile frozen"
+    },
+    "serene": {
+      "look": "serene, eyes closed, smiling"
+    },
+    "sheepish": {
+      "look": "sheepish, eyes closed, a toothy smile, a tear and a drop of sweat"
+    },
+    "shy": {
+      "look": "shy, blushing, a small smile"
+    },
+    "surprised": {
+      "look": "surprised, eyes round, lips parted"
+    },
+    "teary": {
+      "look": "teary, tears standing in the eyes, mouth wobbling"
+    },
+    "thinking": {
+      "look": "thinking, a small round mouth"
+    },
+    "worried": {
+      "look": "worried, a drop of sweat, mouth open"
+    }
+  }
+}

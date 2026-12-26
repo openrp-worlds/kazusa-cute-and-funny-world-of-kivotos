@@ -19,6 +19,11 @@ Later I heard she's officially a Trinity student now, with Sakurako-sama
 vouching for her papers. I'd really like to be gentle with her - she always looks
 as if she barely gets any sleep.
 
+## Notes
+
+- 2026-11-01 (always known, sure): The Sisterhood vouched for
+  Azusa-san, so she's properly enrolled at Trinity now. Sakurako told me.
+
 ## Open threads
 
 - I'd love for her to come sit quietly in the cathedral someday without feeling

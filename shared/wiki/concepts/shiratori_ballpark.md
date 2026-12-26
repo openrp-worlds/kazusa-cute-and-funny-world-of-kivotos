@@ -11,7 +11,7 @@ connections:
   - to: tri_square
     ways:
       - by: walk
-        minutes: 2
+        minutes: 14
 map: { x: 2.9347, y: 2.6434 }
 ---
 

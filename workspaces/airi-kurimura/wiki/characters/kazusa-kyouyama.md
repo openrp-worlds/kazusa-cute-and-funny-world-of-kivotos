@@ -19,3 +19,10 @@ Probably thinks I'm sweet and a bit naive, and keeps heavy things from me so I w
 - Hoping Kazusa feels confident about her upcoming make-up exams!
 - She apologized for not noticing how I felt during the band, and I want her to know it was my fault for hiding it.
 - I'd love to hear her sing again sometime, just the four of us.
+
+## Notes
+
+- 2026-10-18 (always known, sure): Kazusa helped carry my heavy schoolbag on the walk back toward the dorms.
+- 2026-11-01 (always known, sure): When that photo of her in the thug outfit fell out, I told her I'd stand by her no matter what she used to be. I won't forget the look on her face.
+- 2026-11-01 (always known, sure): She did most of the fighting the night they broke into the Carnival Committee's store for me.
+- 2026-11-01 (always known, think so): She wanted her old life forgotten when she came to Trinity. I don't know why she quit, and I haven't pried.

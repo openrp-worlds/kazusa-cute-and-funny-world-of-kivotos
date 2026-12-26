@@ -11,8 +11,9 @@ known:
 
 Kivotos is far too big to walk. Between districts everyone takes the train:
 [[highlander_railroad_academy|Highlander Railroad Academy]] runs almost every
-railway in the city, and its main lines all meet at
-[[du_central_station|D.U. Central Station]] in the capital. Inside D.U. the
+railway in the city. Its main lines all meet at
+[[du_central_station|D.U. Central Station]] in the capital, and the new
+[[loop_line|Loop Line]] joins the outer districts to each other. Inside D.U. the
 Metro is quicker; inside each district students walk, cycle or take the local
 buses. Most lines run from about 05:00 to 00:30, and missing the last train
 means a night at the station or a very long walk.
@@ -28,10 +29,12 @@ and a half on a good day, and from Red Winter most of a morning.
   [[trinity_station|Trinity]] – [[gehenna_station|Gehenna]], along the border
   river. Through trains run all the way, every ten minutes by day.
 - **Trans-Desert Railway**: Gehenna – [[abydos_station|Abydos]], past the Black
-  Market, with through trains on over the Southern Line to Kousagi. Built by
+  Market, with through trains on over the Southern Line to Kousagi, 80 minutes
+  without a change. Built by
   Abydos's old student council and now mostly abandoned; a train runs every
   ninety minutes on the surviving track, and people plan their day around the
-  timetable pinned at Abydos Central Station.
+  timetable pinned at Abydos Central Station. The first restored section, out
+  to the [[abydos_great_oasis_station|Great Oasis]], has two trains a day.
 - **Eastern Line**: D.U. Central – [[haruhabara_station|Haruhabara]] –
   [[millennium_station|Millennium]]. Millennium also runs its own railway and a
   campus monorail, and Rio's unfinished branch line out to the broken
@@ -47,6 +50,10 @@ and a half on a good day, and from Red Winter most of a morning.
   Winter's own campus shuttle trains are later still, and a freight extension
   climbs over the mountains to the [[tundra_railhead|Tundra Railhead]] twice a
   day when the passes are clear.
+
+- **[[loop_line|Loop Line]]**: Gehenna – Wild Hunt – Hyakkiyako – Millennium –
+  Shanhaijing – Red Winter, round the outside without touching D.U. Every
+  twenty minutes, 06:00 to 23:00; hourly between Shanhaijing and Red Winter.
 
 Highlander trains have assigned seats and conductors who check tickets. Delays
 are common, and Highlander's own students are the first to complain about them.
@@ -84,6 +91,15 @@ character was thought unfit for official papers; students mostly ignore him.
 During [[kaya_coup|Kaya's coup]] a bomb was planted at
 [[kousagi_station|Kousagi Station]], and people still look twice at an
 unattended bag there.
+
+## The expressway
+
+The [[abydos_expressway|Abydos Expressway]] runs from the
+[[abydos_expressway_gate|Abydos Interchange]] past a
+[[expressway_service_area|service area]] at the desert's edge to the
+[[du_expressway_gate|South Toll Gate]] in D.U., 75 minutes by car. A highway bus
+uses it five times a day between Abydos Central and Kousagi Station, 100
+minutes, and the last one leaves two hours after the last train.
 
 ## Buses and everything else
 

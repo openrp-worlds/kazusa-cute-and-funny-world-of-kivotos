@@ -1,7 +1,7 @@
 {
-  "name": "kivotos",
+  "name": "cute-and-funny-world-of-kivotos",
   "displayName": "cute and funny world of kivotos",
-  "version": "0.8.7",
+  "version": "1.0.0",
   "description": "Set in the new region of kivotos, kivotos was made from the union of thousands of academies. The academies are divided into mostly independent districts. The General Student Council acted as a governing board to manage the academies before their president's disappearance. You are set to become the new teacher of all those students in the world of Kivotos that need your aid and the new advisor of the private investigation club set by the president before her disappearance.",
   "repository": {
     "type": "git",
@@ -9,7 +9,7 @@
   },
   "private": true,
   "kazusa": {
-    "madeWith": "0.12.0",
+    "madeWith": "0.12.1",
     "cover": "shared/backdrops/view-kivotos/day.webp",
     "systemAgent": "arona",
     "defaultCharacters": [

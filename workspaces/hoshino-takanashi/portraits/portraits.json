@@ -64,6 +64,11 @@
         86,
         323
       ]
+    },
+    "wounded": {
+      "centre": 0.461,
+      "eyes": 0.196,
+      "scale": 0.954
     }
   },
   "patches": {
@@ -594,6 +599,86 @@
       "at": [
         168,
         224
+      ]
+    },
+    "wounded-neutral": {
+      "on": "wounded-neutral"
+    },
+    "wounded-content": {
+      "on": "wounded-neutral",
+      "at": [
+        360,
+        240
+      ]
+    },
+    "wounded-angry": {
+      "on": "wounded-neutral",
+      "at": [
+        360,
+        248
+      ]
+    },
+    "wounded-annoyed": {
+      "on": "wounded-neutral",
+      "at": [
+        360,
+        248
+      ]
+    },
+    "wounded-determined": {
+      "on": "wounded-neutral",
+      "at": [
+        360,
+        248
+      ]
+    },
+    "wounded-laughing": {
+      "on": "wounded-neutral",
+      "at": [
+        360,
+        240
+      ]
+    },
+    "wounded-pained": {
+      "on": "wounded-neutral",
+      "at": [
+        360,
+        248
+      ]
+    },
+    "wounded-sheepish": {
+      "on": "wounded-neutral",
+      "at": [
+        360,
+        240
+      ]
+    },
+    "wounded-sleepy": {
+      "on": "wounded-neutral",
+      "at": [
+        360,
+        272
+      ]
+    },
+    "wounded-surprised": {
+      "on": "wounded-neutral",
+      "at": [
+        360,
+        248
+      ]
+    },
+    "wounded-wincing": {
+      "on": "wounded-neutral",
+      "at": [
+        360,
+        248
+      ]
+    },
+    "wounded-worried": {
+      "on": "wounded-neutral",
+      "at": [
+        360,
+        240
       ]
     }
   }

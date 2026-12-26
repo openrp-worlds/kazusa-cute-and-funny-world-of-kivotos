@@ -16,11 +16,11 @@ connections:
   - to: gehenna_shopping_district
     ways:
       - by: walk
-        minutes: 2
+        minutes: 37
   - to: gehenna_underground_mall
     ways:
       - by: walk
-        minutes: 3
+        minutes: 37
 map:
   x: 1.6776
   y: 3.2352

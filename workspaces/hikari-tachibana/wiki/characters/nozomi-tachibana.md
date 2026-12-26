@@ -18,6 +18,10 @@ shifts, same trouble, same snacks. She goes `"Pahyahya!"`, I say `"Yuppies,"`
 and neither of us even has to finish a sentence for the other to get it. A job
 taken is a job delivered - we both mean it, and everything else is optional.
 
+She looks after Hikari, too. Zips the jacket, hides the candy, gives me the big
+half and says it was the small one. Hikari knows. Hikari says nothing. That's
+how you say thanks to Sister.
+
 She drives fast, hates being late, and dislikes the Overseer way more than I
 do. I just call her `"Overseer"`; Nozomi uses a much worse tone. When I grab the
 walkie-talkie, she grabs the radio - she's the one who yelled `"hold the train"`

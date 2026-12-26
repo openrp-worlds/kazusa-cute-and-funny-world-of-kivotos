@@ -20,7 +20,7 @@ connections:
   - to: mouryo_hangout
     ways:
       - by: walk
-        minutes: 2
+        minutes: 10
 map:
   x: 3.5381
   y: 3.2693

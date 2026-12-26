@@ -1,6 +1,7 @@
 {
   "outfits": {
-    "battle": "a sleeveless dark-grey military shirt with a black belt, pleated skirt, dark tights, black gloves and lace-up boots, no cap, with a pump shotgun"
+    "battle": "a sleeveless dark-grey military shirt with a black belt, pleated skirt, dark tights, black gloves and lace-up boots, no cap, with a pump shotgun",
+    "wounded": "a torn sleeveless dark-grey military shirt and skirt, ripped tights, blood on the forehead and arms, no cap"
   },
   "stickers": {
     "angry": {
@@ -62,6 +63,36 @@
     },
     "worried": {
       "look": "worried, a sweat drop, lips pressed"
+    },
+    "wounded-angry": {
+      "look": "angry, a shadow over the eyes"
+    },
+    "wounded-annoyed": {
+      "look": "annoyed, brow lowered, lips pressed"
+    },
+    "wounded-calm": {
+      "look": "calm, eyes closed"
+    },
+    "wounded-furious": {
+      "look": "furious, shouting"
+    },
+    "wounded-neutral": {
+      "look": "neutral, a flat look, blood down the forehead"
+    },
+    "wounded-pained": {
+      "look": "pained, teeth gritted"
+    },
+    "wounded-scolding": {
+      "look": "scolding, mouth open, brow drawn down"
+    },
+    "wounded-smug": {
+      "look": "smug, a thin smile"
+    },
+    "wounded-weary": {
+      "look": "weary, eyes closed, lips parted"
+    },
+    "wounded-worried": {
+      "look": "worried, a sweat drop, teeth showing"
     }
   }
 }

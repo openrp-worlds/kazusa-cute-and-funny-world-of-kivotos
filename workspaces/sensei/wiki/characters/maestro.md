@@ -32,6 +32,9 @@ exhibition that uses my students as canvas.
   life and time - right in front of Azusa, Saori and Atsuko.
 - 2026-11-01 (always known, sure): The Communio Sanctorum is his creation, and
   Hieronymus down under the cathedral belonged to it.
+- 2026-11-01 (always known, sure): Gematria disbanded "until the time is
+  right", though where Maestro drifted off to afterwards is anyone's guess. Black Suit told me.
+
 ## Open threads
 
 - He promised a finished piece next time; I'd prefer there never is a next

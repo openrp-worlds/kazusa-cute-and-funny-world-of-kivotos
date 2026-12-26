@@ -12,6 +12,8 @@ Izuna says "nin nin", calls Sensei her lord, and swallows practically everything
 
 ## Notes
 
+- 2026-11-01 (always known, sure): For the New Year fashion show, Izuna lured Michiru to the backstage door in a dress by promising a "ninja-related event" so she'd reunite with Tsukuyo, and Sensei and I smoothed out the rest.
+- 2026-11-01 (always known, sure): During the Waraku Festival, Kaho sent Izuna sprinting to fetch Shizuko.
 - 2026-11-01 (always known, sure): Tsukuyo and I helped pick out her swimsuit for the islands trip.
 - 2026-11-01 (always known, think so): She takes our public statement about the fake Ayame at face value, which is much kinder to leave untouched.
 

@@ -15,7 +15,7 @@ connections:
   - to: abydos_pylon_camp
     ways:
       - by: walk
-        minutes: 2
+        minutes: 27
 map:
   x: 1.613
   y: 3.9402

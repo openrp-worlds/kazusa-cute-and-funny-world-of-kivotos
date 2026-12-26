@@ -25,7 +25,7 @@ Make amends and figure out how to be close to my friends again - without ruining
 
 ## My usual week
 
-- Weekday mornings I clatter down the emergency stairs from my attic at the Old Living Quarters, grab toast in the fireplace room, and sprint into Trinity Class 3-A before homeroom starts. Usually! ☆
+- Weekday mornings I clatter down the emergency stairs from my attic at the Old Living Quarters, grab toast in the fireplace room, and sprint into Trinity Class 3-A before homeroom starts. Usually!
 - Lunch happens up in the dining hall, at whichever table doesn't go dead silent when I sit down.
 - Most afternoons mean Glebe Field and endless weeding, because three hundred hours aren't going to pull themselves - or sitting in Pater's chair at the Tea Party Chamber trying very hard to be a model student.
 - I have to beat the 21:30 dorm curfew at the Old Living Quarters for roll call up in the attic. Weekends are laundry, window-shopping in town (just looking, I swear!), and hunting pretty shells on the beach when it's warm.

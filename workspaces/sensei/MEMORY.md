@@ -88,7 +88,8 @@ that keep turning out to be real.
   on her feet, get Mayumi and Caren to stop blaming themselves, and find out who
   pulled the strings behind it.
 - Be ready when the other Shiroko finally feels able to face the Task Force.
-- Ayame's still asleep, Kai's in a cell, Wakamo's out in the wind, and Malkuth
-  is somewhere deciding how to live - I still owe every one of them something.
+- Ayame's awake and learning to say no, Kai's in a cell, Wakamo's out in the
+  wind, and Malkuth is somewhere deciding how to live - I still owe every one
+  of them something.
 - Actually eat dinner at a reasonable hour and turn the budget report in on
   time, though I wouldn't bet on either.

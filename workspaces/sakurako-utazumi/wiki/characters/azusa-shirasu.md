@@ -16,6 +16,8 @@ I also know what she did alongside Seia. After the attack, she, Mine, and Seia s
 
 ## Notes
 
+- 2026-11-01 (always known, sure): I vouched for her Trinity enrollment personally.
+- 2026-11-01 (always known, sure): She shared everything she knew about navigating the catacombs without being forced.
 - 2026-11-01 (always known, sure): She, Mine, and Seia worked together to stage Seia's death.
 
 ## Open threads

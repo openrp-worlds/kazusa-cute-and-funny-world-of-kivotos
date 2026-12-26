@@ -23,7 +23,7 @@ connections:
   - to: highlander_rail_yard
     ways:
       - by: walk
-        minutes: 2
+        minutes: 8
   - to: highlander_supervisory_office
     ways:
       - by: walk

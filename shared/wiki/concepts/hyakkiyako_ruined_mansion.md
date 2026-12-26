@@ -16,7 +16,7 @@ connections:
   - to: hyakkiyako_temple_square
     ways:
       - by: walk
-        minutes: 2
+        minutes: 17
 map:
   x: 3.5571
   y: 3.2334

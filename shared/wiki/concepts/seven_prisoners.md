@@ -11,8 +11,9 @@ known:
 
 The Seven Prisoners is the name given to a set of notorious students once held
 by the Corrections Bureau in the [[valkyrie_correctional]]. They are known for very different activities and
-are not a unified organization; the name is what they have in common. Six are
-known by name; the seventh is not known at all.
+are not a unified organization; the name is what they have in common. Six were
+long known by name; the seventh, the Broker of Avarice, got hers only this
+autumn: [[asuka-hatta|Asuka Hatta]], once of Highlander.
 
 They were the most feared students in Kivotos, each from a different school
 and each so dangerous that her own school had to call in the General Student
@@ -34,4 +35,5 @@ Shanhaijing ended with her caught again ([[moonlight_dream_exchange]],
 [[tyke_syndrome_outbreak]]). Akemi came after the Helmet Gang at its Outlaw
 Beach festival and was fought off ([[arius_beach_festival]]). Valkyrie's Konoka
 suspected Kyoko Mitsui of prowling round her lodge during the Tsuchinoko hunt,
-without proof ([[tsuchinoko_hunt]]).
+without proof ([[tsuchinoko_hunt]]). Asuka was behind the buyer of Wild Hunt
+students' drawings, and got away ([[art_of_manipulation]]).

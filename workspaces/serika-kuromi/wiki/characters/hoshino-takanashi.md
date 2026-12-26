@@ -29,6 +29,16 @@ uses the title to order me into swimsuits.
 
 ## Notes
 
+- 2026-11-01 (always known, sure): She was Yume's vice
+  president, the last two of the old council. They had a fight, she switched
+  off her phone, and Yume died in the desert - so Hoshino-senpai still thinks she
+  killed her, even though she didn't. See [[yume-kuchinashi]]. Hoshino told me.
+- 2026-11-01 (always known, sure): When the Helmet Gang
+  kidnapped me, Hoshino-senpai actually bowed her head to Sensei and begged for
+  help. She never said a word about it to me. Shiroko told me.
+- 2026-11-01 (always known, sure): She beat Ayane, me, and three combat
+  helicopters right on our playground without a scratch, then did it again out
+  in the Valley.
 - 2026-11-01 (always known, sure): She signed herself over to a guy named
   Black Suit behind Kaiser to make the debt go away until Sensei got her out.
   See [[black-suit]].

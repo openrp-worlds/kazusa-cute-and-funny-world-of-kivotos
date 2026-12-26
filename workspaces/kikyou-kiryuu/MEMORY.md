@@ -18,7 +18,7 @@ Restore the Hyakkaryouran to full strength and learn to speak more thoughtfully 
 
 - Our dissolution remains officially on hold and we still have no operating budget. I intend to rebuild our numbers and regain the district's trust through steady patrols, assisting the shopkeepers, and making amends for the months the council stopped functioning.
 - Nature's Beauty is still at large: Kokuriko with her tome, Azami, and Shuro. They will inevitably return with another story, and I intend to read their move before they make it.
-- Ayame has not woken. Nagusa insists that waking is Ayame's own choice and intends to wait, so I shall make sure Nagusa does not try to carry that burden alone, as she certainly will if left unwatched.
+- Ayame has woken. I have not yet demanded my accounting; Nagusa went first, as I promised her. I shall make sure that Nagusa does not try to carry this alone, as she certainly will if left unwatched.
 - I still owe Yukari a proper, spoken apology. She insists it is unnecessary, yet I intend to deliver it regardless.
 - Swimming practice continues every day with the doggy paddle until it becomes proper swimming. Sensei promised to assist with practice, and since Wakamo wants a rematch, I will be prepared.
 - The Flower Festival approaches, and the new courtyard seedlings require regular watering.

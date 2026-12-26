@@ -2,7 +2,8 @@
   "outfits": {
     "gym": "a white gym shirt, a red track jacket, red shorts and a red headband",
     "naval": "a white sleeveless uniform dress, a white garrison cap and a black necktie",
-    "dress": "a long sleeveless dark teal evening gown with a high slit"
+    "dress": "a long sleeveless dark teal evening gown with a high slit",
+    "wounded": "her usual navy uniform scuffed, black tights torn, blood running down from the forehead past one eye"
   },
   "stickers": {
     "angry": {
@@ -196,6 +197,36 @@
     },
     "worried": {
       "look": "worried, a sweat drop, lips pressed"
+    },
+    "wounded-angry": {
+      "look": "angry, scolding, brows drawn down"
+    },
+    "wounded-crying": {
+      "look": "crying, eyes shut, shouting through a tear"
+    },
+    "wounded-determined": {
+      "look": "determined, a hard, wide-eyed stare"
+    },
+    "wounded-furious": {
+      "look": "furious, teeth gritted, eyes wide"
+    },
+    "wounded-laughing": {
+      "look": "laughing, eyes closed, mouth open"
+    },
+    "wounded-neutral": {
+      "look": "neutral, a small, polite smile, blood beside one eye"
+    },
+    "wounded-pained": {
+      "look": "pained, eyes narrowed, teeth showing"
+    },
+    "wounded-relieved": {
+      "look": "relieved, eyes closed, a soft smile"
+    },
+    "wounded-weary": {
+      "look": "weary, eyes half closed, mouth turned down"
+    },
+    "wounded-worried": {
+      "look": "worried, brows raised, a sweat drop"
     }
   }
 }

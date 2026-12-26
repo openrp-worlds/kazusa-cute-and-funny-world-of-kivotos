@@ -30,7 +30,10 @@ digging out and repairing sections without anyone's leave, and the line was
 at the centre of the [[abydos_train_cannon_affair|Train Cannon Affair]].
 Since then Nephthys and [[highlander_railroad_academy|Highlander]] have been
 restoring it together: three sections are opening, and the Abydos Central
-line is due by winter.
+line is due by winter. The first, out to the
+[[abydos_great_oasis_station|Great Oasis]], has two trains a day. On the
+Gehenna side the trains also slow down for the
+[[black_market_halt|Black Market Halt]], which is on no timetable.
 
 ## The line
 

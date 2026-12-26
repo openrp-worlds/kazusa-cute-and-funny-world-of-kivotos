@@ -13,7 +13,7 @@ connections:
   - to: millennium_shopping_district
     ways:
       - by: walk
-        minutes: 6
+        minutes: 41
 map:
   x: 3.4222
   y: 2.445

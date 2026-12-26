@@ -19,7 +19,7 @@ connections:
   - to: trinity_sisterhood
     ways:
       - by: walk
-        minutes: 6
+        minutes: 24
 map:
   x: 1.6185
   y: 2.4554

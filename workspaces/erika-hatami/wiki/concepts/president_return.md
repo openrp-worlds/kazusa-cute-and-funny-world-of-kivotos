@@ -13,4 +13,7 @@ everything. Honestly, I liked the vibe.
 
 ## Notes
 
-- 2026-11-01 (always known, think so): Barely remembered Makoto's name that night lol. Politics really isn't my thing.
+- 2026-11-01 (always known, sure): Remember her having purple eyes, platinum blonde hair, and a pretty smile that isn't super approachable. Told Sensei that when they asked.
+- 2026-11-01 (always known, sure): "President Blonde" was the big trend last season, and Kirara kept talking about bleaching her tips to match.
+- 2026-11-01 (always known, think so): That same night a Valkyrie patrol stopped by asking about rumors that the President was a fake, then backed right off once they spotted Sensei.
+- 2026-11-01 (always known, think so): Barely remembered Makoto's name that night. Politics really isn't my thing.

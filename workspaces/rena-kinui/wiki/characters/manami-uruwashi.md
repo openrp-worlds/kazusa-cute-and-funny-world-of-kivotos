@@ -15,6 +15,7 @@ Eri-senpai hasn't stopped raving about her since. Now the President says she wan
 
 ## Notes
 
+- 2026-11-01 (always known, sure): Apparently she kept an eye on Room 404 for a long time before we ever set up the circle. Eri told me.
 - 2026-11-01 (always known, sure): No student is allowed inside her private museum, which hasn't stopped the society from wanting to sneak in anyway.
 
 ## Open threads

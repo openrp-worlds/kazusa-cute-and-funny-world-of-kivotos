@@ -15,7 +15,7 @@ connections:
   - to: gehenna_central_square
     ways:
       - by: walk
-        minutes: 2
+        minutes: 13
   - to: gehenna_cup_circuit
     ways:
       - by: walk
@@ -27,11 +27,11 @@ connections:
   - to: gehenna_station
     ways:
       - by: walk
-        minutes: 2
+        minutes: 10
   - to: hinnom_volcano
     ways:
       - by: walk
-        minutes: 3
+        minutes: 30
 map:
   x: 1.66
   y: 3.1703

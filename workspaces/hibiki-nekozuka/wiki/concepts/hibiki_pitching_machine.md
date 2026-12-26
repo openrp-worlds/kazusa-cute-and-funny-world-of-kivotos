@@ -16,3 +16,8 @@ speaker.
 
 Still don't understand sports. Understood what the club wanted, though - and
 honestly think the machine got it better than I did.
+
+## Notes
+
+- 2026-11-01 (always known, sure): Mach 2 is strictly the pitching machine's warm-up setting.
+- 2026-11-01 (always known, sure): Trash-talk lines include *"Come on, chicken"* and *"I'll send you crying to Mommy."*

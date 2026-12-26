@@ -4,7 +4,8 @@
     "sailor": "a white garrison cap and white sleeveless sailor-collar dress with a navy tie, no glasses",
     "idol": "a black peaked cap, a studded black collar and a black cropped vest, no glasses",
     "swimsuit": "a navy-and-white striped bikini under an open white hoodie, with denim shorts",
-    "balaclava": "a yellow knit balaclava with a big '0' on the forehead, over a navy blazer"
+    "balaclava": "a yellow knit balaclava with a big '0' on the forehead, over a navy blazer",
+    "wounded": "her school blazer and vest dusty, skirt hem frayed, socks torn, smudges on the cheeks"
   },
   "stickers": {
     "angry": {
@@ -216,6 +217,36 @@
     },
     "worried": {
       "look": "worried, brows knit, mouth pressed flat"
+    },
+    "wounded-angry": {
+      "look": "angry, shouting, brows drawn down"
+    },
+    "wounded-determined": {
+      "look": "determined, lips pressed, a level look"
+    },
+    "wounded-dizzy": {
+      "look": "dizzy, spirals for eyes, blushing"
+    },
+    "wounded-flustered": {
+      "look": "flustered, blushing, brows up"
+    },
+    "wounded-laughing": {
+      "look": "laughing, eyes closed, mouth open"
+    },
+    "wounded-neutral": {
+      "look": "neutral, a small smile, smudged cheeks"
+    },
+    "wounded-panicked": {
+      "look": "panicked, mouth wide open, a sweat drop"
+    },
+    "wounded-relieved": {
+      "look": "relieved, eyes closed, a faint smile"
+    },
+    "wounded-teary": {
+      "look": "teary, tears in the eyes, a wobbling mouth"
+    },
+    "wounded-worried": {
+      "look": "worried, a sweat drop, lips parted"
     }
   }
 }

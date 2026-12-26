@@ -16,6 +16,11 @@ She's our oldest senior, talks nice and slow with that soft "Eheehee" laugh, kee
 ## Notes
 
 - 2026-11-01 (always known, sure): She announced that I was her cat in a past life - which I wasn't, because I'm not a cat!
+- 2026-11-01 (always known, think so): She keeps her major strictly secret; down on Art Street a voice begged from inside a statue right behind her while her lips didn't move, and when Sensei guessed ventriloquy she didn't deny it.
+- 2026-11-01 (always known, sure): She owes a favour to Miria, the lenient Prefectural Council officer.
+- 2026-11-01 (always known, sure): She claims studying the occult keeps her grades high, and irritatingly enough her grades actually are great. Kanoe told me.
+- 2026-11-01 (always known, suspect): Out of Eri-senpai's earshot she hinted to Sensei that they'd been together in a past life, and Eri-senpai overheard just enough to think Kanoe-senpai meant her.
+
 ## Open threads
 
 - She said her dream is recovering a bond from a past life, and I'm terrified she means me and that ridiculous cat story.

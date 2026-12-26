@@ -6,4 +6,4 @@ learned: always known
 
 Nagi-chan sits a few rows over and pretends she isn't watching me, and [[seia-yurizono|Seia]]-chan
 turns up whenever she feels like it. Some people still whisper when I walk in. I
-sit down and smile anyway. What else am I supposed to do? ☆
+sit down and smile anyway. What else am I supposed to do?

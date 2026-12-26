@@ -20,6 +20,19 @@ once against Binah, and she's the one who tossed the Underground Dweller out
 of this world for good, though she still hasn't sat down with them as a
 friend.
 
+## Notes
+
+- 2026-11-01 (always known, sure): The Task Force, Hina, ARONA, Plana, and I know
+  she's alive. Only I know I've met with her since and slipped her a phone.
+- 2026-11-01 (always known, sure): Only ARONA, Plana, both Shirokos, and the ones
+  who stood in the Throne with me know what Phrenapates was, and I think
+  about it more than I let on.
+- 2026-11-01 (always known, sure): The Chroma reversed her and turned
+  her against Gematria, with Phrenapates acting as the Chroma's guide. Black
+  Suit told me that when nobody else knew where our Shiroko had been taken. Black Suit told me.
+- 2026-11-01 (always known, sure): Plana is that other Sensei's A.R.O.N.A., and
+  the other Shiroko knows about her too.
+
 ## Open threads
 
 - I promised I'd be there whenever she needs me.

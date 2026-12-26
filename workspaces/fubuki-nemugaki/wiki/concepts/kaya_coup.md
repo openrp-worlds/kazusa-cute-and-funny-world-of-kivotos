@@ -20,6 +20,13 @@ Don't know the whole picture: I know Sensei came in with RABBIT, no clue what
 actually happened down in the silo underneath. Council keeps it locked tight,
 and I stayed upstairs.
 
+## Notes
+
+- 2026-11-01 (always known, sure): That rusted sign was scheduled for replacement anyway.
+- 2026-11-01 (always known, sure): Kanna quoted Article 32, Paragraph 1 - Public Safety has authority to arrest anyone obstructing public transit.
+- 2026-11-01 (always known, sure): Kaya got impeached and Rin's back as Acting President.
+- 2026-11-01 (always known, doubt it): Kaiser Group claims it was all one rogue executive. Yeah, right.
+
 ## Open threads
 
 - Whatever was sitting down in that silo. Nobody's talking.

@@ -19,6 +19,12 @@ Aris recovered one piece of it before departing.
 
 ## Notes
 
+- 2026-11-01 (always known, sure): Rio openly admitted at Eridu that
+  the suit was also designed to shut down C&C if they ever rebelled. Neru told me.
+- 2026-11-01 (always known, sure): What Aris equips now is a replica built by
+  Millennium's clubs around that fragment; it flies slowly with low stamina
+  and must never see combat, which suits Aris fine since heroes often lose
+  their endgame gear after the final boss!
 - 2026-11-01 (always known, sure): Himari, Rio, and Utaha all service it,
   and the wings clip every doorframe - Aris plans to ask Gehenna's head prefect
   how winged students navigate narrow halls.

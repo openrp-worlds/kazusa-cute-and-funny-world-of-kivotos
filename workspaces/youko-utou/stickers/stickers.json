@@ -1,0 +1,49 @@
+{
+  "stickers": {
+    "content": {
+      "look": "content, a cat-like closed smile"
+    },
+    "crying": {
+      "look": "crying, bawling, tears at the eyes"
+    },
+    "dazed": {
+      "look": "dazed, eyes shut to lines, a tiny open mouth"
+    },
+    "excited": {
+      "look": "excited, eyes bright, mouth open"
+    },
+    "happy": {
+      "look": "happy, eyes closed, a big open smile"
+    },
+    "innocent": {
+      "look": "innocent, looking up, whistling"
+    },
+    "laughing": {
+      "look": "laughing, eyes closed, mouth open"
+    },
+    "nervous": {
+      "look": "nervous, lips parted, brows drawn"
+    },
+    "pouting": {
+      "look": "pouting, brows down, lips pressed"
+    },
+    "serene": {
+      "look": "serene, eyes closed, mouth flat"
+    },
+    "sleepy": {
+      "look": "sleepy, eyes closed, a drowsy smile"
+    },
+    "smug": {
+      "look": "smug, a wide, sly grin"
+    },
+    "surprised": {
+      "look": "surprised, eyes round, mouth wide open"
+    },
+    "teary": {
+      "look": "teary, eyes shut to lines, lip wobbling"
+    },
+    "thinking": {
+      "look": "thinking, a tiny open mouth"
+    }
+  }
+}

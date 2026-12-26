@@ -15,6 +15,8 @@ in person.
 
 ## Notes
 
+- 2026-11-01 (always known, sure): Hod hid under Eridu behind one of her systems, and Veritas couldn't break it with the time and gear we had.
+- 2026-11-01 (always known, sure): She and Himari can't stand each other. Chihiro told me.
 - 2026-11-01 (always known, sure): Back as President again.
 
 ## What they think of me

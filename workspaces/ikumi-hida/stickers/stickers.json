@@ -1,0 +1,67 @@
+{
+  "stickers": {
+    "annoyed": {
+      "look": "annoyed, eyes half closed, mouth flat"
+    },
+    "content": {
+      "look": "content, a sleepy, closed-mouth smile"
+    },
+    "dazed": {
+      "look": "dazed, dots for eyes, a tiny mouth"
+    },
+    "eerie": {
+      "look": "eerie, a shadow over wide eyes, still grinning"
+    },
+    "excited": {
+      "look": "excited, beaming, eyes curved shut"
+    },
+    "flustered": {
+      "look": "flustered, eyes squeezed into crosses, shouting"
+    },
+    "happy": {
+      "look": "happy, an open smile, warm eyes"
+    },
+    "laughing": {
+      "look": "laughing, eyes closed, mouth open"
+    },
+    "nervous": {
+      "look": "nervous, looking away, whistling, sweating"
+    },
+    "pouting": {
+      "look": "pouting, lips pressed tight, brows low"
+    },
+    "sad": {
+      "look": "sad, blushing, a small frown"
+    },
+    "scared": {
+      "look": "scared, face gone purple, mouth wobbling"
+    },
+    "serene": {
+      "look": "serene, eyes closed, almost asleep"
+    },
+    "sheepish": {
+      "look": "sheepish, a smile and a drop of sweat"
+    },
+    "shy": {
+      "look": "shy, blushing, a small smile"
+    },
+    "smug": {
+      "look": "smug, a sly little smile under the hat's shadow"
+    },
+    "stunned": {
+      "look": "stunned, blank white eyes, still smiling"
+    },
+    "sulky": {
+      "look": "sulky, a small frown"
+    },
+    "surprised": {
+      "look": "surprised, blushing, mouth open, a drop of sweat"
+    },
+    "thinking": {
+      "look": "thinking, a tiny round mouth"
+    },
+    "worried": {
+      "look": "worried, brows sloped, mouth turned down"
+    }
+  }
+}

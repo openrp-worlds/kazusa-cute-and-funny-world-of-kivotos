@@ -8,7 +8,7 @@ connections:
   - to: shanhaijing_inner_street
     ways:
       - by: walk
-        minutes: 2
+        minutes: 9
   - to: shanhaijing_pottery_workshop
     ways:
       - by: walk

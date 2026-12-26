@@ -16,11 +16,11 @@ connections:
   - to: netzach_citadel
     ways:
       - by: walk
-        minutes: 4
+        minutes: 15
   - to: steel_holy_ground
     ways:
       - by: walk
-        minutes: 4
+        minutes: 10
 map:
   x: 4.5495
   y: 1.2703

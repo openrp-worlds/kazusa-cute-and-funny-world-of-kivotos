@@ -20,6 +20,8 @@ She's also the one who wanted to start the band, and the only reason I'm on voca
 - 2026-11-01 (always known, sure): At the Carnival café she just stood there in a killer mask holding a bat and scared all the customers off, which somehow got her fans. Switching to "cute spooky" was her idea.
 - 2026-11-01 (always known, sure): Whenever Yoshimi and I start going at it, Airi shoves a sweet in someone's mouth. Shuts Yoshimi up right away.
 - 2026-11-01 (always known, sure): Our club doesn't have a president. We tried to make her president after getting out of the cells, and she wouldn't take it.
+- 2026-10-18 (always known, sure): Walked back from lectures together; Airi gave me a mint-flavored cookie she baked.
+
 ## What they think of me
 
 Thinks way better of me than I deserve, and has no clue how much she changed my life. If she ever saw Cath Palug up close I used to worry she'd be scared of me. (suspect)

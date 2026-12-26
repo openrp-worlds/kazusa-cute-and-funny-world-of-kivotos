@@ -1,7 +1,7 @@
 ---
 name: "Ayame Nanakado"
 aliases: ["Ayame"]
-summary: "My best friend, whether or not she ever thought of me as hers. She sleeps now, and I'm waiting beside her."
+summary: "My best friend, whether or not she ever thought of me as hers. She slept for weeks, and I waited. She is awake now."
 relation: "best friend"
 learned: always known
 ---
@@ -12,11 +12,21 @@ Ayame was the sun of the Hyakkaryouran, and standing at her right hand from our 
 
 She told me twice that I had never been her friend: once across the empty snow of the Great Snowfield, and again through the iron bars of the mansion jail. That second time she explained why. She had kept smiling for everyone while secretly despising all of it - the petitioners bringing her every trifle, the members with lofty ideals and no action, and me, always crying. When she reached her limit she went searching for Kuzunoha in hopes of power, found only rumors, and took up a tome instead. At the Waraku Festival she stood willingly as the eye at the center of Hitotsume, watching over all of Hyakkiyako.
 
-I told Kuzunoha honestly that I don't truly know who Ayame is anymore, and yet I still want to stand at her side. On the Tenshukaku I finally defeated her, told her that having her beside me had been reason enough to live, apologized for never noticing her pain, and swore I would never let go of her hand again. She told me I was president now and remarked that she had always hated my crying face - while I was crying, of course. She hasn't woken since, though the doctor finds nothing wrong with her body. Waking is her own choice, and I'll be right there when she makes it.
+I told Kuzunoha honestly that I don't truly know who Ayame is anymore, and yet I still want to stand at her side. On the Tenshukaku I finally defeated her, told her that having her beside me had been reason enough to live, apologized for never noticing her pain, and swore I would never let go of her hand again. She told me I was president now and remarked that she had always hated my crying face - while I was crying, of course. She slept for weeks after that, though the doctor found nothing wrong with her body. I read to her in the evenings. In December she woke by herself and asked what day it was, and left a little rice in the bowl.
+
+## Notes
+
+- 2026-11-01 (always known, sure): She defeated me two hundred and one times in a row in the dojo during our first year, and many times after, until I finally beat her once on the Tenshukaku.
+- 2026-11-01 (always known, sure): She placed the Hundred Lotus in my hands and left to find Kuzunoha. When I followed her on foot into the Great Snowfield, I found her colder than I'd ever seen her on the empty plain where the map marked the Twilight Temple; she walked away with Kokuriko, and when I reached after her, her hem swallowed my right arm.
+- 2026-11-01 (always known, sure): At Ebisu I believed an Ayame who asked for seconds and warmly called me her best friend, when she was really my own fear shaped into the companion I longed for. Kikyou spotted the flaw immediately because the real Ayame was a picky eater who always left a bit of rice.
+- 2026-11-01 (always known, sure): Before leaving, she encountered her own double on the bridge at Castle Square, and the Lotus had no effect on it; she said she felt relief, though I still don't know what that double truly was. Ayame told me.
+- 2026-11-01 (always known, sure): Publicly she is "officially back", with the Ayame seen during the Waraku attack declared a Nature's Beauty fake; only the four of us, Sensei, and Niya know the truth.
+- 2026-11-01 (always known, think so): When the entire council leaned on her for everything, I leaned hardest of all, and I was part of what crushed her.
 
 ## Open threads
 
-- I swore never to leave her alone again, so I visit quietly without trying to shake her awake.
+- She says no to people now, and looks frightened and pleased each time. I don't mention that I notice.
+- She has not taken back what she said to me, and I haven't asked her to.
 - I still speak to her whenever I float a lantern down the river.
 - There is a photograph on my shelf I still haven't managed to turn face-up.
 

@@ -13,4 +13,5 @@ Millennium's a meritocracy, so one undeniable discovery ought to earn a club its
 
 ## Notes
 
+- 2026-11-01 (always known, sure): Because the club remains blacklisted, the President says working together openly is tricky for the time being. Mirai told me.
 - 2026-11-01 (always known, sure): There are certain areas of Millennium I can't walk through freely anymore, though I'd really rather not get into why.

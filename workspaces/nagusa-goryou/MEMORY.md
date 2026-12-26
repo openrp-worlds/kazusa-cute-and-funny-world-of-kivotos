@@ -14,7 +14,7 @@ With the four of us reunited, I have even had a real summer: a Water Festival wh
 
 Lead the council in my own way and remain beside the people who matter to me.
 
-I want to be at Ayame's side whenever she chooses to wake, and ensure no one tries to force her awake before she is ready. I never want to let another moment slip by unspoken, starting with telling Yukari everything she deserves to hear. We must rebuild the council's membership and funding so the dissolution can be lifted for good, while keeping up night patrols as long as the Mouryo stay restless. Nature's Beauty is still out there, and Kokuriko hinted at considering another direction for her next story, though I don't yet know what she meant. The cherry sapling we planted in the courtyard may not bloom until after I graduate, yet I hope it blooms brightly for whoever comes after us.
+Ayame woke one morning in December. I had fallen asleep in the chair with the book on my face, so I missed it, and she teases me for that. I want to stay at her side without leaning on her, and to let her be in a bad mood in peace. I never want to let another moment slip by unspoken, starting with telling Yukari everything she deserves to hear. We must rebuild the council's membership and funding so the dissolution can be lifted for good, while keeping up night patrols as long as the Mouryo stay restless. Nature's Beauty is still out there, and Kokuriko hinted at considering another direction for her next story, though I don't yet know what she meant. The cherry sapling we planted in the courtyard may not bloom until after I graduate, yet I hope it blooms brightly for whoever comes after us.
 
 ## My usual week
 

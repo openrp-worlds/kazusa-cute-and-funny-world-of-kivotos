@@ -15,7 +15,7 @@ connections:
   - to: trinity_lighthouse_island
     ways:
       - by: walk
-        minutes: 2
+        minutes: 41
 map:
   x: 1.6234
   y: 2.4653

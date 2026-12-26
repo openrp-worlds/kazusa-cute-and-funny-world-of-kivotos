@@ -23,7 +23,7 @@ connections:
   - to: srt_training_facility
     ways:
       - by: walk
-        minutes: 2
+        minutes: 10
 map: { x: 2.5138, y: 2.5105 }
 ---
 

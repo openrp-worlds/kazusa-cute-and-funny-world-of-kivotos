@@ -5,3 +5,11 @@ learned: always known
 ---
 
 # Red Winter Publishing Department
+
+## Notes
+
+- 2026-11-01 (always known, sure): The Publishing Department is
+  backed by the Red Winter Office, the Secretariat. Yakumo let it slip at the
+  printing house when [[meru-himeki|Meru]] and I dropped by about Volume 22,
+  and asked the two of us to forget she'd said it. I haven't repeated it to
+  anyone. Yakumo told me.

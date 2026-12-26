@@ -67,7 +67,7 @@ connections:
   - to: tsukiten_outer_market
     ways:
       - by: walk
-        minutes: 2
+        minutes: 9
 map: { x: 2.7416, y: 2.4539 }
 ---
 

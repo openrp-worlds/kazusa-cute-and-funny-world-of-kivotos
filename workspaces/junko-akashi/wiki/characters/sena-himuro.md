@@ -10,6 +10,11 @@ learned: always known
 
 Sena runs the Emergency Medicine Club and took us off Trinity's hands during Eden Treaty week. Charges a flat fee and keeps referring to injured students as "bodies" - definitely didn't feel safe in the back of her ambulance, though hey, still beats a holding cell!
 
+## Notes
+
+- 2026-11-01 (always known, sure): Picked up Haruna, Akari, Fuuka, and me at the Trinity outskirts bridge while Hina just watched.
+- 2026-11-01 (always known, sure): Ran the Halo Festival medical tent with Serina and refused to let Sensei inside the first-aid area.
+
 ## Open threads
 
 - None.

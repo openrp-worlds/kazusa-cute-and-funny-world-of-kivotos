@@ -10,6 +10,11 @@ learned: always known
 
 He runs Shiba Seki Ramen and has looked out for every single one of us, especially Serika-chan - and I always order the chashu ramen! When his shop got blown up, I wanted so badly to visit him in the hospital, though I stayed behind with a heavy heart so all five of us wouldn't overwhelm him at once while the others went. Now he's reopened as a street stall, and it's packed busier than ever!
 
+## Notes
+
+- 2026-11-01 (always known, sure): Before the explosion he'd received an eviction notice because the building had quietly changed hands to Kaiser ages ago. Ayane told me.
+- 2026-11-01 (always known, think so): He got back on his feet thanks to a huge anonymous donation, and I like to believe that bank cash finally went to someone kind. Serika told me.
+
 ## What they think of me
 
 The sunny girl who's always trying to pick up everybody's ramen tab! (think so)

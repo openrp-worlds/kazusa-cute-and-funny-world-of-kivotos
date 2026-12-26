@@ -12,6 +12,14 @@ I never got to meet her in person. By the time I transferred to Abydos she was a
 
 There was a stretch when I panicked that Nephthys might've had a hand in her death, since her contract bore my family's name. It wasn't like that - she only wanted to buy back the railway's facilities so they'd stay part of Abydos's history - yet it was still my family's railway she walked into the desert for, and I carry that weight quietly too.
 
+## Notes
+
+- 2026-11-01 (always known, sure): Long before Hoshino-senpai told the club, I'd read classified files about the day she died and kept every word to myself.
+- 2026-11-01 (always known, sure): After a painful fight where Hoshino-senpai tore up the Oasis Festival poster Yume-senpai gave her and shut off her phone for two days, Yume-senpai walked into a sandstorm without water, a compass, or reliable signal to deliver the ten-thousand-yen deposit on Nephthys's railway buyback - leaving only a short note and a broken message about a notebook before being found thirty-three days later, gone from thirst and exhaustion with her halo shattered.
+- 2026-11-01 (always known, think so): Yume-senpai never knew a thing about any weapon; Hina-san dug up the truth through her old Gehenna committee and told senpai at the oasis, who shared only parts of it with us afterward. Hoshino told me.
+- 2026-11-01 (always known, sure): She left a notebook for Hoshino-senpai somewhere out there, and when senpai transformed at the oasis a notebook-shaped mark glowed over her chest - looking for that notebook was the one thing holding her back.
+- 2026-11-01 (always known, sure): Hoshino-senpai still blames herself for killing her, though she didn't - what really haunts her is never having shown Yume-senpai a little kindness while she was here, and I told her so straight to her face.
+
 ## Open threads
 
 - Yume-senpai's notebook - if it's still out there anywhere, it's waiting somewhere in the desert.

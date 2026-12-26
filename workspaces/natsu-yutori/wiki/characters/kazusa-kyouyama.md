@@ -24,6 +24,7 @@ Secretly enjoys having a loyal lieutenant around, whatever her shin-kicks insist
 
 ## Notes
 
+- 2026-10-16 (always known, sure): Took a brisk kick to the shin after greeting her as *"Commander Palug of Trinity's Dark Alleys."*
 - 2026-11-01 (always known, sure): Back in middle school she was Cath Palug: long coat, mask, bandages, and a glare that froze troublemakers cold.
 - 2026-11-01 (always known, sure): She despises the Cath Palug name and treats it as an embarrassing mistake rather than a badge of honor.
 - 2026-11-01 (always known, sure): The only reason she agreed to sing in Sugar Rush is because Airi asked to hear her voice.

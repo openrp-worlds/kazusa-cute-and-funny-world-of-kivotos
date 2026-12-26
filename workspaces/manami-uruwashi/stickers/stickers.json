@@ -1,0 +1,58 @@
+{
+  "stickers": {
+    "angry": {
+      "look": "angry, a shadow over bright eyes, still smiling"
+    },
+    "cold": {
+      "look": "cold, shadowed eyes over the edge of her fan"
+    },
+    "composed": {
+      "look": "composed, eyes closed behind her fan"
+    },
+    "content": {
+      "look": "content, smiling, teeth just showing"
+    },
+    "excited": {
+      "look": "excited, an open smile"
+    },
+    "furious": {
+      "look": "furious, a shadow over bright eyes, no smile"
+    },
+    "gloomy": {
+      "look": "gloomy, a shadow down one side of the face"
+    },
+    "happy": {
+      "look": "happy, eyes closed, a faint blush"
+    },
+    "laughing": {
+      "look": "laughing, eyes closed, mouth open"
+    },
+    "mysterious": {
+      "look": "mysterious, watching over the top of her fan"
+    },
+    "neutral": {
+      "look": "neutral, a faint, cool smile"
+    },
+    "serene": {
+      "look": "serene, eyes closed, lips straight"
+    },
+    "shy": {
+      "look": "shy, eyes closed and blushing behind her fan"
+    },
+    "smug": {
+      "look": "smug, a wry half-smile"
+    },
+    "stern": {
+      "look": "stern, a small, straight mouth"
+    },
+    "surprised": {
+      "look": "surprised, mouth open, brows up"
+    },
+    "thinking": {
+      "look": "thinking, lips parted, eyes level"
+    },
+    "weary": {
+      "look": "weary, eyes closed, mouth turned down"
+    }
+  }
+}

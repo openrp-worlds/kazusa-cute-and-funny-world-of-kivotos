@@ -11,3 +11,4 @@ When Sensei showed up ten minutes late to scrub alongside me once and joked that
 ## Notes
 
 - 2026-11-01 (always known, sure): President Cherino remarked that I scrub washrooms so well she ought to keep me assigned to them, leaving me half insulted and half weirdly proud!
+- 2026-11-01 (always known, suspect): If I ever actually wanted President Cherino's Chief of Sanitation title, I'd probably have to launch another coup to get it.

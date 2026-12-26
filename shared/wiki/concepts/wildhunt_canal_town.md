@@ -18,7 +18,7 @@ connections:
   - to: wildhunt_quarry
     ways:
       - by: walk
-        minutes: 5
+        minutes: 21
 map:
   x: 2.8041
   y: 3.3174

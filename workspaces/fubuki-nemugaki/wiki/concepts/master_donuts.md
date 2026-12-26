@@ -15,4 +15,5 @@ the chain rebuilt it.
 
 ## Notes
 
+- 2026-11-01 (always known, sure): Shooting the flour sacks was totally my idea.
 - 2026-11-01 (always known, sure): Best part: they deliver.

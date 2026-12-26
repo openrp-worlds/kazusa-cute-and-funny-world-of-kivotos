@@ -15,6 +15,12 @@ Valkyrie's locked files by pretending to play along with Kaiser. Sensei spoke
 the passphrase, and suddenly I was awake again - I'll always owe her that
 moment.
 
+## Notes
+
+- 2026-11-01 (always known, sure): She calls herself a corrupt cop, and
+  Sensei told her straight out she's a great one - which I couldn't agree with
+  more! Sensei told me.
+
 ## Open threads
 
 - Find a way to thank her properly someday, even if she never realizes who's

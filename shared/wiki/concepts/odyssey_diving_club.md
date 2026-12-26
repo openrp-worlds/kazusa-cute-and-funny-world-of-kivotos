@@ -25,3 +25,9 @@ sings badly; when she starts, her clubmates tend to find somewhere else to be.
 
 Kotone keeps a ham radio and talks over it with students ashore, so the club
 has more friends on land than a school that lives on its ships usually does.
+
+## Members, money and the Blue Hole
+
+Besides Kokoro and Kotone, the club has [[makina]], who prefers "innovative" methods, and [[sayuri]], a freediver who can hold her breath for over ten minutes. They meet in the [[diving_club_room|Diving Club Room]].
+
+With the fleet docked, the deep-sea jobs that pay the club dried up, its sponsor stopped answering, and the debt grew to some five thousand scoops of [[aqua_seal|Aqua Seal]] ice cream, in Sayuri's measure. Sensei became the club's sponsor. On its first big job the club blew a hole in a hull at Pier 7, was lured to the [[blue_hole|Blue Hole]] by Nanami's [[tidal_wyrm|Tidal Wyrm]], and with the help of a pod of whales drove the pirates off ([[dive_into_ocean]]).

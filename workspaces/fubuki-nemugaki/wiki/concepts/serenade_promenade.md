@@ -16,3 +16,8 @@ sponsors donated the festival snacks. We went onstage as the "Sweets Police"
 singing a safety song. Got seriously queasy right before our cue until Mari
 talked me down, and later I pried her out of a mascot suit backstage. Shop's
 sales doubled, apparently.
+
+## Notes
+
+- 2026-11-01 (always known, sure): Complained the whole time about unpaid overtime.
+- 2026-11-01 (always known, sure): Mari quietly calmed my stage nerves right before we went on.

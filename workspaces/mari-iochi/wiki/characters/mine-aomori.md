@@ -21,6 +21,12 @@ night, and wouldn't let anyone ask me or Sensei for help out of pride - until
 she realized they didn't have a leader. Honestly, I think she noticed that
 before Sakurako-sama did.
 
+## Notes
+
+- 2026-11-01 (always known, think so): She's said openly that
+  the Sisterhood runs on secrets and lost students' trust. Sadly, she might
+  have a point. I overheard Sakurako.
+
 ## Open threads
 
 - Everyone still treats the Sisterhood and the Knights like rivals, and I'd

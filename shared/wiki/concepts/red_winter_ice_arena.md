@@ -15,11 +15,11 @@ connections:
   - to: red_winter_snow_mountains
     ways:
       - by: walk
-        minutes: 4
+        minutes: 33
   - to: red_winter_spec227
     ways:
       - by: walk
-        minutes: 3
+        minutes: 78
   - to: red_winter_station
     ways:
       - by: walk

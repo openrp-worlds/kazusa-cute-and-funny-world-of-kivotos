@@ -1,0 +1,67 @@
+{
+  "stickers": {
+    "angry": {
+      "look": "angry, shouting, brows drawn down"
+    },
+    "content": {
+      "look": "content, a gentle closed smile"
+    },
+    "dazed": {
+      "look": "dazed, scribbles for eyes, a drop of sweat"
+    },
+    "determined": {
+      "look": "determined, brows set, smiling"
+    },
+    "excited": {
+      "look": "excited, a toothy grin"
+    },
+    "flustered": {
+      "look": "flustered, blushing hard, laughing"
+    },
+    "gloomy": {
+      "look": "gloomy, a small frown"
+    },
+    "happy": {
+      "look": "happy, eyes closed, a toothy grin"
+    },
+    "laughing": {
+      "look": "laughing, eyes closed, mouth open"
+    },
+    "nervous": {
+      "look": "nervous, lips parted, brows drawn"
+    },
+    "neutral": {
+      "look": "neutral, a straight mouth, eyes level"
+    },
+    "playful": {
+      "look": "playful, winking, an open smile"
+    },
+    "pouting": {
+      "look": "pouting, mouth small, brows set"
+    },
+    "sad": {
+      "look": "sad, brows sloped, lips parted"
+    },
+    "serene": {
+      "look": "serene, eyes closed, a gentle smile"
+    },
+    "shy": {
+      "look": "shy, blushing, a tiny mouth"
+    },
+    "surprised": {
+      "look": "surprised, mouth open, brows drawn"
+    },
+    "thinking": {
+      "look": "thinking, a small round mouth"
+    },
+    "weary": {
+      "look": "weary, scribbles for eyes, still smiling"
+    },
+    "wistful": {
+      "look": "wistful, smiling with sloped brows"
+    },
+    "worried": {
+      "look": "worried, lips parted, brows up"
+    }
+  }
+}
